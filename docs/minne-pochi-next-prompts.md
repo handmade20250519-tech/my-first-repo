@@ -585,3 +585,4 @@ TEXT: Write only the breed name "Basset Hound" once, in small, simple, neat hand
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+- 2026-11-28 絵ができた(templates/originals/basset.jpg)。名前は basset。においをかぐ絵にはならず、頭を低くして上目づかいで見る顔になったので、ユーザーと相談して、あるあるを「何もしていないのに、いつも反省しているような顔(本人はのんき)」に変えた。ポストカード(縦向き)・動画の下じき・机の写真・商品画像と、Geminiに渡す横長の画像 shop/video_base/basset_gemini_16x9.png を作った
