@@ -564,3 +564,24 @@ TEXT: Write only the breed name "Japanese Spitz" once, in small, simple, neat ha
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
 - 2026-11-28 絵ができた(templates/originals/spitz.jpg)。名前は spitz。ポストカード(縦向き)・動画の下じき・机の写真・商品画像と、Geminiに渡す横長の画像 shop/video_base/spitz_gemini_16x9.png(白い犬なので、うすい灰色のかげを消さないように、色のない明るい所だけを白にした)を作った
+
+## バセットハウンド(2026-11-28 新しく足す。ユーザーの大好きな犬種)
+あるある: お散歩でにおいをかぎはじめると止まらない。鼻を地面にくっつけたまま、長い耳がずるずると地面をなでて、なかなか前に進まない。たれた目で、本人はいたって真剣
+- 長い耳・たれた目・低い体が全部生きる場面にした。ななめ前から歩いてくる形で、横に長くなりすぎないようにした
+- 袋の名前は「Basset Hound」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Basset Hound walking slowly toward the viewer at a three-quarter front angle, sniffing the ground intently with its nose pressed down to the floor, its very long, soft ears hanging down and brushing along the ground on both sides of its face. Its droopy, sad-looking eyes with loose lower lids look up slightly, with a serious, focused expression, as if it has found a very interesting smell. A long, low body on short, sturdy legs with large paws, loose skin and wrinkles on the face and neck, a long tail held up with a white tip. Coat: classic tricolor (black saddle, rich tan head and ears, white muzzle, chest, legs and tail tip), short smooth coat. Realistic Basset Hound anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon).
+The charm comes only from the real-life moment (a low, long-eared hound so absorbed in a smell that it barely moves forward), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the black saddle in layered sumi ink washes, the tan in warm transparent watercolor. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big round shiny anime eyes, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no smell lines, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, filling about 55% of the canvas height and no more than 70% of the canvas width (a compact shape seen from the front at an angle, NOT a long side view), with generous empty space around it. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog.
+
+TEXT: Write only the breed name "Basset Hound" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Basset Hound. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
