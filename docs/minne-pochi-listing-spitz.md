@@ -22,7 +22,7 @@
 
 お年玉やちょっとしたお礼を渡すとき、袋を見た相手が「うちの子もこれやる!」と笑ってくれたら。そんな一枚になればうれしいです。
 ポストカードは、飾ったり、お手紙に使ったりできます。
-あけおめ動画は、すまし顔ですわったまま、となりの毛のかたまりをちらっと見る動画です。LINEやメールで新年のあいさつとして送れます。
+あけおめ動画は、となりの毛のかたまりをちらっと見て、舌をぺろっと出し、また満足そうに前を向く動画です。LINEやメールで新年のあいさつとして送れます。
 動画の見本(YouTube):(ここにリンク)
 
 絵は、墨と淡い水彩で描いたような、落ち着いた雰囲気に仕上げました。
@@ -88,7 +88,7 @@ uchinoko-aruaru_spitz_pochi.zip(中身: JapaneseSpitz.pdf、postcard_spitz_full.
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/spitz.jpg spitz full/letter --label "Japanese Spitz"`。商品画像 shop/listing_spitz_postcard.jpg、机の写真 shop/scene_spitz_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/spitz_gemini_16x9.png
 - 2026-11-28 ぽち袋のPDF(JapaneseSpitz.pdf、templates/pdf/。届いたファイルの名前は Japanese_Spitz.pdf)から listing_spitz_1/3 と check/front_spitz_blank.png を作った。6ページとも64×95mm。袋の名前は水色の書体
-- 動画は動きが少ないので、ユーザーがGeminiで作り直し中(届いたら作り直し、説明文の動画の一文も直す)
+- 2026-11-28 あけおめ動画を作り直した: 1回目(動きが少ない、shop/video_base/spitz_gemini_raw_v1.mp4)のかわりに、2回目(shop/video_base/spitz_gemini_raw.mp4)。はじめの2秒はGeminiが寄っていくので外し、大きさが落ち着いた54〜169コマ目(毛のかたまりを見て舌をぺろっ、また前を向く)で5秒・音なし。ユーザーは「ズームアップもよし」
 - 2026-11-28 あけおめ動画: Geminiの動画(shop/video_base/spitz_gemini_raw.mp4、10秒)は大きく拡大されていて、耳の先が上のはしにかからないのは44〜130コマ目だけ。その中の48〜107コマ目(毛のかたまりのほうを見る。はじめと終わりがつながる)を2回くり返して5秒・音なし。Geminiが入れた名前を消し、背景を白に(白い犬なので、色のない明るい所だけ)、Klee One で名前を入れた → shop/video_base/spitz_gemini_fixed.mp4 → make_greeting_video.py → listing_spitz_video.jpg
 - 商品画像の並び: 1 listing_spitz_1.jpg → 2 listing_spitz_video.jpg → 3 listing_spitz_3.jpg → 4 listing_spitz_postcard.jpg → 5 scene_spitz_1_note.jpg → 6 scene_spitz_postcard_note.jpg → 7 listing_shiba_4.jpg
 
