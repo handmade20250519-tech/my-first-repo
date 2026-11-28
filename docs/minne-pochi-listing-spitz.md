@@ -87,6 +87,20 @@ uchinoko-aruaru_spitz_pochi.zip(中身: JapaneseSpitz.pdf、postcard_spitz_full.
 
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/spitz.jpg spitz full/letter --label "Japanese Spitz"`。商品画像 shop/listing_spitz_postcard.jpg、机の写真 shop/scene_spitz_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/spitz_gemini_16x9.png
-- ぽち袋のPDFの名前: JapaneseSpitz.pdf(PDFが届いたら listing_spitz_1/3 と場面写真を作る)
+- 2026-11-28 ぽち袋のPDF(JapaneseSpitz.pdf、templates/pdf/。届いたファイルの名前は Japanese_Spitz.pdf)から listing_spitz_1/3 と check/front_spitz_blank.png を作った。6ページとも64×95mm。袋の名前は水色の書体
+- 動画は動きが少ないので、ユーザーがGeminiで作り直し中(届いたら作り直し、説明文の動画の一文も直す)
 - 2026-11-28 あけおめ動画: Geminiの動画(shop/video_base/spitz_gemini_raw.mp4、10秒)は大きく拡大されていて、耳の先が上のはしにかからないのは44〜130コマ目だけ。その中の48〜107コマ目(毛のかたまりのほうを見る。はじめと終わりがつながる)を2回くり返して5秒・音なし。Geminiが入れた名前を消し、背景を白に(白い犬なので、色のない明るい所だけ)、Klee One で名前を入れた → shop/video_base/spitz_gemini_fixed.mp4 → make_greeting_video.py → listing_spitz_video.jpg
 - 商品画像の並び: 1 listing_spitz_1.jpg → 2 listing_spitz_video.jpg → 3 listing_spitz_3.jpg → 4 listing_spitz_postcard.jpg → 5 scene_spitz_1_note.jpg → 6 scene_spitz_postcard_note.jpg → 7 listing_shiba_4.jpg
+
+## 場面写真(Geminiのプロンプト)
+袋は真っ白で作ってもらい、本物の絵はあとで `shop/make_scene_blank.py` で貼る(袋の表は check/front_spitz_blank.png)。
+```
+A warm, natural lifestyle photo, square 1:1. A cozy Japanese living room in soft afternoon light, with a light-wood floor. The background is softly blurred.
+
+On the floor in the front right, one small closed Japanese pochi-bukuro money envelope stands upright, propped against a small wooden box. We see only its FRONT side: one clean, flat, plain rectangle of matte white paper with crisp square corners. The flap is already closed and folded to the back, so NO flap, NO V-shaped fold, NO seam and NO fold lines are visible on the front. The rectangle is exactly 2:3 in width to height (6.4 cm wide, 9.5 cm tall), not narrower. The front is COMPLETELY BLANK: no drawing, no text, no pattern, no logo, no noshi mark. The envelope faces the camera straight on, flat and not tilted, with all four corners clearly visible and not covered by anything. It takes up about 25% of the image width, large and easy to see.
+
+On the left, a real adult white Japanese Spitz sits on the floor, freshly brushed and very fluffy, looking pleased. Beside it lies a big, soft pile of brushed-out white fur and a wooden pet brush. Real dog, not a cartoon. No people, no hands. The dog, the fur pile and the brush do not touch or cover the envelope.
+
+Photorealistic, shallow depth of field, gentle shadows, calm muted colors. No text anywhere in the image.
+```
+
