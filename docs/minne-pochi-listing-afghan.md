@@ -103,3 +103,6 @@ uchinoko-aruaru_afghan_pochi.zip
 - 今ある listing_afghan_1/3・scene_afghan_1 は、反転する前の袋の絵。反転したPDFが届いたら作り直す
 
 - ぽち袋のPDFの新しい名前: AfghanHound.pdf(反対向きにしたもの)
+- 2026-11-28 反対向きにしたPDF(AfghanHound.pdf、templates/pdf/。届いたファイルの名前は Afghan_Hound.pdf)から listing_afghan_1/3 と check/front_afghan_blank.png を作り直した。袋の絵には、鼻の前のきらきらがないので、ポストカードの絵(afghan_flip.png)からもきらきらを消して、ポストカード・Geminiに渡す横長の画像を作り直した
+- 場面写真のもと(templates/scenes/26.jpg)がなくなっていたので、前の scene_afghan_1.jpg の袋を make_desk_blank.fill_card で白紙にもどして 26.jpg を作り直し、新しい袋の絵を貼った → shop/scene_afghan_1_note.jpg
+
