@@ -88,6 +88,7 @@ uchinoko-aruaru_basset_pochi.zip(中身: BassetHound.pdf、postcard_basset_full.
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/basset.jpg basset full/letter --label "Basset Hound"`。商品画像 shop/listing_basset_postcard.jpg、机の写真 shop/scene_basset_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/basset_gemini_16x9.png
 - 2026-11-28 ぽち袋のPDF(BassetHound.pdf、templates/pdf/。届いたファイルの名前は Basset_Hound.pdf)から listing_basset_1/3 と check/front_basset_blank.png を作った。6ページとも64×95mm。袋の名前は緑の書体
+- 2026-11-28 場面写真: templates/scenes/310.jpg(ユーザーがGeminiで作った)に front_basset_pad.png(0.59)を貼った → shop/scene_basset_1_note.jpg
 - 2026-11-28 あけおめ動画: Geminiの動画(shop/video_base/basset_gemini_raw.mp4、10秒)。1回で全身が入った(犬が小さいので拡大して、少しやわらかい)。116〜237コマ目(しょんぼり顔でまばたき、耳をゆらし、しっぽをふる。はじめと終わりの形がほぼ同じ)で5秒・音なし。背景を白に、Klee One で名前を入れた → shop/video_base/basset_gemini_fixed.mp4 → make_greeting_video.py → listing_basset_video.jpg
 - 商品画像の並び: 1 listing_basset_1.jpg → 2 listing_basset_video.jpg → 3 listing_basset_3.jpg → 4 listing_basset_postcard.jpg → 5 scene_basset_1_note.jpg → 6 scene_basset_postcard_note.jpg → 7 listing_shiba_4.jpg
 
