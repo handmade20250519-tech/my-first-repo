@@ -586,3 +586,23 @@ TEXT: Write only the breed name "Basset Hound" once, in small, simple, neat hand
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
 - 2026-11-28 絵ができた(templates/originals/basset.jpg)。名前は basset。においをかぐ絵にはならず、頭を低くして上目づかいで見る顔になったので、ユーザーと相談して、あるあるを「何もしていないのに、いつも反省しているような顔(本人はのんき)」に変えた。ポストカード(縦向き)・動画の下じき・机の写真・商品画像と、Geminiに渡す横長の画像 shop/video_base/basset_gemini_16x9.png を作った
+
+## お花畑のポストカード(シーズー)(2026-11-28 ユーザーの案)
+水彩画のようなお花畑の中で、シーズーがこっちを向いて佇む絵。ポストカード(縦 100×148mm)にそのまま使えるよう、縦長 2:3 で作る。名前の文字は入れない(あとで入れる)
+
+```
+Create an original, soft and dreamy watercolor painting for a postcard, portrait orientation, 2:3 aspect ratio.
+
+SUBJECT: A real adult Shih Tzu (white and soft gold long coat, a little topknot of fur on the head, large round dark eyes, a short muzzle and a small black nose) standing calmly in the middle of a gentle flower meadow, facing the viewer and looking straight at us with a sweet, peaceful expression. Realistic Shih Tzu anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon).
+
+FLOWERS: The dog is surrounded by a meadow of spring flowers in soft pastel colors: pale pink cosmos, white daisies, small blue forget-me-nots and light yellow wildflowers. Some flowers in the foreground overlap the dog's legs and lower body a little, so the dog looks like it is standing inside the meadow. More flowers fill the background and gradually fade into soft, blurred watercolor washes. The flowers are painted loosely and simply, not botanical illustrations.
+
+STYLE: A light, airy, hand-painted watercolor illustration on white paper: transparent washes, soft bleeding edges, gentle color blooms, a few fine ink lines only for the dog's eyes, nose and some fur strands. Plenty of white paper showing through, especially at the top. Calm, warm, gentle colors.
+NOT a cartoon, NOT manga, NOT anime, NOT chibi, NOT kawaii: no oversized head, no big shiny anime eyes, no blush on the cheeks, no thick outlines, no sparkles, no hearts, no symbols. No people, no hands. Original design only: do NOT depict any existing character or brand, and do NOT imitate any specific artist's style.
+
+COMPOSITION: The dog is in the center, from the middle to the lower part of the picture, about 45% of the picture height, with the flower meadow spreading across the lower half. The top third is mostly soft, pale sky-like washes and white paper (space to write a message). Nothing is cut off at the edges: the whole dog is in the picture.
+
+TEXT: No text, no letters, no numbers, no signature, no watermark anywhere.
+
+OUTPUT: Highest available resolution, 2:3 portrait. Crisp, print-ready artwork.
+```
