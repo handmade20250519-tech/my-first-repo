@@ -102,3 +102,4 @@ uchinoko-aruaru_afghan_pochi.zip
 - 2026-11-28 ポストカード(縦向き): もとの絵 templates/originals/afghan.jpg(1024×1024。小さめなので、印刷は少しやわらかい)。ユーザーがぽち袋の絵を左右反転したので、ポストカードも反転した afghan_flip.png から作った(犬は右向き)。`make_postcard.py ... full/letter --label "Afghan Hound"`。商品画像 shop/listing_afghan_postcard.jpg、机の写真 shop/scene_afghan_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/afghan_gemini_16x9.png(右向き、名前を消した)
 - 今ある listing_afghan_1/3・scene_afghan_1 は、反転する前の袋の絵。反転したPDFが届いたら作り直す
 
+- ぽち袋のPDFの新しい名前: AfghanHound.pdf(反対向きにしたもの)
