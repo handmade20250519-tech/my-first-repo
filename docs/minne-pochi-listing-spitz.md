@@ -88,6 +88,7 @@ uchinoko-aruaru_spitz_pochi.zip(中身: JapaneseSpitz.pdf、postcard_spitz_full.
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/spitz.jpg spitz full/letter --label "Japanese Spitz"`。商品画像 shop/listing_spitz_postcard.jpg、机の写真 shop/scene_spitz_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/spitz_gemini_16x9.png
 - 2026-11-28 ぽち袋のPDF(JapaneseSpitz.pdf、templates/pdf/。届いたファイルの名前は Japanese_Spitz.pdf)から listing_spitz_1/3 と check/front_spitz_blank.png を作った。6ページとも64×95mm。袋の名前は水色の書体
+- 2026-11-28 場面写真: templates/scenes/305.jpg(ユーザーがGeminiで作った)に front_spitz_pad.png(0.58)を貼った → shop/scene_spitz_1_note.jpg
 - 2026-11-28 あけおめ動画を作り直した: 1回目(動きが少ない、shop/video_base/spitz_gemini_raw_v1.mp4)のかわりに、2回目(shop/video_base/spitz_gemini_raw.mp4)。はじめの2秒はGeminiが寄っていくので外し、大きさが落ち着いた54〜169コマ目(毛のかたまりを見て舌をぺろっ、また前を向く)で5秒・音なし。ユーザーは「ズームアップもよし」
 - 2026-11-28 あけおめ動画: Geminiの動画(shop/video_base/spitz_gemini_raw.mp4、10秒)は大きく拡大されていて、耳の先が上のはしにかからないのは44〜130コマ目だけ。その中の48〜107コマ目(毛のかたまりのほうを見る。はじめと終わりがつながる)を2回くり返して5秒・音なし。Geminiが入れた名前を消し、背景を白に(白い犬なので、色のない明るい所だけ)、Klee One で名前を入れた → shop/video_base/spitz_gemini_fixed.mp4 → make_greeting_video.py → listing_spitz_video.jpg
 - 商品画像の並び: 1 listing_spitz_1.jpg → 2 listing_spitz_video.jpg → 3 listing_spitz_3.jpg → 4 listing_spitz_postcard.jpg → 5 scene_spitz_1_note.jpg → 6 scene_spitz_postcard_note.jpg → 7 listing_shiba_4.jpg
