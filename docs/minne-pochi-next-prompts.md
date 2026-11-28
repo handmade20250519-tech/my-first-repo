@@ -563,3 +563,4 @@ TEXT: Write only the breed name "Japanese Spitz" once, in small, simple, neat ha
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+- 2026-11-28 絵ができた(templates/originals/spitz.jpg)。名前は spitz。ポストカード(縦向き)・動画の下じき・机の写真・商品画像と、Geminiに渡す横長の画像 shop/video_base/spitz_gemini_16x9.png(白い犬なので、うすい灰色のかげを消さないように、色のない明るい所だけを白にした)を作った
