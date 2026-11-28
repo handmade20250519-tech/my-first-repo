@@ -10,3 +10,4 @@
 - 指示文は docs/minne-pochi-next-prompts.md の「お花畑のポストカード(シーズー)」
 - 2026-11-29 シーズーのお花畑の絵ができた(templates/flower/shihtzu_flower_1.jpg、1006×1500。ぽち袋の子とはちがう顔)。ふちなしのはがき(100×148mm、350dpiに拡大)にした → shop/postcard_flower/postcard_shihtzu_flower.pdf。もとの絵が小さめなので、印刷は少しやわらかい
 - ユーザーは「ぽち袋の子とちがうのが少しさみしい」。ぽち袋の絵(templates/originals/shihtzu.jpg)をGeminiに見せて、同じ子をお花畑に描いてもらう指示文を渡した
+- 2026-11-29 ぽち袋と同じ子(舌しまい忘れ)のお花畑の絵もできた(templates/flower/shihtzu_flower_2.jpg) → shop/postcard_flower/postcard_shihtzu_flower2.pdf。ユーザーは2枚ともすてがたい
