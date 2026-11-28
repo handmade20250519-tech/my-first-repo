@@ -542,3 +542,24 @@ TEXT: Write only the name "Long-haired Dachshund" once, in small, simple, neat h
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
 - 2026-11-28 絵ができた(templates/originals/dachshundlong.jpg)。名前は dachshundlong。ポストカード(縦向き)・動画の下じき・机の写真・商品画像と、Geminiに渡す横長の画像 shop/video_base/dachshundlong_gemini_16x9.png(小さめ、名前を消した)を作った。ぽち袋のPDFの名前は LonghairedDachshund.pdf
+
+## スピッツ(2026-11-28 新しく足す)
+あるある: ブラッシングをすると、もう一匹できそうなほど白い毛がとれる。となりにできた毛のかたまりを前に、本人はすっきり、ふわふわのすまし顔
+- ビション(お風呂のあと)・マルチーズ(散歩で汚れる)・サモエド(笑顔)と重ならないように、抜け毛のかたまりにした
+- 袋の名前は「Japanese Spitz」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Japanese Spitz sitting upright, seen from the front at a slight three-quarter angle, freshly brushed and looking very fluffy, neat and pleased with itself. Next to it on the floor lies a big, soft, round pile of brushed-out white fur, almost as big as a small puppy, with a simple wooden pet brush resting beside the pile. Its coat: pure white, thick, fluffy double coat with a full ruff around the neck, a plumed tail curled over its back. Small, pointed, upright triangular ears, dark almond-shaped eyes, a black nose, a fox-like pointed muzzle, a calm and satisfied expression. Realistic Japanese Spitz anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon). The fur pile has no face and is clearly just a pile of loose fur.
+The charm comes only from the real-life moment (a white dog after brushing, next to a pile of shed fur big enough to make another dog), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; the white fur suggested with fine, light sumi lines and very pale cool-gray watercolor shading so the white dog stands out clearly against the white background. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big round shiny anime eyes, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no sparkles, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: The dog, the fur pile and the brush only, centered, filling about 60% of the canvas height and no more than 65% of the canvas width (a compact shape), with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog and the fur pile.
+
+TEXT: Write only the breed name "Japanese Spitz" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Japanese Spitz. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
