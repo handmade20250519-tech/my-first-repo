@@ -99,3 +99,5 @@ uchinoko-aruaru_shihtzu_pochi.zip
 3. shop/listing_shihtzu_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> shihtzu` で作った。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Shih Tzu」
+- 2026-11-28 ポストカード(縦向き): もとの絵 templates/originals/shihtzu.jpg。今のぽち袋(check/front_shihtzu_blank.png)に合わせて、まんが風のきらきら(右上と目の横)を消し、左右反転した shihtzu_flip.png から作った(しっぽが左)。`make_postcard.py ... full/letter --label "Shih Tzu"`。商品画像 shop/listing_shihtzu_postcard.jpg、机の写真 shop/scene_shihtzu_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/shihtzu_gemini_16x9.png
+
