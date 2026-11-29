@@ -709,6 +709,7 @@ OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready 
 あるある: ライオンのようなたてがみで、どっしり。なでようとしても「ふむ」と知らん顔。でも、あくびをした口の中は、びっくりするほど青い舌
 - すわってあくびをする場面。たてがみと青い舌(チャウチャウだけの特ちょう)が両方見える
 - 袋の名前は「Chow Chow」
+- ぽち袋のPDFの名前: ChowChow.pdf(スペースなし)
 
 ```
 Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
