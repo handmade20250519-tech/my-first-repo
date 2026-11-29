@@ -704,3 +704,24 @@ TEXT: Write only the breed name "Borzoi" once, in small, simple, neat hand-lette
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## チャウチャウ(2026-11-29 新しく足す)
+あるある: ライオンのようなたてがみで、どっしり。なでようとしても「ふむ」と知らん顔。でも、あくびをした口の中は、びっくりするほど青い舌
+- すわってあくびをする場面。たてがみと青い舌(チャウチャウだけの特ちょう)が両方見える
+- 袋の名前は「Chow Chow」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Chow Chow sitting heavily and squarely on the floor, seen from the front at a slight three-quarter angle, in the middle of a big, lazy yawn: its mouth is wide open, showing its distinctive blue-black tongue, and its small deep-set eyes are squeezed almost shut. Its coat: a thick, fluffy, red-gold (cinnamon) double coat with a huge lion-like mane around the head and neck, a broad flat skull, small rounded upright ears almost hidden in the mane, a short broad muzzle with a black nose, sturdy straight legs and a fluffy tail curled over its back. Realistic Chow Chow anatomy and proportions, dignified and bear-like, exactly like a real adult dog (NOT a puppy, NOT a cartoon).
+The charm comes only from the real-life moment (a proud, lion-maned dog caught in a huge yawn that reveals its surprising blue tongue), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the thick mane painted with layered washes and fine flowing brush strokes; the tongue in a muted dark blue-gray. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny eyes, no blush on the cheeks, no thick uniform outlines, no motion lines, no "yawn" symbols, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, filling about 55% of the canvas height and no more than 60% of the canvas width (a compact, upright shape), with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog.
+
+TEXT: Write only the breed name "Chow Chow" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Chow Chow. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
