@@ -107,3 +107,4 @@ uchinoko-aruaru_borzoi_pochi.zip
 - ポストカードは横向き(絵が横長)。Geminiに渡す横長の画像 shop/video_base/borzoi_gemini_16x9.png。場面写真のもと(templates/scenes/45.jpg)がなかったので、前の scene_borzoi_1.jpg から作り直して新しい袋を貼った(写真は仰向けのボルゾイのまま)
 - ユーザーは仰向けの絵にしたい → 仰向けを強く書いた指示文で作り直した(templates/originals/borzoi.jpg、仰向けで4本の足が宙。前の丸くなった絵は borzoi_v1_curled.jpg)。あるある「貴族の寝相」のまま。紙の色を白にした borzoi_clean.png からポストカード(横向き)・動画の下じき・Geminiに渡す横長の画像を作り直した。ぽち袋はユーザーがCanvaで作り直し中(Borzoi.pdf)。届いたら listing_borzoi_1/3 と場面写真(仰向けの写真なので合う)を作り直す
 
+- 2026-11-29 作り直したぽち袋のPDF(Borzoi.pdf、仰向けの絵)から listing_borzoi_1/3 と check/front_borzoi_blank.png を作り直し、場面写真(45.jpg)にも貼り直した。袋の絵は大きく、左はしで後ろ足としっぽが切れている
