@@ -15,6 +15,7 @@ uchinoko-aruaru_abyssinian_pochi.zip(中身: x)
 - 絵(templates/originals/abyssinian.jpg)は、名前の文字が、棚からたれたしっぽの横(しっぽより上)にあり、いつもの「いちばん下の行の名前を消す」ができないので、名前だけ手で消した abyssinian_noname.png を作り、strip_name をとばして make_postcard / make_video_base を動かした
 - ポストカード(縦向き): 商品画像 shop/listing_abyssinian_postcard.jpg、机の写真 shop/scene_abyssinian_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/abyssinian_gemini_16x9.png
 - 2026-11-29 ぽち袋のPDF(Abyssinian.pdf、templates/pdf/)から listing_abyssinian_1/3 と check/front_abyssinian_blank.png を作った。6ページとも64×95mm。袋の名前は赤茶色の書体
+- 2026-11-29 場面写真: templates/scenes/319.jpg(ユーザーがGeminiで作った)に front_abyssinian_pad.png(0.60)を貼った → shop/scene_abyssinian_1_note.jpg
 - 商品画像の並び: 1 listing_abyssinian_1.jpg → 2 listing_abyssinian_video.jpg → 3 listing_abyssinian_3.jpg → 4 listing_abyssinian_postcard.jpg → 5 scene_abyssinian_1_note.jpg → 6 scene_abyssinian_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
