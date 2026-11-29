@@ -667,3 +667,23 @@ TEXT: Write only the breed name "Abyssinian" once, in small, simple, neat hand-l
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## ボルゾイ(描き直し、2026-11-29)
+前の絵(まんが風:きらきら・ほっぺの赤み・動きの線)を墨絵に描き直す。あるあるは同じ「貴族の寝相」(外では優雅なのに、家では仰向けで長い足を折り曲げた不思議な寝相。顔だけは気品のある真顔)。袋の名前は「Borzoi」
+- 長い体が横に広がりすぎないよう、ななめから見て、足を上に折り曲げた形でまとめる
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Borzoi lying on its back on the floor, fast asleep, seen at a three-quarter angle. Its long, slender legs are folded and bent in different directions up in the air in a funny, relaxed tangle, while its long, narrow, elegant head rests on the floor in profile with the eyes peacefully closed and a calm, dignified, aristocratic expression, as if it were still posing for a portrait. Its coat: long, silky, wavy white coat with soft pale-gray and cream patches, a feathered tail curving along the floor. A deep chest, a slim waist and a long, narrow muzzle with a black nose, small folded ears. Realistic Borzoi anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon).
+The charm comes only from the real-life moment (an elegant aristocratic hound sleeping belly-up with its long legs folded every which way, yet its face still noble), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; the silky white coat suggested with fine, flowing sumi lines and very pale gray and cream washes so the white dog stands out clearly against the white background. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no sparkles, no "z" sleep marks, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, filling about 50% of the canvas height and no more than 75% of the canvas width (a compact shape: the legs folded up, NOT a long stretched-out body), with generous empty space around it. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog.
+
+TEXT: Write only the breed name "Borzoi" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Borzoi. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
