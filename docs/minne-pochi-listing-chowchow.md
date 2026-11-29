@@ -14,6 +14,7 @@ uchinoko-aruaru_chowchow_pochi.zip(中身: x)
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/chowchow.jpg chowchow full/letter --label "Chow Chow"`。商品画像 shop/listing_chowchow_postcard.jpg、机の写真 shop/scene_chowchow_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/chowchow_gemini_16x9.png
 - 2026-11-29 ぽち袋のPDF(ChowChow.pdf、templates/pdf/。届いたファイルの名前は Chow_Chow.pdf)から listing_chowchow_1/3 と check/front_chowchow_blank.png を作った。6ページとも64×95mm。袋の名前は灰茶色の書体
+- 2026-11-29 場面写真: templates/scenes/325.jpg(ユーザーがGeminiで作った)に front_chowchow_pad.png(0.60)を貼った → shop/scene_chowchow_1_note.jpg
 - 商品画像の並び: 1 listing_chowchow_1.jpg → 2 listing_chowchow_video.jpg → 3 listing_chowchow_3.jpg → 4 listing_chowchow_postcard.jpg → 5 scene_chowchow_1_note.jpg → 6 scene_chowchow_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
