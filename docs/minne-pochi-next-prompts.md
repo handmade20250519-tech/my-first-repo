@@ -625,3 +625,24 @@ TEXT: Write only the name "Brown Tabby" once, in small, simple, neat hand-letter
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## ボストンテリア(2026-11-29 新しく足す)
+あるある: 大きな丸い目で、じーっとこちらを見つめて、首をこてん。「アメリカの紳士」と呼ばれる白黒のタキシード柄なのに、表情はいつもびっくり顔
+- フレブル(へそ天)・パグ・ブルドッグ(すわりこみ)と重ならないように、タキシード柄の紳士がきちんとすわって、丸い目で首をかしげる場面にした
+- 袋の名前は「Boston Terrier」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Boston Terrier sitting neatly upright like a little gentleman, seen from the front at a slight three-quarter angle, tilting its head to one side and looking straight at the viewer with its large, round, dark eyes, giving a slightly surprised, curious expression. Its coat: short, smooth black coat with crisp white "tuxedo" markings: a white blaze between the eyes, a white muzzle, a white chest and white front legs. Large upright bat-like ears, a short square muzzle with a black nose, a compact, muscular body and a short tail. Realistic Boston Terrier anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon).
+The charm comes only from the real-life moment (a dapper tuxedo-coated dog tilting its head with big round eyes), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; the black coat painted with rich, layered sumi ink washes that keep a soft sheen, the white markings left as clean paper with very pale gray shading. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny anime eyes, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no bow tie, no clothes, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, filling about 55% of the canvas height and no more than 55% of the canvas width (a compact, upright shape), with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog.
+
+TEXT: Write only the breed name "Boston Terrier" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Boston Terrier. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
