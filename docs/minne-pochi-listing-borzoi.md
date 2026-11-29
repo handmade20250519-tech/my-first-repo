@@ -105,5 +105,5 @@ uchinoko-aruaru_borzoi_pochi.zip
 - おもて・うしろを並べた画像は作らない(左右両方にはみ出すので3枚必要になる。はみ出しは説明文で伝えれば十分、とユーザーが判断)
 - 2026-11-29 絵をまんが風から墨絵に描き直した(templates/originals/borzoi.jpg)。指示文は仰向けの寝相だったが、できた絵は横向きに丸くなって眠る姿。新しいぽち袋のPDF(Borzoi.pdf、templates/pdf/)から listing_borzoi_1/3 と check/front_borzoi_blank.png を作り直した(袋の絵は大きく、左はしで体が切れている)
 - ポストカードは横向き(絵が横長)。Geminiに渡す横長の画像 shop/video_base/borzoi_gemini_16x9.png。場面写真のもと(templates/scenes/45.jpg)がなかったので、前の scene_borzoi_1.jpg から作り直して新しい袋を貼った(写真は仰向けのボルゾイのまま)
-- あるある・説明文と、場面写真を新しい絵(丸くなって眠る)に合わせるか、ユーザーに相談中
+- ユーザーは仰向けの絵にしたい → 仰向けを強く書いた指示文で作り直した(templates/originals/borzoi.jpg、仰向けで4本の足が宙。前の丸くなった絵は borzoi_v1_curled.jpg)。あるある「貴族の寝相」のまま。紙の色を白にした borzoi_clean.png からポストカード(横向き)・動画の下じき・Geminiに渡す横長の画像を作り直した。ぽち袋はユーザーがCanvaで作り直し中(Borzoi.pdf)。届いたら listing_borzoi_1/3 と場面写真(仰向けの写真なので合う)を作り直す
 
