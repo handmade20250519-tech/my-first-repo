@@ -726,3 +726,24 @@ TEXT: Write only the breed name "Chow Chow" once, in small, simple, neat hand-le
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## シャム(2026-11-29 新しく足す)
+あるある: とにかくおしゃべり。ごはんの時間が近づくと、家族の足もとにきちんとすわって、こちらを見上げながら「にゃーお」と大きな声で話しかけてくる。返事をすると、また返事が返ってくる
+- 口を少し開けて鳴いている顔。シャムの青い目と、顔・耳・足・しっぽの先のこい色(ポイント)が見えるように、すわって見上げる形
+- 袋の名前は「Siamese」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real cat for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Siamese cat sitting neatly upright, seen from the front at a slight three-quarter angle, looking up at the viewer and meowing loudly, its mouth open in a clear "meow", as if it is talking and asking for dinner. Its coat: short, sleek cream-colored body with dark seal-brown "points" on the face mask, ears, legs and tail. A slender, elegant body, a wedge-shaped face, large pointed ears, and striking almond-shaped bright blue eyes with narrow vertical slit pupils and a thin dark line around each eye, fine whiskers, and a long thin tail wrapped neatly around its front paws. Realistic Siamese anatomy and proportions, exactly like a real adult cat (NOT a kitten, NOT a cartoon).
+The charm comes only from the real-life moment (a talkative Siamese loudly "talking" to its family at dinnertime), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real cats, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the dark points painted with soft, layered sumi ink that fades gently into the cream body; the eyes in a clear, soft blue. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny anime eyes, no blush on the cheeks, no thick uniform outlines, no motion lines, no speech bubbles, no musical notes, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One cat only, centered, filling about 55% of the canvas height and no more than 55% of the canvas width (a compact, upright shape), with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the cat.
+
+TEXT: Write only the breed name "Siamese" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the cat, about 6% of the canvas height, on a single line. Spell it exactly: Siamese. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
