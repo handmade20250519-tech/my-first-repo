@@ -646,3 +646,24 @@ TEXT: Write only the breed name "Boston Terrier" once, in small, simple, neat ha
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## アビシニアン(2026-11-29 新しく足す)
+あるある: 家でいちばん高い所が自分の場所。本棚や冷蔵庫の上から、すらっとした体で家族を見下ろして、得意そう
+- メインクーン(箱)・ベンガル(水)と重ならないように、高い所にした。高い棚の上ですわって見下ろす形は、たてに収まる
+- 袋の名前は「Abyssinian」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real cat for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Abyssinian cat sitting upright and elegantly on top of a simple, plain wooden shelf (only the top edge of the shelf is shown, like a short wooden plank), looking down toward the viewer with a calm, proud, slightly superior expression, as if this high place belongs to it. Its long, slender tail hangs down over the edge of the shelf. Its coat: short, warm ruddy-orange "ticked" coat (each hair banded, giving a soft shimmering, sandy look), slightly darker along the spine and tail tip, with paler cream fur on the chest and chin. A slim, athletic, graceful body with long legs, large alert pointed ears, a wedge-shaped face, and large almond-shaped golden-green eyes with narrow vertical slit pupils and a thin dark line around each eye, a small brick-red nose and fine whiskers. Realistic Abyssinian anatomy and proportions, exactly like a real adult cat (NOT a kitten, NOT a cartoon).
+The charm comes only from the real-life moment (a sleek cat proudly looking down from the highest spot in the house), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real cats, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the ticked coat suggested with fine, layered warm brush strokes. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny eyes, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One cat and the shelf edge only, centered, filling about 60% of the canvas height and no more than 60% of the canvas width (a compact, upright shape), with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no wall, no room; only the short wooden shelf edge under the cat.
+
+TEXT: Write only the breed name "Abyssinian" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the shelf, about 6% of the canvas height, on a single line. Spell it exactly: Abyssinian. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
