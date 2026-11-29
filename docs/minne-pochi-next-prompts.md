@@ -747,3 +747,24 @@ TEXT: Write only the breed name "Siamese" once, in small, simple, neat hand-lett
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## コッカースパニエル(2026-11-29 新しく足す。アメリカン・コッカー)
+あるある: 食いしん坊。ごはんを食べ終わると、からっぽのお皿の前にきちんとすわって、うるうるの目でじっと見上げる。「おかわりは?」。長いふわふわの耳が、お皿のふちにかかっている
+- アフガン(スヌード)と重ならないように、耳ではなく「おかわり待ち」の顔にした
+- 袋の名前は「Cocker Spaniel」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult American Cocker Spaniel sitting neatly upright right behind a simple, plain, empty food bowl, seen from the front at a slight three-quarter angle, looking up at the viewer with big, dark, pleading, soulful eyes, as if asking "Is there any more?". Its long, silky, wavy ears hang down so low that the tips touch the rim of the empty bowl. Its coat: soft buff-gold (light golden) long silky coat with feathering on the ears, chest and legs, a rounded head, a short square muzzle with a black nose. Realistic American Cocker Spaniel anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon). The bowl is plain and empty, with no writing.
+The charm comes only from the real-life moment (a food-loving dog sitting politely by its empty bowl, begging for seconds with big eyes), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the long silky ears and feathering painted with layered washes and fine flowing brush strokes. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny anime eyes, no tears, no blush on the cheeks, no thick uniform outlines, no motion lines, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: The dog and the bowl only, centered, filling about 55% of the canvas height and no more than 60% of the canvas width (a compact, upright shape), with generous empty space around it, especially above the head. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog and the bowl.
+
+TEXT: Write only the breed name "Cocker Spaniel" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Cocker Spaniel. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
