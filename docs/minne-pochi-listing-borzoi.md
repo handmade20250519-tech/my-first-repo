@@ -103,3 +103,7 @@ uchinoko-aruaru_borzoi_pochi.zip
 4. shop/scene_borzoi_1_note.jpg(場面写真。注記なしは scene_borzoi_1.jpg)
    - Geminiの袋が本物より少し細長かった(幅:高さ=0.64)。絵は幅に合わせて袋の下にそろえ、上の余りは紙の白にした
 - おもて・うしろを並べた画像は作らない(左右両方にはみ出すので3枚必要になる。はみ出しは説明文で伝えれば十分、とユーザーが判断)
+- 2026-11-29 絵をまんが風から墨絵に描き直した(templates/originals/borzoi.jpg)。指示文は仰向けの寝相だったが、できた絵は横向きに丸くなって眠る姿。新しいぽち袋のPDF(Borzoi.pdf、templates/pdf/)から listing_borzoi_1/3 と check/front_borzoi_blank.png を作り直した(袋の絵は大きく、左はしで体が切れている)
+- ポストカードは横向き(絵が横長)。Geminiに渡す横長の画像 shop/video_base/borzoi_gemini_16x9.png。場面写真のもと(templates/scenes/45.jpg)がなかったので、前の scene_borzoi_1.jpg から作り直して新しい袋を貼った(写真は仰向けのボルゾイのまま)
+- あるある・説明文と、場面写真を新しい絵(丸くなって眠る)に合わせるか、ユーザーに相談中
+
