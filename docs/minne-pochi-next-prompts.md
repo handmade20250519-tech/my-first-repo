@@ -606,3 +606,22 @@ TEXT: No text, no letters, no numbers, no signature, no watermark anywhere.
 
 OUTPUT: Highest available resolution, 2:3 portrait. Crisp, print-ready artwork.
 ```
+
+## キジトラ(描き直し、2026-11-29)
+前の絵(まんが風:太い輪郭・にっこり口・丸い顔)を、ほかの子と同じ墨絵の書き方に描き直す。あるあるは同じ「入れそうな所には入る」。小さすぎる紙袋に入って、顔と前足だけ出して満足げ。袋の名前は「Brown Tabby」のまま
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real cat for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult brown mackerel tabby cat that has squeezed itself into a small plain paper bag lying on its side, a bag that is clearly much too small for it. Only the cat's head and two front paws poke out of the opening; the rest of its body and its tail are hidden inside the bag, which bulges into a tight, overstuffed shape. The paper is opaque: the cat's body does not show through it. The cat looks out at the viewer with a calm, completely satisfied expression, as if the bag was made just for it. Its face: a real cat face with small triangular pointed ears, almond-shaped yellow-green eyes with narrow vertical slit pupils, relaxed half-closed lids, a thin dark line around each eye, a small pink nose, a small closed cat mouth, and fine white whiskers. Coat: warm brown-gray with dark mackerel stripes and a clear "M" mark on the forehead, a little white on the chin. Realistic cat anatomy and proportions, exactly like a real adult cat (NOT a kitten, NOT a cartoon). The bag is plain kraft or white paper with no printing.
+The charm comes only from the real-life moment (a cat squeezed into a bag that is far too small, looking very pleased), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real cats, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the tabby stripes painted with soft sumi ink strokes and fine fur brushwork. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized round head, no big shiny eyes, no smiling "ω" mouth line, no blush on the cheeks, no thick uniform outlines, no motion lines, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One cat and one bag only, centered, filling about 50% of the canvas height and no more than 70% of the canvas width, with generous empty space around it, especially above the ears. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the bag.
+
+TEXT: Write only the name "Brown Tabby" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the bag, about 6% of the canvas height, on a single line. Spell it exactly: Brown Tabby. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
