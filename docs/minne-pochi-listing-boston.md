@@ -14,6 +14,7 @@ uchinoko-aruaru_boston_pochi.zip(中身: x)
 ## 商品画像
 - ポストカード(縦向き): `make_postcard.py templates/originals/boston.jpg boston full/letter --label "Boston Terrier"`。商品画像 shop/listing_boston_postcard.jpg、机の写真 shop/scene_boston_postcard_note.jpg。Geminiに渡す横長の画像 shop/video_base/boston_gemini_16x9.png
 - 2026-11-29 ぽち袋のPDF(BostonTerrier.pdf、templates/pdf/。届いたファイルの名前は Boston_Terrier.pdf)から listing_boston_1/3 と check/front_boston_blank.png を作った。6ページとも64×95mm。袋の名前・文字は黒っぽい灰色の書体
+- 2026-11-29 場面写真: templates/scenes/320.jpg(ユーザーがGeminiで作った)に front_boston_pad.png(0.61)を貼った → shop/scene_boston_1_note.jpg
 - 商品画像の並び: 1 listing_boston_1.jpg → 2 listing_boston_video.jpg → 3 listing_boston_3.jpg → 4 listing_boston_postcard.jpg → 5 scene_boston_1_note.jpg → 6 scene_boston_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
