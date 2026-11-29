@@ -103,3 +103,6 @@ uchinoko-aruaru_kijitora_pochi.zip
 3. shop/listing_kijitora_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> kijitora` で作った(最初に届いたPDFは1ページだけだったので、6ページのPDFを送り直してもらった)。袋の表は6ページとも64×95mm。絵の位置は12か所で0.5mm以内にそろっていた
+- 2026-11-29 絵をまんが風から墨絵に描き直した(templates/originals/kijitora.jpg。指示文は minne-pochi-next-prompts.md の「キジトラ(描き直し)」)。紙袋に入って顔と前足を出す。しっぽの先が袋から出ている。新しいぽち袋のPDF(BrownTabby.pdf、templates/pdf/。届いたファイルの名前は Brown_Tabby.pdf)から listing_kijitora_1/3 と check/front_kijitora_blank.png を作り直した
+- ポストカード(縦向き)・Geminiに渡す横長の画像 shop/video_base/kijitora_gemini_16x9.png を作った。場面写真のもと(templates/scenes/114.jpg)がなくなっていたので、前の scene_kijitora_1.jpg の袋を白紙にもどして作り直し、新しい袋の絵を貼った
+
