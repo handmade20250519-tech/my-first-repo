@@ -33,7 +33,7 @@
 |---|---|
 | クリアスマホケース | 〇〇_text_clear.png |
 | 白いスマホケース | 〇〇_text.png |
-| ステッカー | 〇〇_text_clear_goods.png |
+| ステッカー | 〇〇_sticker.png(絵と文字をひとつの白いふちでつつんだもの。`make_suzuri_sticker.py`) |
 | トートバッグ(生成り) | 〇〇_text_goods.png |
 | マグカップ(白) | 〇〇_text_goods.png |
 
