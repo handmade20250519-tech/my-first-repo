@@ -26,6 +26,9 @@ BREEDS = {  # 名前: 文字に入れる犬種・猫種名
     "maltipoo": "マルプー", "mike": "三毛猫", "newfoundland": "ニューファンドランド", "papillon": "パピヨン",
     "samoyed": "サモエド", "shiba": "柴犬", "sphynx": "スフィンクス", "stbernard": "セントバーナード",
     "toypoodle": "トイプードル",
+    # 2026-11-30 ユーザーが送った元絵(templates/originals)
+    "chin": "狆", "sabi": "サビ猫", "pug": "パグ", "scottish": "スコティッシュフォールド", "chihuahua": "チワワ",
+    "russianblue": "ロシアンブルー", "norwegian": "ノルウェージャン", "husky": "ハスキー",
 }
 
 
