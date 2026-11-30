@@ -91,7 +91,7 @@ Photorealistic, shallow depth of field, gentle shadows, calm muted colors. No pe
 ```
 
 ## ZIPの名前
-uchinoko-aruaru_labrador_pochi.zip
+uchinoko-aruaru_labrador_pochi.zip(中身: x)
 
 ## 商品画像
 1. shop/listing_labrador_1.jpg(デザイン見本)

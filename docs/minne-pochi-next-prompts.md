@@ -787,3 +787,12 @@ TEXT: Write only the breed name "Border Collie" once, in small, simple, neat han
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## ラブラドール(動画・2026-11-30)
+Geminiに shop/video_base/labrador_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+ラブラドールが銀色の器をくわえたまま、うれしそうにしっぽを左右に大きくふります。その場で前足を交互に小さく足踏みし、頭も少し上下にゆれます。こちらへ近づいたり、大きくなったりはしません。器は口から落としません。
+しっぽのまわりの動きの線は消してください。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog in frame.
+```
