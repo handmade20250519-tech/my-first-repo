@@ -10,6 +10,7 @@ from scipy import ndimage
 HERE = Path(__file__).parent
 GROW = 180   # いったん広げる量(px)。絵と文字のすき間をうめる
 BORDER = 45  # 最後に残す白いふちの太さ(px)
+SMOOTH = 90  # ふちをなめらかにする強さ(大きいほどゆるやかな曲線)
 
 
 def main(name):
@@ -22,6 +23,11 @@ def main(name):
     grown = ndimage.distance_transform_edt(~m) <= GROW
     grown = ndimage.binary_fill_holes(grown)
     shape = ndimage.distance_transform_edt(grown) > (GROW - BORDER)
+    # ふちをゆるやかな曲線にする: 形をぼかして、絵と文字が必ず白の内側に入る高さで切る
+    f = ndimage.gaussian_filter(shape.astype(np.float32), SMOOTH)
+    keep = ndimage.distance_transform_edt(~m) <= BORDER * 0.6  # 絵と文字のまわりに最低限残す白
+    t = min(0.5, float(f[keep].min()) - 0.01)
+    shape = f >= t
     mask = Image.fromarray((shape * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))
     white = Image.new("RGBA", im.size, (255, 255, 255, 255)); white.alpha_composite(im)
     out = white.convert("RGB"); out.putalpha(mask)
