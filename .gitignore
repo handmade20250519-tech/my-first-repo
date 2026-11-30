@@ -1,1 +1,4 @@
 __pycache__/
+
+# SUZURIの画像は大きいので入れない(shop/make_suzuri_all.py で作り直せる)
+shop/suzuri/

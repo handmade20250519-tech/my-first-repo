@@ -47,9 +47,9 @@ def goods(name):
 
 def one(name):
     src = source(name)
-    if any(src.name.endswith(x) for x in ("_noname.png", "_clean.png")):
+    if src.name.endswith("_noname.png"):
         sp.main(src, name)  # 名前を消してある絵
-    else:
+    else:  # _clean.png も名前が残っていることがある(ベドリントン・シェルティ・ウエスティ・ボルゾイ)
         try:
             sp.main(src, name, label="x")  # 絵の下の名前を消す
         except SystemExit:
