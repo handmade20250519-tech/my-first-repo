@@ -117,4 +117,6 @@ uchinoko-aruaru_bordercollie_pochi.zip
 4. shop/scene_bordercollie_1_note.jpg(場面写真。注記なしは scene_bordercollie_1.jpg)
 5. shop/scene_bordercollie_2_note.jpg(おもて=おとしだま、うしろ=ユーザーが撮った組み立てた袋の写真を整えたもの。注記なしは scene_bordercollie_2.jpg)
    - うしろの写真の整え方: `IMG_DIR=… python3 shop/clean_back_photo.py 16.jpg bordercollie "90,93 903,93 967,1322 95,1324"`(まっすぐにして、部屋の暗さ・しわの影を消し、紙を白くそろえる)
+- 2026-11-30 絵を墨絵に描き直した(templates/originals/bordercollie.jpg。指示文は minne-pochi-next-prompts.md の「ボーダーコリー(描き直し)」)。新しいぽち袋のPDF(BorderCollie.pdf、templates/pdf/。届いたファイルの名前は Border_Collie.pdf)から listing_bordercollie_1/3 と check/front_bordercollie_blank.png を作り直した
+- ポストカード(横向き。絵が横長)・Geminiに渡す横長の画像 shop/video_base/bordercollie_gemini_16x9.png を作った。場面写真1のもと(templates/scenes/12.jpg)がなかったので、前の scene_bordercollie_1.jpg から作り直して新しい袋を貼った。場面写真2(scene_bordercollie_2、組み立てた袋のうしろ+おもて)は前の袋のままなので、使わない
 
