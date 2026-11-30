@@ -768,3 +768,22 @@ TEXT: Write only the breed name "Cocker Spaniel" once, in small, simple, neat ha
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## ボーダーコリー(描き直し、2026-11-30)
+前の絵(まんが寄り:目の横のきらきら・太めの線)を墨絵に描き直す。あるあるは同じ「働き者のにらみ」(羊がいなくても、ボールを一か所に集めて、低く伏せたまま鋭いまなざしで見張る)。袋の名前は「Border Collie」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Border Collie in its classic herding crouch: lying low with its front legs stretched forward and its chest close to the floor, head lowered and level with its shoulders, staring intensely with a sharp, focused, unblinking "herding eye" at three small balls it has gathered neatly together in front of its paws, as if keeping them in place like sheep. Its coat: medium-length black and white coat (black body and ears, white blaze down the face, white collar, chest, legs and tail tip), semi-erect ears tipped forward, warm brown eyes, a slim athletic body and a feathered tail held low. Realistic Border Collie anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon). The balls are small, plain, softly colored (muted red, blue and yellow), with no patterns or logos.
+The charm comes only from the real-life moment (a hard-working herding dog with no sheep, intensely "herding" its balls instead), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; the black coat painted with rich, layered sumi ink washes, the white areas left as clean paper with very pale gray shading; soft, transparent watercolor for the balls. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big shiny anime eyes, no blush on the cheeks, no thick uniform outlines, no motion lines, no sparkles, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: The dog and the balls only, seen from the front at a three-quarter angle so the body is not too long, centered, filling about 45% of the canvas height and no more than 75% of the canvas width, with generous empty space around it. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the dog and the balls.
+
+TEXT: Write only the breed name "Border Collie" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Border Collie. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
