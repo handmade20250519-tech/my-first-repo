@@ -89,7 +89,7 @@ uchinoko-aruaru_cocker_pochi.zip(中身: CockerSpaniel.pdf、postcard_cocker_ful
 - 元絵 templates/originals/cocker.jpg。ポストカード(縦向き)・Geminiに渡す横長の画像 shop/video_base/cocker_gemini_16x9.png
 - 2026-11-30 ぽち袋のPDF(CockerSpaniel.pdf、templates/pdf/。届いたファイルの名前は Cocker_Spaniel.pdf)から listing_cocker_1/3 と check/front_cocker_blank.png を作った。6ページとも64×95mm
 - ポストカードの商品画像 shop/listing_cocker_postcard.jpg、机の写真 shop/scene_cocker_postcard_note.jpg
-- 場面写真(scene_cocker_1)は、Geminiで場面の画像ができたら作る
+- 2026-11-30 場面写真: templates/scenes/351.jpg(ユーザーがGeminiで作った)に front_cocker_pad.png(0.61)を貼った → shop/scene_cocker_1_note.jpg
 - 商品画像の並び: 1 listing_cocker_1.jpg → 2 listing_cocker_video.jpg → 3 listing_cocker_3.jpg → 4 listing_cocker_postcard.jpg → 5 scene_cocker_1_note.jpg → 6 scene_cocker_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
