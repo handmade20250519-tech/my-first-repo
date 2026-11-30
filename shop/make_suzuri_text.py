@@ -1,4 +1,4 @@
-"""SUZURI用: 絵の下に「世界一可愛いのは/<犬種名>」の文字を入れたPNGを作る。
+"""SUZURI用: 絵の下に「世界一かわいいのは/<犬種名>」の文字を入れたPNGを作る。
 <名前>_text.png      … 背景は透明。白・生成りのアイテム、白いケース用
 <名前>_text_clear.png … 絵と文字の形に白をしいたもの。クリアケース・濃い色のアイテム用
 どちらもスマホケースの縦長(2000×4100)。使い方: python3 make_suzuri_text.py <名前> <犬種名(日本語)>"""
@@ -12,7 +12,7 @@ HERE = Path(__file__).parent
 FONT = HERE / "fonts" / "KleeOne-SemiBold.ttf"  # OFL。商品に使ってよい
 INK = (64, 60, 58, 255)
 W, H = 2000, 4100
-LINE1 = "世界一可愛いのは"
+LINE1 = "世界一かわいいのは"
 
 
 def main(name, breed):
