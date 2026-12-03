@@ -14,7 +14,7 @@ BREEDS = {  # 名前: 文字に入れる犬種・猫種名
     "basset": "バセットハウンド", "beagle": "ビーグル", "bedlington": "ベドリントンテリア", "bengal": "ベンガル",
     "bordercollie": "ボーダーコリー", "borzoi": "ボルゾイ", "boston": "ボストンテリア", "bulldog": "ブルドッグ",
     "cavalier": "キャバリア", "chipoo": "チワプー", "chowchow": "チャウチャウ", "cocker": "コッカースパニエル",
-    "corgi": "コーギー", "dachshund": "ダックスフンド", "dachshundlong": "ダックスフンド", "wire": "ワイヤーダックス",
+    "corgi": "コーギー", "dachshund": "スムースダックス", "dachshundlong": "ロングダックス", "wire": "ワイヤーダックス",
     "dalmatian": "ダルメシアン", "frenchbulldog": "フレンチブルドッグ", "germanshepherd": "ジャーマンシェパード",
     "kijitora": "キジトラ", "labrador": "ラブラドール", "mainecoon": "メインクーン", "maltese": "マルチーズ",
     "mameshiba": "豆柴", "pekingese": "ペキニーズ", "pomeranian": "ポメラニアン", "sabatora": "サバトラ",
