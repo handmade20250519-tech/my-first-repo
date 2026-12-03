@@ -103,3 +103,10 @@ Geminiに shop/video_base/greatdane_gemini_16x9.png を渡す(新しいチャッ
 小さなベッドからはみ出して寝ているグレートデーンが、ぐっすり眠ったまま、ゆっくり深く息をして、おなかと背中が静かにふくらんだり、しぼんだりします。ときどき耳がぴくっと動き、ベッドの外に垂れたしっぽの先が、ほんの少しだけゆれます。目は閉じたままで、起きません。ベッドは動きません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog in frame.
 ```
+- 2026-12-03 新しいぽち袋のPDF(templates/pdf/GreatDane.pdf。底ののりしろ15mmの型、表64.1×95.1mm)が届いた。listing_greatdane_1/3、check/front_greatdane_blank.png を作り直した
+- うしろに回る絵の確かめ(印刷できないので計算。`POCHI_BOTTOM=15 POCHI_GRAY_ART=1 check_wraparound.py`、6ページとも): 絵の上に赤はなし(赤いのは、のりしろの灰色の帯だけ)→ check/wrap_greatdane.png
+  - 左の折り返し①に回る絵(おしり・しっぽ・ベッド)は、おもての左の折り目から最大21.5mm。右の折り返し②が重なるのは折り目から32mmより先なので、約10mmの余裕
+  - しっぽの先(影を含む)は袋の底から17.0mm。底ののりしろ③(15mm)より約2mm上で、隠れない(余裕は2mmと小さい)
+  - 絵のいちばん上は袋の上から23.8mm。ふた④(20mm)より約4mm下で、隠れない
+- 裏とおもてを並べた商品画像 listing_greatdane_5.jpg(make_back_listing.py)
+- PDFの袋の外(下の余白)に、小さな「Great Dane」の文字が残っている(切り取る部分なので、袋には出ない)
