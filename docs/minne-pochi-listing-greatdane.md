@@ -89,3 +89,17 @@ uchinoko-aruaru_greatdane_pochi.zip
 2. shop/listing_greatdane_3.jpg(6種類)
 3. shop/listing_shiba_4.jpg(作り方)
 4. shop/scene_greatdane_2_note.jpg(場面写真。左にうしろ・右におもてを並べて、裏に回ったおしりとしっぽがつながって見える。AIのイメージ画像の注記入り。ユーザーが採用)
+
+## 2026-12-03 元絵の作り直し(ポストカード・あけおめ動画を足す)
+- 漫画っぽかったので作り直した(指示文は `minne-pochi-next-prompts.md` の「グレート・デーン 作り直し」)。新しい元絵 templates/originals/greatdane.jpg(2000px)。途中の案は greatdane_v1_raw.jpg / greatdane_v1_clean.jpg
+- ポストカードは横向き: postcard/postcard_greatdane_full_yoko.pdf・letter_yoko.pdf。商品画像 shop/listing_greatdane_postcard.jpg、机の写真 shop/scene_greatdane_postcard_note.jpg(174.jpg)
+- Geminiに渡す横長の画像 shop/video_base/greatdane_gemini_16x9.png
+- ぽち袋のPDFは、ユーザーが新しい絵で作り直す(ほかと同じ64×95mmの型)。届いたら make_from_pdf.py で listing_greatdane_1/3 を作り直し、出品文も update_doc で今の形にする
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/greatdane_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+小さなベッドからはみ出して寝ているグレートデーンが、ぐっすり眠ったまま、ゆっくり深く息をして、おなかと背中が静かにふくらんだり、しぼんだりします。ときどき耳がぴくっと動き、ベッドの外に垂れたしっぽの先が、ほんの少しだけゆれます。目は閉じたままで、起きません。ベッドは動きません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog in frame.
+```
