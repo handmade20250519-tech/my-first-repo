@@ -108,3 +108,17 @@ uchinoko-aruaru_husky_pochi.zip
 5. shop/listing_husky_5.jpg(組み立てた「うら」(左)と「おもて」(右)を並べ、しっぽがつながって見えるようにした(ユーザーの希望。グレート・デーンの場面写真と同じ並び)。`python3 shop/make_back_listing.py husky しっぽ` で作った。check/front_husky.png・back_husky.png は check_wraparound.py の計算で作った図で、写真ではない)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> husky --overwrite` で、作り直したPDFから作り直した。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Siberian Husky」
 - make_from_pdf.py は、絵がページの真ん中の高さにかかると袋の線を見つけられなかったので、縦にずっと続く線だけを使うように直した(チワワ・キジトラのPDFでも同じ結果になることを確かめた)
+
+## 2026-12-03 ポストカード・あけおめ動画を足す
+- 元絵は templates/originals/husky_noname.png(名前を消してあるので、make_postcard.py / make_video_base.py は `_noname` の元絵では名前を消さないようにした)
+- ポストカードは横向き: postcard/postcard_husky_full_yoko.pdf・letter_yoko.pdf。商品画像 shop/listing_husky_postcard.jpg、机の写真 shop/scene_husky_postcard_note.jpg(174.jpg)
+- Geminiに渡す横長の画像 shop/video_base/husky_gemini_16x9.png
+- 出品文を update_doc で直すときは、今のZIPの中身の名前(husky_pochi.pdf、howto.pdf)が今のminneの出品と合っているかを先に確かめる
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/husky_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+ふせをしたハスキーが、鼻先を空に向けたまま、口を丸くあけて「ワオーン」と長く遠ぼえをします。遠ぼえに合わせて、のどと胸が少しふくらみ、口を閉じたり開けたりします。ふさふさのしっぽの先が、ゆっくり小さくゆれます。体の位置と足は動きません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog in frame. Keep the dog's eyes light blue.
+```

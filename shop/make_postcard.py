@@ -106,7 +106,7 @@ def strip_name(im):
 def main(src, name, kind, label=None):
     lay = LAYOUT[kind]
     im = whiten(Image.open(src).convert("RGB"))
-    if label:
+    if label and "_noname" not in Path(src).name:  # 名前を消してある元絵(〇〇_noname.png)は消さない
         im = strip_name(im)
     W_MM, H_MM = lay["size"]
     art = im.crop(art_box(im))

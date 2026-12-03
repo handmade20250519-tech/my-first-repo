@@ -22,7 +22,7 @@ LABEL_PX, GAP = 58, 50   # 名前の文字の大きさと、絵とのあいだ(p
 
 def main(src, name, label=None, scale=1.0):
     im = mp.whiten(Image.open(src).convert("RGB"))
-    if label:
+    if label and "_noname" not in Path(src).name:  # 名前を消してある元絵(〇〇_noname.png)は消さない
         im = mp.strip_name(im)
     art = im.crop(mp.art_box(im))
     font = ImageFont.truetype(str(mp.FONT), LABEL_PX)
