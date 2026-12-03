@@ -97,10 +97,11 @@ uchinoko-aruaru_greatdane_pochi.zip(中身: GreatDane.pdf、postcard_greatdane_f
 2. shop/listing_greatdane_video.jpg(あけおめ動画)
 3. shop/listing_greatdane_3.jpg(6種類)
 4. shop/listing_greatdane_5.jpg(裏を返すと、おしりとしっぽの続きが)
-5. shop/listing_greatdane_postcard.jpg(ポストカード)
-6. shop/scene_greatdane_postcard_note.jpg(ポストカードの机の写真)
-7. shop/listing_shiba_4.jpg(作り方)
-- 前の場面写真 scene_greatdane_2_note.jpg は前の絵の袋なので使わない。新しい場面写真ができたら、5の前に入れる
+5. shop/scene_greatdane_3_note.jpg(場面写真。2026-12-03 templates/scenes/355.jpg に front_greatdane_pad.png(0.615)を貼った)
+6. shop/listing_greatdane_postcard.jpg(ポストカード)
+7. shop/scene_greatdane_postcard_note.jpg(ポストカードの机の写真)
+8. shop/listing_shiba_4.jpg(作り方)
+- 前の場面写真 scene_greatdane_2_note.jpg は前の絵の袋なので使わない
 - 2026-12-03 動画: Geminiの動画(10秒、ズームなし)は、耳がぴんと立つ所(36〜44コマ目、164〜174コマ目)があり、グレートデーンらしくない(断耳した耳に見える)ので外した。86〜161コマ目を、行って戻る形でくり返した(つなぎ目が出ない)→ shop/video_base/greatdane_gemini_fixed.mp4
 
 ## 2026-12-03 元絵の作り直し(ポストカード・あけおめ動画を足す)
