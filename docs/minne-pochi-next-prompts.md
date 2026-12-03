@@ -796,3 +796,24 @@ Geminiに shop/video_base/labrador_gemini_16x9.png を渡す(新しいチャッ�
 しっぽのまわりの動きの線は消してください。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog in frame.
 ```
+
+## グレート・デーン 作り直し(2026-12-03 ユーザーの依頼)
+- 2026-12-03 に届いた絵(templates/originals/greatdane_raw.jpg)は水彩らしくなったが、ほっぺの赤み・キラキラ・太い均一な輪郭で、まだ漫画っぽい(ユーザーの判断)
+- トイプードルの作り直しと同じ書き方にした: 「本物の犬を見て描いた水墨淡彩」と書き、かわいさは場面(大きな体で小さなベッドに入って寝る)だけで出す。閉じた目は、本物の犬が寝ている目として書く
+- あるある(はみ出し寝)が伝わるように、ベッドは小さく、体がまわりにあふれる形はそのまま残す
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: ONLY ONE DOG IN THE PICTURE: a single real adult Great Dane, one of the largest dog breeds in the world. It is sound asleep, curled up in a round dog bed that is clearly far too small for it, as if it believes it is still a tiny lap dog. Its big body overflows the bed on every side: its back rises well above the rim, its long legs and large paws spill over the edge, its long thin tail hangs down outside the bed onto the floor, and its chin rests on the rim. Its eyes are closed in deep, peaceful sleep, exactly like a real sleeping dog: relaxed eyelids, a calm, contented face, nothing exaggerated. Realistic Great Dane anatomy and proportions, exactly like a real dog: an elegant, lean, athletic giant with a deep chest and long legs, a long rectangular head with a flat top of the skull, a clean muzzle with tight lips, natural floppy ears (not cropped), a short smooth coat. NOT a mastiff: no droopy jowls, no face wrinkles. Coat color: fawn with a black mask. The dog bed is a plain, soft pale grey-blue watercolor color and holds nothing but the dog.
+The charm comes only from the real-life moment (a giant dog happily squeezed into a bed much too small for it), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with strong variation in thickness; some edges are left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the short coat and the muscles suggested with layered washes and a few fine brush strokes; the black mask painted with soft, layered sumi ink that fades gently into the fawn coat. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii, NOT a plush toy: no oversized head, no cartoon-drawn curved eye lines, no smile line, no blush on the cheeks, no thick uniform black outlines, no thin even pen outlines, no motion lines, no sparkles, no stars, no "z" sleep marks, no symbols of any kind. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, filling about 70% of the canvas width, with generous empty space around it. Plain pure white background with no paper texture, no frame, no floor; only a very faint pale ink wash shadow under the bed.
+
+TEXT: Write only the breed name "Great Dane" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Great Dane. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
