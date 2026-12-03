@@ -123,3 +123,15 @@ Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. D
   - 絵のいちばん上は袋の上から23.8mm。ふた④(20mm)より約4mm下で、隠れない
 - 裏とおもてを並べた商品画像 listing_greatdane_5.jpg(make_back_listing.py)
 - PDFの袋の外(下の余白)に、小さな「Great Dane」の文字が残っている(切り取る部分なので、袋には出ない)
+
+## 場面写真(Geminiのプロンプト・2026-12-03 作り直し用)
+袋は真っ白で作ってもらい、本物の絵はあとで `shop/make_scene_blank.py` で貼る(袋の表は check/front_greatdane_blank.png)。
+```
+A warm, natural lifestyle photo, square 1:1. A cozy Japanese living room in soft afternoon light, with a light-wood floor. The background is softly blurred.
+
+On the floor in the front right, one small closed Japanese pochi-bukuro money envelope stands upright, propped against a small wooden box. We see only its FRONT side: one clean, flat, plain rectangle of matte white paper with crisp square corners. The flap is already closed and folded to the back, so NO flap, NO V-shaped fold, NO seam and NO fold lines are visible on the front. The rectangle is exactly 2:3 in width to height (6.4 cm wide, 9.5 cm tall), not narrower. The front is COMPLETELY BLANK: no drawing, no text, no pattern, no logo, no noshi mark. The envelope faces the camera straight on, flat and not tilted, with all four corners clearly visible and not covered by anything. It takes up about 25% of the image width, large and easy to see.
+
+In the background on the left, a real adult fawn Great Dane with a black mask and natural floppy ears is sound asleep, curled up in a round dog bed that is far too small for it: its long legs and tail hang over the edge onto the floor. Real dog, not a cartoon. No people, no hands. The dog does not touch or cover the envelope.
+
+Photorealistic, shallow depth of field, gentle shadows, calm muted colors. No text anywhere in the image.
+```
