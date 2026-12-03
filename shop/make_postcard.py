@@ -64,10 +64,12 @@ def whiten(im):
     mins = ndimage.minimum(a.min(axis=2), lab, index=idx)  # かたまりの中でいちばん濃い色
     # 繊維はうすい色(いちばん濃くても190〜235くらい)。絵と文字には墨の濃い線がある。
     # 大きくてうすいかたまり(はなれた影など)は残す(トイプードルで、大きめの繊維が残ったので足した)
-    shadow = np.isin(lab, idx[(size > 20000) & (mins >= 150)])  # 濃い線のない大きなかたまり = はなれた影
+    # 小さい絵では影のかたまりも小さいので、絵の大きさに合わせて下げる(ジャックラッセル 1160×1745 で、跳んだ足元の影が消えたため)
+    big = 20000 * min(1, H * W / (2000 * 2000))
+    shadow = np.isin(lab, idx[(size > big) & (mins >= 150)])  # 濃い線のない大きなかたまり = はなれた影
     # 小さい絵(秋田犬 2000×1091)では、名前の文字1つ1つが600画素より小さく、消えてしまったので、絵の大きさに合わせて下げる
     small = 600 if H * W >= 2000 * 2000 else 150
-    keep = np.isin(lab, idx[((size > small) & (mins < 150)) | (size > 20000)])
+    keep = np.isin(lab, idx[((size > small) & (mins < 150)) | (size > big)])
     keep = ndimage.binary_dilation(keep, iterations=8)
     a[~keep] = 255
     # 絵につながって残った繊維(ごくうすい筋)も白にする。絵の線や色から少しはなれた、ほぼ白(225以上)のところだけ

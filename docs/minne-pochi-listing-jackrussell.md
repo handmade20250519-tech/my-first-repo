@@ -102,3 +102,19 @@ uchinoko-aruaru_jackrussell_pochi.zip
 4. shop/scene_jackrussell_1_note.jpg(場面写真。注記なしは scene_jackrussell_1.jpg)
    - Geminiの袋が本物より細長かった(幅:高さ=0.62)。絵は幅に合わせて袋の下にそろえ、上の余りは紙の白にした
 
+
+## 2026-12-03 ポストカード・あけおめ動画を足す
+- もとの絵は小さかった(ライブラリは320px、ぽち袋のPDFの中は183×404px。templates/originals/jackrussell_small.png)。ユーザーがGeminiに「同じ絵を大きい解像度で」と頼んで出し直した(templates/originals/jackrussell_card.jpg。カードの形の画像)→ 絵の部分を切り出して templates/originals/jackrussell.jpg(1160×1745)
+- ポストカード(縦向き): postcard/postcard_jackrussell_full.pdf・letter.pdf。絵の幅が607pxで、350dpiには少し足りない(約300dpi)。商品画像 shop/listing_jackrussell_postcard.jpg、机の写真 shop/scene_jackrussell_postcard_note.jpg
+- 跳んだ足元のうすい影が、白くするときに消えた(影のかたまりが小さい絵では、繊維と見分ける大きさの基準を下げるように make_postcard.py を直した)
+- Geminiに渡す横長の画像 shop/video_base/jackrussell_gemini_16x9.png
+- SUZURIの画像も作った(BREEDS に jackrussell「ジャックラッセル」)
+- ぽち袋のPDF(templates/pdf/JackRussellTerrier.pdf)は小さい絵のまま。ユーザーが新しい絵で作り直すなら、届いたら make_from_pdf.py で商品画像を作り直す
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/jackrussell_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+ジャックラッセルが、ボールを見上げたまま、その場で何度もぴょんぴょんと高く跳びはねます。跳ぶたびに耳がふわっとゆれ、しっぽを元気にふります。ボールは犬の頭の上で、小さく上下にはずみます。足元の影は、跳ぶと小さく、着地すると大きくなります。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, keep the whole dog and the ball in frame.
+```
