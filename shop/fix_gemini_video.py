@@ -9,6 +9,7 @@
   --pingpong: 行って戻る(つなぎ目がどうしても合わないとき)
   --nh: 縦長の絵の高さ(px)。横長の絵は --nw で幅を決める
   --skip: 使わないコマ(耳が立つなど絵がくずれたコマ)
+  --flat: 背景が紙の色で、すみが暗いなどむらがあるとき。背景を3次の面で近似して割ってから白くする(黒猫で使った)
 """
 import subprocess
 import sys
@@ -31,9 +32,38 @@ def frames(src):
     return sorted(Path(t).glob("f*.png"))
 
 
-def white(a):
+def flat_bg(a):
+    """絵(暗いところ)を除いた背景を、3次の面で近似する。カメラは固定なので1コマから求めて使い回す"""
+    from scipy import ndimage
+    a = a.astype(np.float32)
+    H, W, _ = a.shape
+    ink = ndimage.binary_dilation(a.min(2) < 190, iterations=15)
+    def terms(x, y):
+        x, y = x / W, y / H
+        return np.stack([np.ones_like(x), x, y, x * x, y * y, x * y, x ** 3, y ** 3], -1)
+    ys, xs = np.mgrid[0:H:6, 0:W:6]
+    m = ~ink[::6, ::6]
+    X = terms(xs.astype(np.float32), ys.astype(np.float32))[m]
+    yy, xx = np.mgrid[0:H, 0:W]
+    XF = terms(xx.astype(np.float32), yy.astype(np.float32))
+    bg = np.zeros_like(a)
+    for c in range(3):
+        v = a[::6, ::6, c][m]
+        keep = np.ones(len(v), bool)
+        for _ in range(3):  # 影(背景より暗いところ)は外して求めなおす
+            coef, *_ = np.linalg.lstsq(X[keep], v[keep], rcond=None)
+            keep = v - X @ coef > -6
+        bg[..., c] = XF @ coef
+    return bg
+
+
+def white(a, bg=None):
     """紙の色を白にそろえ、うすい色(背景・紙のむら)を白に飛ばす"""
     a = a.astype(np.float32)
+    if bg is not None:
+        a = np.clip(a / bg * 255, 0, 255)
+        t = np.clip((a.min(axis=2) - 226) / 16, 0, 1)[..., None]
+        return (a * (1 - t) + 255 * t).astype(np.uint8)
     edge = np.concatenate([a[:8].reshape(-1, 3), a[-8:].reshape(-1, 3), a[:, :8].reshape(-1, 3), a[:, -8:].reshape(-1, 3)])
     bg = np.median(edge, axis=0)
     a = np.clip(a * (255 / bg), 0, 255)
@@ -47,6 +77,9 @@ def main():
     pingpong = "--pingpong" in args
     if pingpong:
         args.remove("--pingpong")
+    flat = "--flat" in args
+    if flat:
+        args.remove("--flat")
     for k in list(opt):
         if k in args:
             i = args.index(k)
@@ -81,11 +114,12 @@ def main():
         nw = int(opt["--nw"]); nh = round(ch * nw / cw)
     else:
         nh = int(opt["--nh"]); nw = round(cw * nh / ch)
+    bg = flat_bg(load(seq[0])) if flat else None
     font = ImageFont.truetype(str(mp.FONT), vb.LABEL_PX)
     top = int(H * 0.16) + (int(H * 0.70) - nh - vb.GAP - 70) // 2
     out = Path(tempfile.mkdtemp())
     for n, a in enumerate(imgs):
-        art = Image.fromarray(white(a)).resize((nw, nh), Image.LANCZOS)
+        art = Image.fromarray(white(a, bg)).resize((nw, nh), Image.LANCZOS)
         c = Image.new("RGB", (W, H), "white")
         c.paste(art, ((W - nw) // 2, top))
         ImageDraw.Draw(c).text((W / 2, top + nh + vb.GAP), label, font=font, fill=mp.INK, anchor="ma")
