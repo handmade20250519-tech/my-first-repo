@@ -106,3 +106,17 @@ uchinoko-aruaru_kuroneko_pochi.zip
 - 紙の色が右下ほど暗い(写真のようなむら)ので、そのまま白くすると灰色のしみが残る。背景を3次の面で近似して割り、白くし、紙の繊維の小さな点を消した → templates/originals/kuroneko_v2.png(猫の部分 約1800×1240px)
 - ユーザーがこの絵でぽち袋のPDFを作り直す。届いたら商品画像・ポストカード・動画用の画像・ステッカーを作る
 - 名前入りの版(正方形2000×2000、絵の下に Klee One で「Black Cat」): templates/originals/kuroneko_v2_label.png。ユーザーがぽち袋のデータに使う
+- 2026-12-05 ユーザーが新しい絵でぽち袋のPDFを作った: templates/pdf/BlackCat.pdf(中の絵は300×194px。袋の表の猫は幅約32mm、約234dpi)
+- 商品画像: make_from_pdf.py で listing_kuroneko_1.jpg・_3.jpg を作り直した
+- 場面写真 scene_kuroneko_1(_note).jpg: Geminiの白紙の袋の写真(21.jpg)がこの環境に残っていなかったので、前の場面写真の袋の部分だけを新しい絵に貼り替えた(紙の明るさは前の袋から取った)
+- ポストカード(横向き): postcard/postcard_kuroneko_full_yoko.pdf・letter_yoko.pdf(元絵 templates/originals/kuroneko_noname.png = kuroneko_v2.png)。商品画像 listing_kuroneko_postcard.jpg、机の写真 scene_kuroneko_postcard_note.jpg(174.jpg)
+- Geminiに渡す横長の画像 shop/video_base/kuroneko_gemini_16x9.png
+- SUZURIのステッカーも作った(BREEDS に kuroneko「黒猫」)
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/kuroneko_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+丸まった黒猫が、目を細めてうとうとしています。ときどき、何かの音にぴくっと耳が動き、金色の目がぱちっと大きく開きます。そのあとまた、ゆっくり目を細めます。しっぽの先が、ゆっくり小さくゆれます。体は丸まったまま、呼吸でほんの少しふくらんだりしぼんだりします。
+Keep it as a hand-painted sumi-e ink illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, the cat stays curled up in place, keep the whole cat in frame.
+```

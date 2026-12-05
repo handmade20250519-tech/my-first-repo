@@ -29,7 +29,7 @@ BREEDS = {  # 名前: 文字に入れる犬種・猫種名
     # 2026-11-30 ユーザーが送った元絵(templates/originals)
     "chin": "狆", "sabi": "サビ猫", "pug": "パグ", "scottish": "スコティッシュフォールド", "chihuahua": "チワワ",
     "russianblue": "ロシアンブルー", "norwegian": "ノルウェージャン", "husky": "ハスキー",
-    "munchkin": "マンチカン", "golden": "ゴールデンレトリバー", "greatdane": "グレートデーン", "jackrussell": "ジャックラッセル",  # 元絵はポストカードのPDFの中の画像(ライブラリには小さい画像しか残っていなかった)
+    "munchkin": "マンチカン", "kuroneko": "黒猫", "golden": "ゴールデンレトリバー", "greatdane": "グレートデーン", "jackrussell": "ジャックラッセル",  # 元絵はポストカードのPDFの中の画像(ライブラリには小さい画像しか残っていなかった)
 }
 
 
