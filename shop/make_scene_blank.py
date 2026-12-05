@@ -247,7 +247,7 @@ SCENES = {
         (HERE / "check/postcard_kijitora_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
     ]),
     "munchkin_postcard": ("172.jpg", [
-        # 2026-12-05 ぽち袋のPDFと同じ元絵(縦向き)
+        # 2026-12-05 元絵をGeminiで大きく出し直した(縦向き)
         (HERE / "check/postcard_munchkin_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
         (HERE / "check/postcard_munchkin_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
     ]),

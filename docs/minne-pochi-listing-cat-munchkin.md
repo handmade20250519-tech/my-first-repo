@@ -114,7 +114,7 @@ uchinoko-aruaru_munchkin_pochi.zip(中身: munchkin_pochi.pdf、postcard_munchki
 
 ## 2026-12-05 ポストカード・あけおめ動画を足す
 - ユーザーが送ってくれたぽち袋のPDFを templates/pdf/Munchkin.pdf に、同じ絵(1024px、名前入り)を templates/originals/munchkin.jpg に置いた。絵はこのまま使う(ユーザー)
-- ポストカード(縦向き): postcard/postcard_munchkin_full.pdf・letter.pdf。絵の部分は518×718pxで、ハガキいっぱいにすると350dpiには足りない(約180dpi)。画面で見る分には粗さは目立たない
+- ポストカード(縦向き): postcard/postcard_munchkin_full.pdf・letter.pdf。はじめは1024pxの絵(猫の部分518×718px、約180dpi)で作ったが、ユーザーがGeminiで大きく描き直した絵(templates/originals/munchkin_noname.png、1493×2000、猫の部分912×1300px、約330dpi。名前なし)で作り直した。1回目の出し直しは横長で猫が小さく(479×678px)、使わなかった
 - 商品画像 shop/listing_munchkin_postcard.jpg、机の写真 shop/scene_munchkin_postcard_note.jpg(172.jpg)
 - Geminiに渡す横長の画像 shop/video_base/munchkin_gemini_16x9.png
 
@@ -131,3 +131,4 @@ Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. D
 - 8〜136コマ目でループ(つなぎ目の差2.28、となりのコマどうしは平均1.04)。終わりの3コマを始まりの前のコマと混ぜて、つなぎ目をなめらかにした
 - `python3 fix_gemini_video.py munchkin 8 136 440,975,20,700 "Munchkin" --fade 3` → make_greeting_video.py → make_video_listing.py
 - greeting/munchkin_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_munchkin_video.jpg
+- SUZURIのステッカーも munchkin_noname.png から作った(BREEDS に munchkin「マンチカン」)
