@@ -100,3 +100,8 @@ uchinoko-aruaru_kuroneko_pochi.zip
 3. shop/listing_shiba_4.jpg(作り方)
 4. shop/scene_kuroneko_1_note.jpg(場面写真。注記なしは scene_kuroneko_1.jpg)
    - Geminiの袋が本物より細長かった(幅:高さ=0.59)。絵は幅に合わせて袋の下にそろえ、上の余りは紙の白にした
+
+## 2026-12-05 絵を描き直した
+- ユーザーがGeminiで描き直した(本物らしい墨絵、名前なし): templates/originals/kuroneko_v2_raw.jpg(2000×1493)
+- 紙の色が右下ほど暗い(写真のようなむら)ので、そのまま白くすると灰色のしみが残る。背景を3次の面で近似して割り、白くし、紙の繊維の小さな点を消した → templates/originals/kuroneko_v2.png(猫の部分 約1800×1240px)
+- ユーザーがこの絵でぽち袋のPDFを作り直す。届いたら商品画像・ポストカード・動画用の画像・ステッカーを作る
