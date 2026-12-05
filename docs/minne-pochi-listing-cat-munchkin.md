@@ -103,3 +103,17 @@ uchinoko-aruaru_munchkin_pochi.zip
 3. shop/listing_shiba_4.jpg(作り方)
 4. shop/scene_munchkin_2_note.jpg(場面写真。ふたを閉じた袋の版。注記なしは scene_munchkin_2.jpg)
    - 前の版 scene_munchkin_1(ふたの線が出た袋・細長い袋)は使わない
+
+## 2026-12-05 ポストカード・あけおめ動画を足す
+- ユーザーが送ってくれたぽち袋のPDFを templates/pdf/Munchkin.pdf に、同じ絵(1024px、名前入り)を templates/originals/munchkin.jpg に置いた。絵はこのまま使う(ユーザー)
+- ポストカード(縦向き): postcard/postcard_munchkin_full.pdf・letter.pdf。絵の部分は518×718pxで、ハガキいっぱいにすると350dpiには足りない(約180dpi)。画面で見る分には粗さは目立たない
+- 商品画像 shop/listing_munchkin_postcard.jpg、机の写真 shop/scene_munchkin_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/munchkin_gemini_16x9.png
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/munchkin_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+後ろ足で立ったマンチカンが、気になる物音のほうへ、ゆっくり首をかしげたり、きょろきょろ見回したりします。耳がぴくっと前に動き、胸の前の小さな前足が少しだけゆれます。立ったまま、背伸びするようにほんの少し体をのばします。しっぽはゆっくり左右にゆれます。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, the cat stays standing in place, keep the whole cat in frame.
+```
