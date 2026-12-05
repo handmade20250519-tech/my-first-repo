@@ -105,3 +105,4 @@ uchinoko-aruaru_kuroneko_pochi.zip
 - ユーザーがGeminiで描き直した(本物らしい墨絵、名前なし): templates/originals/kuroneko_v2_raw.jpg(2000×1493)
 - 紙の色が右下ほど暗い(写真のようなむら)ので、そのまま白くすると灰色のしみが残る。背景を3次の面で近似して割り、白くし、紙の繊維の小さな点を消した → templates/originals/kuroneko_v2.png(猫の部分 約1800×1240px)
 - ユーザーがこの絵でぽち袋のPDFを作り直す。届いたら商品画像・ポストカード・動画用の画像・ステッカーを作る
+- 名前入りの版(正方形2000×2000、絵の下に Klee One で「Black Cat」): templates/originals/kuroneko_v2_label.png。ユーザーがぽち袋のデータに使う
