@@ -817,3 +817,19 @@ TEXT: Write only the breed name "Great Dane" once, in small, simple, neat hand-l
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## 黒猫の描き直し(2026-12-05)
+もとの絵(丸まった黒猫・金色の目)が漫画っぽいので、グレート・デーンと同じ「本物らしい墨絵」の書き方で描き直してもらう。名前の文字は入れない(ポストカード・動画・ステッカーで Klee One を入れる)。マンチカンで、猫を画面いっぱいに大きく描いてもらうと解像度が足りることがわかったので、構図で大きさを指定した。
+```
+SUBJECT: ONLY ONE CAT IN THE PICTURE: a single real adult black cat, curled up asleep in a round ball on its side, its long tail wrapped all the way around its body with the tip resting near its nose, front paws tucked in. Its head is still resting on its curled body, but both ears have just shot straight up and turned forward, and its two round golden-yellow eyes have just opened wide, as if it has just heard the treat bag rustle. The body stays still and sleepy while only the ears and eyes are wide awake. Realistic cat anatomy and proportions, exactly like a real cat: a normal-sized head, natural almond-to-round eyes with real cat pupils, a real cat nose and mouth. The cat shape must stay clearly readable: the triangular ears, the face, the wrapped tail and the tucked paws are separated by soft charcoal-gray highlights on the glossy black coat, and white whiskers stand out against the black face.
+The charm comes only from the real-life moment (a sleeping black ball that suddenly has ears and two golden eyes), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real cats, on washi paper. Loose, confident brush strokes with strong variation in thickness; some edges are left soft or open instead of fully outlined; the black coat painted with layered sumi ink washes, from deep black to soft charcoal gray, with the fur direction suggested by a few fine brush strokes; the eyes in clear, transparent golden yellow. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii, NOT a plush toy: no oversized head, no oversized eyes, no cartoon-drawn curved eye lines, no smile line, no blush on the cheeks, no thick uniform black outlines, no thin even pen outlines, no motion lines, no sparkles, no stars, no "z" sleep marks, no symbols of any kind. Keep the painting readable when printed small (about 5 cm wide).
+
+COMPOSITION: One cat only, centered, LARGE: the cat fills about 85% of the canvas width. Plain pure white background with no paper texture, no frame, no floor, no cushion; only a very faint pale ink wash shadow under the cat.
+
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 4:3 landscape aspect ratio. Crisp, print-ready artwork.
+```
