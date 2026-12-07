@@ -115,3 +115,12 @@ COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canva
 TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 ```
+- 2026-12-07 ブロークン(こちら向き): templates/originals/jackrussell_stand_broken.png。ラフの1回目(jackrussell_stand_rough_v1.png)は、ユーザー「もう少し毛が長い方がらしい」→ 出し直しのプロンプト(1回目の絵を一緒に渡す):
+```
+Using the attached illustration, redraw the SAME dog in EXACTLY the same art style, pose, composition and markings. The ONLY change: make the ROUGH COAT noticeably LONGER and fuller.
+- The coat is a long, harsh, shaggy rough coat about 4–6 cm long over the whole body, standing slightly away from the body and a little unkempt, drawn with longer, layered, broken ink strokes. The fur clearly breaks the outline of the body everywhere: along the back, under the chest and belly (a ragged fringe hanging down), on the back of the thighs, and around the neck (a soft ruff).
+- Bushy, longer eyebrows that partly shade the eyes; a full, scruffy beard and moustache on the muzzle and chin.
+- Longer, rough fur on all four legs down to the paws, and a shaggy, plume-like tail.
+- Keep the Jack Russell head shape, folded button ears, small compact terrier body underneath, and the same white, tan and black markings. NOT a Wire Fox Terrier, NOT a Border Terrier, NOT a Schnauzer.
+Plain pure white background, the dog fills about 85% of the canvas width, no text, 1:1 square, highest available resolution.
+```
