@@ -100,3 +100,18 @@ uchinoko-aruaru_chihuahua_pochi.zip
    - Geminiの袋が本物より細長かった(幅:高さ=0.59)。絵は幅に合わせて袋の下にそろえ、上の余りは紙の白にした
 3. shop/listing_chihuahua_3.jpg(6種類。`python3 shop/make_chihuahua_images.py 110.jpg` で作った)
 4. shop/listing_shiba_4.jpg(作り方)
+
+## 2026-12-07 ポストカード・あけおめ動画を足す
+- 絵はぽち袋と同じ templates/originals/chihuahua.png(1254×1254、名前「Chihuahua」入り。make_postcard.py が名前を消す)
+- ポストカード(縦向き): postcard/postcard_chihuahua_full.pdf・letter.pdf。飾る用の絵は83×93mm。犬の部分は幅898pxで約275dpi(350dpiには少し足りないと make_postcard.py が注意を出した。はがきなら目立たない)
+- 足もとの「ぷるぷる」の線も残っている
+- 商品画像 shop/listing_chihuahua_postcard.jpg、机の写真 shop/scene_chihuahua_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/chihuahua_gemini_16x9.png
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/chihuahua_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+小さなチワワが、大きな耳をぴんと立てて、口を大きくあけて「キャン!」と2〜3回、勇ましく吠えます。でも足は小さくぷるぷるふるえていて、しっぽは後ろ足のあいだに入ったままです。吠えるたびに耳がぴくっと動き、大きな目でこちらを見つめます。立ったまま、体の向きや場所は変えません。足もとのふるえを表す線は、そのまま残してください。
+Keep it as a hand-painted watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the dog stays standing in place, keep the whole dog in frame.
+```
