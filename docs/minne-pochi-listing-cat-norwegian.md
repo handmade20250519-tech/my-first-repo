@@ -99,3 +99,17 @@ uchinoko-aruaru_norwegian_pochi.zip
 3. shop/listing_norwegian_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> norwegian` で作った。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Norwegian Forest Cat」
+
+## 2026-12-07 ポストカード・あけおめ動画を足す
+- 絵はこのまま使う(ユーザー)。templates/originals/norwegian_noname.png(1120×1340、名前なし。SUZURIのときに置いたもの)は、ぽち袋のPDFの絵と同じ
+- ポストカード(縦向き): postcard/postcard_norwegian_full.pdf・letter.pdf。飾る用の絵は83×97mm(猫は横に広いので幅が83mm。元の絵で約330dpi)
+- 商品画像 shop/listing_norwegian_postcard.jpg、机の写真 shop/scene_norwegian_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/norwegian_gemini_16x9.png
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/norwegian_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+冬毛でもっふもふのノルウェージャンフォレストキャットが、目を細めたすまし顔のまま、ゆったり座っています。そよ風で、首まわりのたてがみのような長い毛と、ふさふさの毛がふわっとゆれます。前に巻いた太いしっぽの先が、ゆっくり小さく動きます。耳の先の飾り毛がぴくっと動き、ときどきゆっくりまばたきします。座ったまま、体の向きや場所は変えません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays sitting in place, keep the whole cat in frame.
+```
