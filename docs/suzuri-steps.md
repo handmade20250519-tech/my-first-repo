@@ -150,3 +150,6 @@ COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canva
 TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 ```
+- 2026-12-07 ラブラドールの黒(横向きの立ち姿)・チョコレート(こちら向きのおすわり)ができた
+- ステッカーを作った: 元絵は templates/originals/ の jacksmooth / jackrough / jackbroken / labblack / labchoco _noname.png(上の jackrussell_stand_*.png は同じ絵なので消した。ラフの1回目 jackrussell_stand_rough_v1.png だけ残す)。文字は「世界一かわいいのは スムースジャック/ラフジャック/ブロークンジャック/ブラックラブ/チョコラブ」(ダックスと同じ形)
+- `python3 shop/make_suzuri_all.py jacksmooth jackrough jackbroken labblack labchoco`
