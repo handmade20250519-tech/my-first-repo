@@ -87,3 +87,31 @@ TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 
 OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 ```
+- 2026-12-07 スムースの立ち姿ができた: templates/originals/jackrussell_stand_smooth.png(2000×2000)。ユーザー「いいですね!」
+- 毛のタイプ違いも作る。ラフ(横向きの立ち姿)とブロークン(こちらを向いた姿)。Geminiにはスムースの立ち姿を一緒に渡す
+- プロンプト(ラフコート・横向き):
+```
+Using the attached illustration as the reference, draw a Jack Russell Terrier in EXACTLY the same art style, pose and composition: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors. Same three-quarter side view, body facing right, standing proudly on all four legs, tail held high, head lifted, keen expression, mouth closed.
+
+The ONLY change: this dog has a ROUGH COAT. A dense, harsh, wiry coat about 2–3 cm long all over the body, slightly tousled, drawn with short broken ink strokes that show the coarse texture; bushy eyebrows; a short, scruffy beard and moustache on the muzzle; slightly longer, rougher fur on the legs, chest and tail. The body shape under the coat is the same small, compact, athletic terrier.
+Markings: a white body; tan on the head and ears, with a darker patch around one ear and the side of the head; a white blaze and white muzzle; pink inside the ears; a small black patch at the base of the tail.
+NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no props. NOT a Wire Fox Terrier and NOT a Border Terrier: keep the Jack Russell head, ears and proportions.
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas width. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the paws.
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
+- プロンプト(ブロークンコート・こちらを向いた姿):
+```
+Using the attached illustration as the reference, draw a Jack Russell Terrier in EXACTLY the same art style: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors.
+
+POSE: The dog stands facing the viewer, seen from the front (body and face turned toward us, very slightly angled), standing squarely on all four legs, front legs straight and parallel, chest out. The head is held up and it looks straight at the viewer with bright, intelligent dark eyes and a gentle, alert expression, mouth closed. Folded button ears tipped forward. The tail is held up, just visible above the back.
+
+COAT: a BROKEN COAT, in between smooth and rough: a mostly short, close coat with a slightly rough texture, drawn with a few short broken ink strokes; small, soft eyebrow tufts; a few slightly longer whiskery hairs on the muzzle and chin (a hint of a beard, not a full beard). The body shape is the same small, compact, athletic terrier with a deep chest.
+Markings: a white body; tan on the head and ears, with a darker patch around one ear and the side of the head; a white blaze running up between the eyes; a white muzzle; pink inside the ears.
+NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no props. Keep the Jack Russell head, ears and proportions.
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas height. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the paws.
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
