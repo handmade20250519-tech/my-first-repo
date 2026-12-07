@@ -153,3 +153,15 @@ OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 - 2026-12-07 ラブラドールの黒(横向きの立ち姿)・チョコレート(こちら向きのおすわり)ができた
 - ステッカーを作った: 元絵は templates/originals/ の jacksmooth / jackrough / jackbroken / labblack / labchoco _noname.png(上の jackrussell_stand_*.png は同じ絵なので消した。ラフの1回目 jackrussell_stand_rough_v1.png だけ残す)。文字は「世界一かわいいのは スムースジャック/ラフジャック/ブロークンジャック/ブラックラブ/チョコラブ」(ダックスと同じ形)
 - `python3 shop/make_suzuri_all.py jacksmooth jackrough jackbroken labblack labchoco`
+- プロンプト(イエローラブ・ふせ。Geminiにはブラックラブとチョコラブの絵を一緒に渡す):
+```
+Using the attached illustrations as the reference, draw a third Labrador Retriever in EXACTLY the same art style as the two attached dogs: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors, the same level of detail and the same realistic proportions.
+
+SUBJECT: ONLY ONE DOG: a single adult YELLOW Labrador Retriever lying down calmly in a relaxed "sphinx" pose, facing the viewer at a slight three-quarter angle: front legs stretched straight out in front with the paws neatly side by side, hind legs tucked under the body, back straight. The head is held up, looking toward the viewer with kind, warm dark-brown eyes and a gentle, peaceful, trusting expression, mouth closed. Soft drop ears. The thick "otter" tail resting on the ground behind it. Realistic Labrador anatomy and proportions: a strong, solid, athletic medium-large dog with a broad head, a clear stop, a wide muzzle, a deep chest and a short, dense, smooth coat.
+Coat color: soft warm yellow (light golden cream), painted with layered pale yellow-ochre watercolor washes, a little deeper on the ears and back and lighter on the chest and muzzle. A black nose and dark eye rims.
+NOT a Golden Retriever: short smooth coat, no long feathering on the ears, chest, legs or tail. NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no props.
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas width. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the dog.
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
