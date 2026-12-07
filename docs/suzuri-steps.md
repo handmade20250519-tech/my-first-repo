@@ -165,3 +165,4 @@ COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canva
 TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 ```
+- 2026-12-07 イエローラブ(ふせ)ができた: templates/originals/labyellow_noname.png → ステッカー「世界一かわいいのは イエローラブ」。ラブは3色そろった
