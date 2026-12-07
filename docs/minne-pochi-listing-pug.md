@@ -101,3 +101,20 @@ uchinoko-aruaru_pug_pochi.zip
 3. shop/listing_pug_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> pug` で作った。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Pug」
+
+## 2026-12-07 ポストカード・あけおめ動画を足す
+- 絵はこのまま使う(ユーザー。Zzzの文字も入ったまま)。ユーザーが送ってくれた絵(1500×1500、和紙の色の背景、名前「Pug」入り)を templates/originals/pug_zzz.jpg に置いた。ぽち袋のPDFと同じ絵(前の templates/originals/pug.png は別の絵で、使っていない)
+- 背景: 紙の色を3次の面で近似して割り(fix_gemini_video.flat_bg)、白くし、繊維の小さな点を消した。「Pug」の行(上から1180〜1290px)は白にした → templates/originals/pug_noname_clean.png
+- make_postcard.py の whiten は、小さいかたまりを繊維として消すので、いちばん小さい「z」(116画素)も消えてしまった。ファイル名に _clean が入った元絵では、その処理をしないようにした(whiten(clean=False))
+- ポストカード(横向き): postcard/postcard_pug_full_yoko.pdf・letter_yoko.pdf。飾る用の絵は98×61mm(犬の部分 約1240px、約320dpi)
+- 商品画像 shop/listing_pug_postcard.jpg、机の写真 shop/scene_pug_postcard_note.jpg(174.jpg)
+- Geminiに渡す横長の画像 shop/video_base/pug_gemini_16x9.png
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/pug_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+へそ天でぐっすり眠っているパグが、いびきに合わせて、まるいおなかをゆっくり大きくふくらませたり、しぼませたりします。ときどき、上げている短い足の先がぴくっと動き、口もとの舌の先も少しだけ動きます。目は閉じたまま、起きません。体の向きや場所は変えません。
+「Z」の文字は、形を変えずに、ほんの少しだけふわふわ上下にゆれます。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the dog stays lying on its back in place, keep the whole dog in frame.
+```

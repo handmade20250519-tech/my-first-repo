@@ -39,8 +39,9 @@ INK = (60, 55, 50)  # 少しあたたかみのある墨色
 SAFE = 5  # 家のプリンターはふちまで印刷できないことが多いので、絵はふちから5mm以上離す
 
 
-def whiten(im):
-    """ふちの色(紙の色)を背景とみなし、それが真っ白になるように色ごとに明るくする"""
+def whiten(im, clean=True):
+    """ふちの色(紙の色)を背景とみなし、それが真っ白になるように色ごとに明るくする。
+    clean=False: 和紙の繊維を消す処理をしない(背景をもう白くしてある元絵 〇〇_clean.png。小さな文字が消えないように。パグの Zzz)"""
     a = np.asarray(im).astype(float)
     border = np.concatenate([a[:20].reshape(-1, 3), a[-20:].reshape(-1, 3), a[:, :20].reshape(-1, 3), a[:, -20:].reshape(-1, 3)])
     bg = np.median(border, axis=0)
@@ -53,6 +54,8 @@ def whiten(im):
     # 和紙の繊維(細い筋)や小さな点は、まだ灰色に残る。絵・影・文字のような大きなかたまりだけを残して、ほかは白にする。
     # ただし、背景に繊維がほとんどない絵(上・左右のはしの部分で、灰色の点が0.005%未満)では、この処理をしない
     # (サモエドで、うすい線で描いた毛の山が消えてしまったため)
+    if not clean:
+        return Image.fromarray(a.astype(np.uint8))
     dark = a.min(axis=2) < 240
     H, W = dark.shape
     band = np.concatenate([dark[:H // 8].ravel(), dark[:, :W // 10].ravel(), dark[:, -W // 10:].ravel()])
@@ -107,8 +110,8 @@ def strip_name(im):
 
 def main(src, name, kind, label=None):
     lay = LAYOUT[kind]
-    im = whiten(Image.open(src).convert("RGB"))
-    if label and "_noname" not in Path(src).name:  # 名前を消してある元絵(〇〇_noname.png)は消さない
+    im = whiten(Image.open(src).convert("RGB"), clean="_clean" not in Path(src).name)
+    if label and "_noname" not in Path(src).name and "_clean" not in Path(src).name:  # 名前を消してある元絵(〇〇_noname.png)は消さない
         im = strip_name(im)
     W_MM, H_MM = lay["size"]
     art = im.crop(art_box(im))
