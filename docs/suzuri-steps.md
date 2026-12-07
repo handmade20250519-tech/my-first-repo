@@ -124,3 +124,29 @@ Using the attached illustration, redraw the SAME dog in EXACTLY the same art sty
 - Keep the Jack Russell head shape, folded button ears, small compact terrier body underneath, and the same white, tan and black markings. NOT a Wire Fox Terrier, NOT a Border Terrier, NOT a Schnauzer.
 Plain pure white background, the dog fills about 85% of the canvas width, no text, 1:1 square, highest available resolution.
 ```
+- 2026-12-07 ラフの出し直し: templates/originals/jackrussell_stand_rough.png(ユーザー「いいと思います!」)。ジャックはスムース・ラフ・ブロークンの3つがそろった
+- 次はラブラドールの毛色違い。イエローは今のあるあるの絵(ごはん皿をくわえた絵)があるので、黒とチョコレートを作る。Geminiにはジャックのスムースの立ち姿(jackrussell_stand_smooth.png)を絵柄の見本として渡す
+- プロンプト(ブラックラブ・横向きの立ち姿):
+```
+Using the attached illustration ONLY as a reference for the art style (not for the breed), draw a different dog in EXACTLY the same art style: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors.
+
+SUBJECT: ONLY ONE DOG: a single adult BLACK Labrador Retriever standing proudly on all four legs, at its most handsome and gentle. Three-quarter side view, body facing right, head turned slightly toward the viewer, alert and friendly. Chest out, back straight and level, legs straight and firm, all four paws on the ground. The thick "otter" tail held out level behind it. Kind, warm brown eyes, soft drop ears, mouth closed. Realistic Labrador anatomy and proportions: a strong, solid, athletic medium-large dog with a broad head, a clear stop, a wide muzzle, a deep chest and a short, dense, smooth coat.
+Coat color: solid glossy black, painted with layered soft charcoal and black washes, with gentle gray highlights on the head, shoulders, back and legs so the shape of the body, the face, the eyes and the ears stays clearly readable. A dark nose.
+NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no props. NOT a Flat-Coated Retriever: short smooth coat, no feathering.
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas width. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the paws.
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
+- プロンプト(チョコレートラブ・こちらを向いておすわり):
+```
+Using the attached illustration ONLY as a reference for the art style (not for the breed), draw a different dog in EXACTLY the same art style: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors.
+
+SUBJECT: ONLY ONE DOG: a single adult CHOCOLATE Labrador Retriever sitting upright and proud, facing the viewer, seen from the front (very slightly angled). Front legs straight and parallel, chest out, head held up, looking straight at the viewer with kind, warm, light hazel-brown eyes and a gentle, attentive expression, mouth closed. Soft drop ears. The thick "otter" tail curled neatly around the front of its paws. Realistic Labrador anatomy and proportions: a strong, solid, athletic medium-large dog with a broad head, a clear stop, a wide muzzle, a deep chest and a short, dense, smooth coat.
+Coat color: solid rich chocolate brown, painted with layered warm brown watercolor washes, darker on the back and ears and lighter on the chest and muzzle. A brown nose (liver-colored, not black).
+NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no props.
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas height. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the dog.
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
