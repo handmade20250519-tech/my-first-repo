@@ -99,3 +99,17 @@ uchinoko-aruaru_russianblue_pochi.zip
 3. shop/listing_russianblue_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> russianblue` で作った。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Russian Blue」
+
+## 2026-12-07 ポストカード・あけおめ動画を足す
+- 絵はこのまま使う(ユーザー)。templates/originals/russianblue_noname.png(700×1000、名前なし)から作った。ユーザーが送ってくれた写真(額に入った見本)の絵も同じもの
+- ポストカード(縦向き): postcard/postcard_russianblue_full.pdf・letter.pdf。飾る用の絵は53×99mm。猫の部分は元の絵で約250dpiで、300dpiより少し低い(はがきの大きさなら目立たない)
+- 商品画像 shop/listing_russianblue_postcard.jpg、机の写真 shop/scene_russianblue_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/russianblue_gemini_16x9.png
+
+## 動画(Geminiのプロンプト)
+Geminiに shop/video_base/russianblue_gemini_16x9.png を渡す(新しいチャットで)
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+座っているロシアンブルーが、こちらを見上げたまま、口を小さく「にゃ」の形に2〜3回あけたり閉じたりします。声は出ていない、静かな「にゃ」です。そのあいだに耳がぴくっと動き、まばたきを1回します。しっぽの先が少しだけ動きます。座ったまま、体の向きは変えません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays sitting in place, keep the whole cat in frame.
+```
