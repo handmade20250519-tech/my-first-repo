@@ -69,3 +69,21 @@
 - suzuri_icon.jpg(1000×1000): トイプードルと茶トラの上半身。ステッカーと同じ絵。背景はminneと同じ生成り色(#F4EFE6)
 - suzuri_header.jpg(1500×500): 左にトイプードル・茶トラ・ロングダックス、右に黒柴(豆柴)・三毛・ポメラニアン、まん中に「世界一かわいいのは/うちの子」。suzuri_header_notext.jpg は文字なし
 - 2026-12-03 グレート・デーンは元絵を作り直したので、SUZURIの画像も作った(BREEDS に greatdane を追加)
+
+## かっこいい・かわいい姿のステッカー(2026-12-07〜)
+- ユーザーの考え: あるあるのポーズは、うちの子あるあるを知らない人には「なぜこのポーズ?」が伝わりにくい。今出している子たちの、いちばんかっこいい・かわいい姿のステッカーも出したい。ゆくゆくは、同じ犬種の毛色違い(チワワなど)や、いろいろなミックス犬も出したい
+- 1つ目はズッキュンがついたジャックラッセル。Geminiには、あるあるの絵(templates/originals/jackrussell.jpg)を一緒に渡して、同じ子・同じ絵柄で立ち姿を描いてもらう
+- プロンプト(ジャックラッセルの立ち姿):
+```
+Using the attached illustration as the reference, draw the SAME Jack Russell Terrier in the SAME art style: fine, lively ink outlines with soft, light watercolor washes, lots of white space, calm muted colors.
+
+SUBJECT: ONLY ONE DOG: a single adult Jack Russell Terrier standing proudly on all four legs, at its most handsome and dignified. Three-quarter side view, body facing left, head turned slightly toward the viewer and lifted a little, alert and confident. Chest out, back straight and level, legs straight and firm, all four paws on the ground. Tail held high and straight up. Folded button ears tipped forward, bright dark eyes looking ahead with a keen, intelligent expression, mouth closed. Realistic Jack Russell anatomy and proportions: a small, compact, athletic, muscular terrier, slightly longer than tall, a flat skull, a strong muzzle, a short smooth coat.
+Keep exactly the same markings as the reference: a white body; tan on the head and ears, with a black patch around one ear and the side of the head; a white blaze and white muzzle; pink inside the ears; a small black patch at the base of the tail. 
+NOT a cartoon, NOT chibi, NOT kawaii: no oversized head, no oversized eyes, no smile line, no blush, no sparkles, no motion lines, no ball, no props. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: One dog only, centered, LARGE: the dog fills about 85% of the canvas height. Plain pure white background, no frame, no floor; only a very faint pale watercolor shadow under the paws.
+
+TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
+```
