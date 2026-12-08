@@ -91,7 +91,8 @@ uchinoko-aruaru_doberman_pochi.zip(中身: Doberman.pdf、postcard_doberman_full
 - ポストカードの商品画像 shop/listing_doberman_postcard.jpg、机の写真 shop/scene_doberman_postcard_note.jpg(174.jpg)
 - Geminiに渡す横長の画像 shop/video_base/doberman_gemini_16x9.png
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "doberman": "ドーベルマン" → suzuri/doberman_sticker.png
-- ぽち袋のPDFが届いたら: templates/pdf/ に置き、make_from_pdf.py で listing_doberman_1/3 と check/front_doberman_blank.png を作る。場面写真は下のプロンプトでユーザーに作ってもらう
+- 2026-12-08 ぽち袋のPDF(templates/pdf/Doberman.pdf、6ページとも64.1×95.1mm、名前は青の「Doberman」)から make_from_pdf.py で listing_doberman_1/3 と check/front_doberman_blank.png を作った
+- 2026-12-08 場面写真: templates/scenes/360.jpg(ユーザーがGeminiで作った)に check/front_doberman_pad.png(幅:高さ=0.61に合わせて上を白で足した)を貼った → shop/scene_doberman_1_note.jpg
 - 商品画像の並び(予定): 1 listing_doberman_1.jpg → 2 listing_doberman_video.jpg → 3 listing_doberman_3.jpg → 4 scene_doberman_1_note.jpg → 5 listing_doberman_postcard.jpg → 6 scene_doberman_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
