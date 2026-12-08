@@ -120,3 +120,4 @@ Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. D
 - 文字の行は切り出しの外にし(y 85〜625)、--flat で背景を白にした
 - `python3 fix_gemini_video.py doberman 5 76 330,1080,85,625 "Doberman" --nw 1000 --pingpong --flat`
 - greeting/doberman_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_doberman_video.jpg
+- 2026-12-08 ユーザーがドーベルマンを minne と SUZURI にアップした
