@@ -166,3 +166,7 @@ TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 ```
 - 2026-12-07 イエローラブ(ふせ)ができた: templates/originals/labyellow_noname.png → ステッカー「世界一かわいいのは イエローラブ」。ラブは3色そろった
+
+## ドーベルマン(2026-12-08 新しい犬種)
+- 元絵 templates/originals/doberman.jpg → 名前を消した doberman_noname.png から `python3 shop/make_suzuri_all.py doberman`(BREEDS に "doberman": "ドーベルマン")→ suzuri/doberman_sticker.png(1586×1913)
+- 文字は「世界一かわいいのは ドーベルマン」。タイトル「世界一かわいいのはドーベルマン 墨絵のステッカー」
