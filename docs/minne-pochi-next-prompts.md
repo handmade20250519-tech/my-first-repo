@@ -833,3 +833,26 @@ TEXT: No text, letters, numbers, seals, signatures or watermarks anywhere.
 
 OUTPUT: Highest available resolution (4K), 4:3 landscape aspect ratio. Crisp, print-ready artwork.
 ```
+
+## ドーベルマン(2026-12-08 新しく足す。垂れ耳・しっぽは切らない)
+あるある: 見た目はかっこいいのに、中身は大きな甘えんぼ。自分を小型犬だと思っていて、小さなクッションに大きな体をむりやり丸めて乗る。長い足やしっぽがはみ出しているのに、本人は満足そうな顔
+- 「ひざに乗る」は人を描けないので、小さすぎるクッションにした
+- 耳はユーザーの希望で、切らない自然な垂れ耳。しっぽも切らない長いしっぽ
+- 大型犬なので、ぽち袋の絵が袋からはみ出してもそのままにする
+- 袋の名前は「Doberman」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real dog for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Dobermann with natural, uncropped, soft floppy ears that hang down beside its cheeks, and a natural, long, uncut tail. It has squeezed its big, sleek, muscular body onto a small, round, plain floor cushion that is clearly much too small for it: it is curled up tightly on top, but its long front legs, one hind paw and its long tail hang over the edge and rest on the floor. Its head rests on the cushion, and it looks up at the viewer with gentle, content, slightly sleepy eyes, as if it believes it is a small lap dog. Coat: classic black and rust (glossy black with rich tan markings above the eyes, on the muzzle, chest and legs), very short, smooth, shiny coat. A long, elegant muzzle with a black nose. Realistic Dobermann anatomy and proportions, exactly like a real adult dog (NOT a puppy, NOT a cartoon). The cushion is plain, with no pattern or writing.
+The charm comes only from the real-life moment (a large, elegant guard-dog breed acting like a small cuddly dog and squeezing onto a tiny cushion), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real dogs, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the glossy black coat in layered sumi ink washes with soft white highlights left as bare paper, the tan markings in warm transparent watercolor. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized head, no big round shiny anime eyes, no smile line, no blush on the cheeks, no thick uniform outlines, no motion lines, no symbols of any kind. No pointed or cropped ears, no docked tail. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: The dog and the cushion only, seen from the front at a slight three-quarter angle, centered, filling about 50% of the canvas height and no more than 70% of the canvas width (a compact, rounded shape, NOT a long side view), with generous empty space around it. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the cushion.
+
+TEXT: Write only the breed name "Doberman" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the dog, about 6% of the canvas height, on a single line. Spell it exactly: Doberman. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
