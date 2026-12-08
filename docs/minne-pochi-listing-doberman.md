@@ -2,7 +2,6 @@
 
 2026-12-08 新しく足した犬種(名前は doberman、垂れ耳・しっぽは切らない)。絵の指示文は `minne-pochi-next-prompts.md` のドーベルマン。
 - 指示文では「小さすぎるクッションにむりやり乗る」だったが、できた絵のベッドはふつうの大きさで、前足・後ろ足・しっぽがベッドからはみ出している。あるあるは「かっこいいのに、ベッドからはみ出してくつろぐ」にした
-- 動画の説明の一文は仮。動画が届いたら、動きに合わせて書き直す(make_listing_text.update_doc の video)
 
 ## 商品名
 ドーベルマンのぽち袋・ポストカード・あけおめ動画 かっこいいのにベッドからはみ出す｜お年玉・お祝い袋・お礼に｜印刷して作るダウンロード版 のし付き6種(AIを用いた作品)
@@ -24,7 +23,7 @@
 
 お年玉やちょっとしたお礼を渡すとき、袋を見た相手が「うちの子もこれやる!」と笑ってくれたら。そんな一枚になればうれしいです。
 ポストカードは、飾ったり、お手紙に使ったりできます。
-あけおめ動画は、ベッドに寝そべったドーベルマンが、すました顔のまま、まばたきしたり、はみ出したしっぽをゆらしたりする動画です。LINEやメールで新年のあいさつとして送れます。
+あけおめ動画は、ベッドに寝そべったドーベルマンが、すました顔のまま、はみ出した長いしっぽをゆらゆら動かす動画です。LINEやメールで新年のあいさつとして送れます。
 動画の見本(YouTube):(ここにリンク)
 
 絵は、墨と淡い水彩で描いたような、落ち着いた雰囲気に仕上げました。
@@ -93,7 +92,7 @@ uchinoko-aruaru_doberman_pochi.zip(中身: Doberman.pdf、postcard_doberman_full
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "doberman": "ドーベルマン" → suzuri/doberman_sticker.png
 - 2026-12-08 ぽち袋のPDF(templates/pdf/Doberman.pdf、6ページとも64.1×95.1mm、名前は青の「Doberman」)から make_from_pdf.py で listing_doberman_1/3 と check/front_doberman_blank.png を作った
 - 2026-12-08 場面写真: templates/scenes/360.jpg(ユーザーがGeminiで作った)に check/front_doberman_pad.png(幅:高さ=0.61に合わせて上を白で足した)を貼った → shop/scene_doberman_1_note.jpg
-- 商品画像の並び(予定): 1 listing_doberman_1.jpg → 2 listing_doberman_video.jpg → 3 listing_doberman_3.jpg → 4 scene_doberman_1_note.jpg → 5 listing_doberman_postcard.jpg → 6 scene_doberman_postcard_note.jpg → 7 listing_shiba_4.jpg
+- 商品画像の並び: 1 listing_doberman_1.jpg → 2 listing_doberman_video.jpg → 3 listing_doberman_3.jpg → 4 scene_doberman_1_note.jpg → 5 listing_doberman_postcard.jpg → 6 scene_doberman_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
 袋は真っ白で作ってもらい、本物の絵はあとで `shop/make_scene_blank.py` で貼る。
@@ -114,3 +113,10 @@ Geminiに shop/video_base/doberman_gemini_16x9.png を渡す(新しいチャッ�
 丸いベッドに寝そべったドーベルマンが、キリッとした顔のまま、こちらを見ています。ときどきゆっくりまばたきをして、垂れた耳がぴくっと動きます。ベッドからはみ出した長いしっぽの先が、床の上でゆっくりぱたぱたゆれます。呼吸で体がほんの少しふくらんだりしぼんだりします。寝そべったまま、体の向きや場所は変えません。耳は垂れたままで、立ちません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the dog stays lying on the bed in place, keep the whole dog and the whole bed in frame.
 ```
+
+## あけおめ動画(2026-12-08)
+- Geminiの動画(1280×720、240コマ)。少し寄っていて、背景は紙の色(242)、絵の下にGeminiが「Doberman」の文字(上から638〜671px)を入れていた。犬とベッドの全身は入っている
+- 頭の向きや毛の模様が少しずつ変わり続けるので、離れたコマどうしがあまり似ず、つなぎ目の合うループが取れなかった(いちばん合う7〜89でも差6.3、となりのコマどうしは1.8)。5〜75コマ目を行って戻る(--pingpong)にした(140コマ、約5.8秒)。しっぽがゆらゆら動く
+- 文字の行は切り出しの外にし(y 85〜625)、--flat で背景を白にした
+- `python3 fix_gemini_video.py doberman 5 76 330,1080,85,625 "Doberman" --nw 1000 --pingpong --flat`
+- greeting/doberman_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_doberman_video.jpg
