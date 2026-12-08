@@ -39,7 +39,7 @@
  4:ありがとう 5:おめでとう 6:こころばかり
 ・postcard_doberman_full_yoko.pdf(ポストカード・横向き・絵を大きく入れたもの)
 ・postcard_doberman_letter_yoko.pdf(ポストカード・横向き・手紙用。すみに小さく絵を入れ、文字を書くところを広くとったもの)
-・doberman_akeome.mp4(動くあけおめ動画。縦長・約5秒・音なし)
+・doberman_akeome.mp4(動くあけおめ動画。縦長・約6秒・音なし)
  「あけましておめでとうございます/今年もよろしくお願いします」の文字入り
 ・pochi_howto.pdf(作り方とご利用について、A4・3ページ)
 
