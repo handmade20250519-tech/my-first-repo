@@ -32,12 +32,12 @@ BREEDS = {  # 名前: 文字に入れる犬種・猫種名
     "munchkin": "マンチカン", "kuroneko": "黒猫",
     # 2026-12-07 かっこいい・かわいい姿(あるあるではない)。毛のタイプ・毛色違い
     "jacksmooth": "スムースジャック", "jackrough": "ラフジャック", "jackbroken": "ブロークンジャック",
-    "labblack": "ブラックラブ", "labchoco": "チョコラブ", "labyellow": "イエローラブ", "doberman": "ドーベルマン", "bassetphoto": "バセットハウンド", "britishphoto": "ブリティッシュショートヘア", "scottishphoto": "スコティッシュフォールド", "pekingesephoto": "ペキニーズ", "bulldogphoto": "ブルドッグ", "golden": "ゴールデンレトリバー", "greatdane": "グレートデーン", "jackrussell": "ジャックラッセル",  # 元絵はポストカードのPDFの中の画像(ライブラリには小さい画像しか残っていなかった)
+    "labblack": "ブラックラブ", "labchoco": "チョコラブ", "labyellow": "イエローラブ", "doberman": "ドーベルマン", "bassetphoto": "バセットハウンド", "britishphoto": "ブリティッシュショートヘア", "scottishphoto": "スコティッシュフォールド", "pekingesephoto": "ペキニーズ", "bulldogphoto": "ブルドッグ", "ragdollphoto": "ラグドール", "golden": "ゴールデンレトリバー", "greatdane": "グレートデーン", "jackrussell": "ジャックラッセル",  # 元絵はポストカードのPDFの中の画像(ライブラリには小さい画像しか残っていなかった)
 }
 
 
 def source(name):
-    for suf in ("_flip.png", "_noname.png", "_clean.png", ".jpg", ".png"):  # ぽち袋と同じ向き・名前を消したものを先に
+    for suf in ("_cut.png", "_flip.png", "_noname.png", "_clean.png", ".jpg", ".png"):  # ぽち袋と同じ向き・名前を消したものを先に
         p = ORIG / f"{name}{suf}"
         if p.exists():
             return p
@@ -54,7 +54,7 @@ def goods(name):
 
 def one(name):
     src = source(name)
-    if src.name.endswith("_noname.png"):
+    if src.name.endswith(("_noname.png", "_cut.png")):
         sp.main(src, name)  # 名前を消してある絵
     else:  # _clean.png も名前が残っていることがある(ベドリントン・シェルティ・ウエスティ・ボルゾイ)
         try:

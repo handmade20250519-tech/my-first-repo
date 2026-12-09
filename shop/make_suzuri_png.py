@@ -10,7 +10,21 @@ import make_postcard as mp
 HERE = Path(__file__).parent
 
 
+def main_cut(src, name):
+    """背景を消してある写真(〇〇_cut.png, RGBA)。白い毛が白く飛ばないように、色はそのまま使う(実写版シリーズ)"""
+    im = Image.open(src).convert("RGBA")
+    im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox())
+    s = 4000 / max(im.size)
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    p = HERE / "suzuri" / f"{name}_suzuri.png"
+    p.parent.mkdir(exist_ok=True)
+    im.save(p)
+    print(f"done: {p.name} {im.width}x{im.height}")
+
+
 def main(src, name, label=None):
+    if Path(src).name.endswith("_cut.png"):
+        return main_cut(src, name)
     im = mp.whiten(Image.open(src).convert("RGB"))
     if label:
         im = mp.strip_name(im)

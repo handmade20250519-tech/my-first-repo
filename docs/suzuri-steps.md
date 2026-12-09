@@ -190,3 +190,7 @@ Highest available resolution (4K), 1:1 aspect ratio.
 - 一番大きいかたまりだけ残して白背景に貼り、templates/originals/<名前>photo_clean.png に保存 → `make_suzuri_all.py <名前>photo`。
 - できたもの: britishphoto, scottishphoto, pekingesephoto, bulldogphoto(リードつき)。
 - ラグドールは、クッションが切れて手が浮いてしまうので、白背景で作り直してもらう。
+- 2026-12-09 追記: 白背景で作り直してもらった5匹(british/scottish/pekingese/ragdoll/bulldog photo)は、
+  rembg(birefnet-general-lite)で切り抜いて templates/originals/<名前>photo_cut.png(RGBA)に保存。
+  `_cut.png` があると make_suzuri_png.main_cut を使う(白を白に飛ばす処理をしないので、ラグドールの白い毛がテカらない)。
+  ふちの白っぽい色は取りのぞいてある(灰色のふちが出ないように)。
