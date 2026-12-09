@@ -183,3 +183,10 @@ A photorealistic photo of a real adult tricolor Basset Hound (black saddle, rich
 Plain pure white seamless studio background, soft even lighting, sharp focus on the whole dog, no floor texture, no shadow except a very faint soft shadow under the paws. No text, no props, no people.
 Highest available resolution (4K), 1:1 aspect ratio.
 ```
+
+### 実写版: 場面写真から切り抜く方法(2026-12-09)
+- 場面写真(背景あり)からも作れる。`pip install rembg onnxruntime` で背景を消す。
+- モデルは2つを試して良い方を使う: `isnet-general-use`(ブリティッシュ)と `birefnet-general-lite`(スコティッシュ・ペキニーズ・ブルドッグ。ぽち袋と別々に切れる)。
+- 一番大きいかたまりだけ残して白背景に貼り、templates/originals/<名前>photo_clean.png に保存 → `make_suzuri_all.py <名前>photo`。
+- できたもの: britishphoto, scottishphoto, pekingesephoto, bulldogphoto(リードつき)。
+- ラグドールは、クッションが切れて手が浮いてしまうので、白背景で作り直してもらう。
