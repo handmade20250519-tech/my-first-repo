@@ -171,12 +171,13 @@ OUTPUT: Highest available resolution, 1:1 square. Crisp, print-ready artwork.
 - 元絵 templates/originals/doberman.jpg → 名前を消した doberman_noname.png から `python3 shop/make_suzuri_all.py doberman`(BREEDS に "doberman": "ドーベルマン")→ suzuri/doberman_sticker.png(1586×1913)
 - 文字は「世界一かわいいのは ドーベルマン」。タイトル「世界一かわいいのはドーベルマン 墨絵のステッカー」
 
-## 写真風のステッカー(2026-12-09 ユーザーの案。まずバセットハウンドで試す)
-- ユーザーの考え: 場面写真のバセットハウンドがとてもかわいいので、写真の犬だけのステッカーを出したい。場面写真から切り抜くと小さく(犬は700〜900px)、床との境目やぶれたしっぽがきれいにならないので、Geminiで白い背景の写真風の絵を作ってもらった
+## 実写版シリーズ(AI使用)のステッカー(2026-12-09 ユーザーの案。まずバセットハウンドで試す)
+- ユーザーが別シリーズ「(AIを使った)実写版シリーズ」として出すことにした。絵はChatGPTで作る(場面写真と同じ)。Geminiでも作ってみたが、コミカルさが薄いので、ChatGPTの絵を使う(ユーザーの判断)
+- ユーザーの考え: 場面写真のバセットハウンドがとてもかわいいので、写真の犬だけのステッカーを出したい。場面写真から切り抜くと小さく(犬は700〜900px)、床との境目やぶれたしっぽがきれいにならないので、ChatGPTで白い背景の写真風の絵を作ってもらった
 - 元絵 templates/originals/bassetphoto.jpg(1254×1254、白い背景)。足もとの影は、そのままだと白くするときにギザギザになるので、影だけぼかした templates/originals/bassetphoto_clean.png を作った
 - `python3 shop/make_suzuri_all.py bassetphoto`(BREEDS に "bassetphoto": "バセットハウンド")→ suzuri/bassetphoto_sticker.png(1697×2221)
-- タイトル案「世界一かわいいのはバセットハウンド 写真風のステッカー」。説明にAIで作った写真風の絵だと書く。墨絵版と並べて、見られ方・お気に入りを比べる
-- 作り直し用のプロンプト(Gemini):
+- タイトル案「世界一かわいいのはバセットハウンド 実写風ステッカー(AI使用)」。説明にAIで作った写真風の絵だと書く。墨絵版と並べて、見られ方・お気に入りを比べる
+- 作り直し用のプロンプト(ChatGPTに渡した):
 ```
 A photorealistic photo of a real adult tricolor Basset Hound (black saddle, rich tan head and long ears, white muzzle, chest, legs and tail tip), standing on all four legs at a slight three-quarter front angle, looking up at the camera with soft, droopy, pleading eyes. Very long, soft ears hanging down to the floor, loose skin, wrinkles on the face and neck, tail held up with a white tip, NOT motion-blurred. The whole dog is in frame, including all four paws, the ears and the tail tip, with some empty space around it.
 Plain pure white seamless studio background, soft even lighting, sharp focus on the whole dog, no floor texture, no shadow except a very faint soft shadow under the paws. No text, no props, no people.
