@@ -92,7 +92,7 @@ uchinoko-aruaru_japanesemix_pochi.zip(中身: Japanese_Mix.pdf、postcard_japane
 - SUZURIのステッカー: BREEDS に "japanesemix": "MIX" → suzuri/japanesemix_sticker.png。インスタ用 suzuri/insta/15_japanesemix.jpg
 - 2026-12-10 PDF(6ページとも64.1×95.1mm、名前は緑の「Japanese Mix」)から make_from_pdf.py --overwrite で listing_japanesemix_1/3(前の絵のものを上書き)と check/front_japanesemix_blank.png
 - 2026-12-10 場面写真: templates/scenes/364.jpg(1254px、ユーザーが作った)に check/front_japanesemix_pad.png(幅:高さ=0.61、上を白で足した)を貼った → shop/scene_japanesemix_1_note.jpg
-- まだ: あけおめ動画
+- 全部そろった。今の出品ページ(前の絵)の中身を入れ替える
 - 商品画像の並び(予定): 1 listing_japanesemix_1.jpg → 2 listing_japanesemix_video.jpg → 3 listing_japanesemix_3.jpg → 4 scene_japanesemix_1_note.jpg → 5 listing_japanesemix_postcard.jpg → 6 scene_japanesemix_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
@@ -113,3 +113,9 @@ Geminiに shop/video_base/japanesemix_gemini_16x9.png を渡す(新しいチャ�
 リードをくわえておすわりしている犬が、「お散歩まだ?」とこちらを見上げて待っています。ふさふさの巻いたしっぽを、うれしそうにゆっくり左右にふります。ときどき耳がぴくっと動き、ゆっくりまばたきをします。おすわりしたまま、体の向きや場所は変えません。リードは口にくわえたままです。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the dog stays sitting in place holding the leash, keep the whole dog and the leash in frame.
 ```
+
+## あけおめ動画(2026-12-10)
+- Geminiの動画(1280×720、240コマ)。文字なし、背景は白。犬が少し小さく(高さ420pxほど)引いて描かれた。しっぽをふり、まばたきする
+- 51〜175コマ目でループ(差0.34。124コマ、5.2秒)。39〜188(差0.23)だと6.2秒になり、商品画像の「5秒」と合わないのでやめた
+- `python3 fix_gemini_video.py japanesemix 51 175 420,860,120,590 "Mix" --nh 900 --fade 6`
+- greeting/japanesemix_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_japanesemix_video.jpg

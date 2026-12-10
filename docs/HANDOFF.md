@@ -101,7 +101,7 @@
 - どちらもまだ(4): ラグドール、サビ、スコティッシュ、Japanese Mix
 - 新しい猫の柄で作っているところ: キジ白(2026-12-10。全部そろった。ユーザーが minne にアップする。docs/minne-pochi-listing-cat-kijishiro.md)
 - 新しい猫種で作っているところ: シンガプーラ(2026-12-10。ポストカード・動画用の画像・ステッカー・出品文の下書き・全部そろった。ユーザーが minne にアップする。docs/minne-pochi-listing-cat-singapura.md)
-- 墨絵で作り直しているところ: 日本のMIX(2026-12-10。ポストカード・動画用の画像・ステッカー・出品文の下書き・PDFの商品画像・場面写真はできた。動画を待っている。docs/minne-pochi-listing-japanesemix-sumie.md。ステッカー用の5タイプは next-prompts)
+- 墨絵で作り直しているところ: 日本のMIX(2026-12-10。全部そろった。ユーザーが今の出品ページの中身を入れ替える。docs/minne-pochi-listing-japanesemix-sumie.md。ステッカー用の5タイプは next-prompts)
 - 新しい犬種で作っているところ: ミニチュア・ピンシャー(2026-12-10。全部そろった。ユーザーが minne にアップする。docs/minne-pochi-listing-minipin.md)
 - 1種類の流れ: ユーザーがもとの絵を送る → `make_video_base.py`(はみ出す・帯がある絵は調整、落款は消す)→ ポストカードがまだなら make_postcard.py full/letter・check の png・make_scene_blank.py の SCENES に <名前>_postcard・add_ai_note.py --card・make_postcard_listing.py → ユーザーがCanvaで動かして送る → 動いているか・背景・名前・線を確かめる → fix_canva_video.py → make_greeting_video.py → make_video_listing.py → make_listing_text.update_doc → ZIPにまとめて SendUserFile(動画はそのままだとダウンロードできないので必ずZIPで)
 - 2026-11-09 ユーザーが、動画付きの作品だけ600円にして、ショップを公開した(ほかは今の値段のまま)。値段を戻すかは、12月はじめに閲覧・お気に入り・売れ数を見て決める案を出した
