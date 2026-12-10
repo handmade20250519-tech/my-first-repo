@@ -110,7 +110,9 @@ uchinoko-aruaru_ragdoll_pochi.zip
 - ポストカードの商品画像 shop/listing_ragdoll_postcard.jpg、机の写真 shop/scene_ragdoll_postcard_note.jpg(174.jpg)
 - Geminiに渡す横長の画像 shop/video_base/ragdoll_gemini_16x9.png
 - SUZURIのステッカー(墨絵): BREEDS の "ragdoll": "ラグドール" → suzuri/ragdoll_sticker.png。インスタ用 suzuri/insta/16_ragdoll.jpg
-- まだ: ぽち袋のPDFを新しい絵で作り直し → make_from_pdf.py --overwrite、場面写真(前の scene_ragdoll_1 は前の絵の袋なので作り直す)、あけおめ動画
+- 2026-12-10 PDF Ragdoll.pdf(6ページとも64.1×95.1mm、名前は緑の「Ragdoll」)から make_from_pdf.py --overwrite で listing_ragdoll_1/3 を作り直した
+- 場面写真: 前の写真(63.jpg)は残っていなかったので、前の scene_ragdoll_1.jpg を土台にし、袋の前の絵を inpaint で消して templates/scenes/63.jpg にした。そこに新しい check/front_ragdoll_pad.png(幅:高さ=0.61、上を白で足した)を貼った
+- まだ: あけおめ動画
 - 動画のプロンプト(Geminiに ragdoll_gemini_16x9.png を渡す):
 ```
 この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
