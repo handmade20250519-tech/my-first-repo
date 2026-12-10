@@ -115,3 +115,21 @@ uchinoko-aruaru_sabi_pochi.zip
 サビ猫が、目を細めてクッションにほっぺをすりすりしています。顔をクッションにゆっくりこすりつけるように、頭を小さく上下に動かします。ぴんと立てたしっぽの先が、うれしそうにゆっくりくねくねとゆれます。立ったまま、体の向きや場所は変えません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays in place next to the cushion, keep the whole cat, the whole tail and the cushion in frame.
 ```
+
+## あけおめ動画(2026-12-10 夜)
+- Geminiの動画(1280×720、240コマ)。クッションにほっぺをすりすり、しっぽが大きくゆれる。ループに合うところがなかった(差0.84、となり0.32)ので往復(pingpong)
+- `python3 fix_gemini_video.py sabi 5 68 330,840,60,580 "Tortoiseshell" --nh 900 --pingpong` → 124コマ、5.2秒
+- greeting/sabi_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_sabi_video.jpg
+- 値段は600円(ユーザーが変えた)。出品ページは夜まで非公開
+
+### 新しい商品名
+サビ猫のぽち袋・ポストカード・あけおめ動画 表情は読めないけど甘えんぼ｜お年玉・お礼に｜印刷して作るダウンロード版 のし付き6種(AIを用いた作品)
+
+### 新しいタグ
+サビ猫 / さび猫 / ぽち袋 / ポストカード / 猫好き
+
+### ZIP
+uchinoko-aruaru_sabi_pochi.zip(中身: sabi_pochi.pdf、postcard_sabi_full.pdf、postcard_sabi_letter.pdf、sabi_akeome.mp4、pochi_howto.pdf)
+
+### 商品画像の並び
+1 listing_sabi_1.jpg → 2 listing_sabi_video.jpg → 3 listing_sabi_3.jpg → 4 scene_sabi_1_note.jpg → 5 listing_sabi_postcard.jpg → 6 scene_sabi_postcard_note.jpg → 7 listing_shiba_4.jpg
