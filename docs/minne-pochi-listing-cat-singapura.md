@@ -91,7 +91,7 @@ uchinoko-aruaru_singapura_pochi.zip(中身: Singapura.pdf、postcard_singapura_f
 - Geminiに渡す横長の画像 shop/video_base/singapura_gemini_16x9.png
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "singapura": "シンガプーラ" → suzuri/singapura_sticker.png。インスタ用 suzuri/insta/8_singapura.jpg
 - 2026-12-10 PDF(6ページとも64.1×95.1mm、名前はピンクの「Singapura」)から make_from_pdf.py で listing_singapura_1/3 と check/front_singapura_blank.png
-- まだ: 場面写真、あけおめ動画
+- まだ: 場面写真
 - 商品画像の並び(予定): 1 listing_singapura_1.jpg → 2 listing_singapura_video.jpg → 3 listing_singapura_3.jpg → 4 scene_singapura_1_note.jpg → 5 listing_singapura_postcard.jpg → 6 scene_singapura_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
@@ -113,3 +113,9 @@ Geminiに shop/video_base/singapura_gemini_16x9.png を渡す(新しいチャッ
 スリッパのそばで身をかがめたシンガプーラが、スリッパのにおいを興味しんしんでくんくんかいでいます。鼻先がひくひく動き、大きな耳がぴくっと前に向きます。スリッパの上の前足で、そっとちょんとさわります。ときどきゆっくりまばたきをして、しっぽの先がゆっくりゆれます。猫とスリッパの場所や大きさは変えません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays in place next to the slippers, keep the whole cat and both slippers in frame.
 ```
+
+## あけおめ動画(2026-12-10)
+- Geminiの動画(1280×720、240コマ)。文字なし、背景は白。猫がスリッパのにおいをかぎ、目を閉じたりこちらを見たりする。しっぽが大きく動く(左へ x≈100 まで伸びる)
+- しっぽの位置がそろわず、つなぎ目の合うループが取れなかった(いちばん合う99〜194でも差1.5、となりのコマどうしは0.58)。5〜70コマ目を行って戻る(--pingpong)にした(130コマ、5.4秒)
+- `python3 fix_gemini_video.py singapura 5 71 60,1010,110,610 "Singapura" --nw 1000 --pingpong`
+- greeting/singapura_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_singapura_video.jpg
