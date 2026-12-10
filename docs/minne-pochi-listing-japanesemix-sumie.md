@@ -32,7 +32,7 @@
 ━━━━━━━━━━
 ■ 中身(ZIPファイル1つ)
 ━━━━━━━━━━
-・Mix.pdf(ぽち袋・A4横・6ページ)
+・Japanese_Mix.pdf(ぽち袋・A4横・6ページ)
  1ページに同じ袋が2つ入っています。使いたいページだけを印刷してください。
  1:のしも文字もなし(手書き用) 2:のしのみ 3:おとしだま
  4:ありがとう 5:おめでとう 6:こころばかり
@@ -81,8 +81,8 @@
 ```
 
 ## ZIPの名前
-uchinoko-aruaru_japanesemix_pochi.zip(中身: Mix.pdf、postcard_japanesemix_full.pdf、postcard_japanesemix_letter.pdf、japanesemix_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
-- ぽち袋のPDFの名前は仮。ユーザーが作ったPDFの名前に合わせて直す(templates/pdf に保存)
+uchinoko-aruaru_japanesemix_pochi.zip(中身: Japanese_Mix.pdf、postcard_japanesemix_full.pdf、postcard_japanesemix_letter.pdf、japanesemix_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
+- ぽち袋のPDFの名前はユーザーが付けた Japanese_Mix.pdf(templates/pdf に保存)
 
 ## 商品画像
 - 元絵 templates/originals/japanesemix.jpg(2000×2000、名前「Mix」入り)。名前を消したもの templates/originals/japanesemix_noname.png
@@ -90,7 +90,9 @@ uchinoko-aruaru_japanesemix_pochi.zip(中身: Mix.pdf、postcard_japanesemix_ful
 - ポストカードの商品画像 shop/listing_japanesemix_postcard.jpg、机の写真 shop/scene_japanesemix_postcard_note.jpg(172.jpg、full は上を切った _visible)
 - Geminiに渡す横長の画像 shop/video_base/japanesemix_gemini_16x9.png
 - SUZURIのステッカー: BREEDS に "japanesemix": "MIX" → suzuri/japanesemix_sticker.png。インスタ用 suzuri/insta/15_japanesemix.jpg
-- まだ: ぽち袋のPDF → make_from_pdf.py、場面写真、あけおめ動画
+- 2026-12-10 PDF(6ページとも64.1×95.1mm、名前は緑の「Japanese Mix」)から make_from_pdf.py --overwrite で listing_japanesemix_1/3(前の絵のものを上書き)と check/front_japanesemix_blank.png
+- 2026-12-10 場面写真: templates/scenes/364.jpg(1254px、ユーザーが作った)に check/front_japanesemix_pad.png(幅:高さ=0.61、上を白で足した)を貼った → shop/scene_japanesemix_1_note.jpg
+- まだ: あけおめ動画
 - 商品画像の並び(予定): 1 listing_japanesemix_1.jpg → 2 listing_japanesemix_video.jpg → 3 listing_japanesemix_3.jpg → 4 scene_japanesemix_1_note.jpg → 5 listing_japanesemix_postcard.jpg → 6 scene_japanesemix_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
