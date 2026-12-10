@@ -32,7 +32,7 @@
 ━━━━━━━━━━
 ■ 中身(ZIPファイル1つ)
 ━━━━━━━━━━
-・BrownTabbyWhite.pdf(ぽち袋・A4横・6ページ)
+・Brown_TabbyWhite.pdf(ぽち袋・A4横・6ページ)
  1ページに同じ袋が2つ入っています。使いたいページだけを印刷してください。
  1:のしも文字もなし(手書き用) 2:のしのみ 3:おとしだま
  4:ありがとう 5:おめでとう 6:こころばかり
@@ -81,8 +81,8 @@
 ```
 
 ## ZIPの名前
-uchinoko-aruaru_kijishiro_pochi.zip(中身: BrownTabbyWhite.pdf、postcard_kijishiro_full_yoko.pdf、postcard_kijishiro_letter_yoko.pdf、kijishiro_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
-- ぽち袋のPDFの名前は、ユーザーが付けた名前に合わせて直す
+uchinoko-aruaru_kijishiro_pochi.zip(中身: Brown_TabbyWhite.pdf、postcard_kijishiro_full_yoko.pdf、postcard_kijishiro_letter_yoko.pdf、kijishiro_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
+- ぽち袋のPDFの名前はユーザーが付けた Brown_TabbyWhite.pdf(templates/pdf に保存)
 
 ## 商品画像
 - 元絵 templates/originals/kijishiro.jpg(2000×2000、名前「Brown Tabby & White」入り)。名前を消したもの templates/originals/kijishiro_noname.png
@@ -90,6 +90,7 @@ uchinoko-aruaru_kijishiro_pochi.zip(中身: BrownTabbyWhite.pdf、postcard_kijis
 - ポストカードの商品画像 shop/listing_kijishiro_postcard.jpg、机の写真 shop/scene_kijishiro_postcard_note.jpg(174.jpg)
 - Geminiに渡す横長の画像 shop/video_base/kijishiro_gemini_16x9.png
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "kijishiro": "キジ白" → suzuri/kijishiro_sticker.png
+- 2026-12-10 PDF(6ページとも64.1×95.2mm、名前は青の「Brown Tabby&White」、猫は左右反転して頭が右)から make_from_pdf.py で listing_kijishiro_1/3 と check/front_kijishiro_blank.png。場面写真 templates/scenes/361.jpg に check/front_kijishiro_pad.png(幅:高さ=0.61、上を白で足した)を貼った → shop/scene_kijishiro_1_note.jpg
 - 商品画像の並び(予定): 1 listing_kijishiro_1.jpg → 2 listing_kijishiro_video.jpg → 3 listing_kijishiro_3.jpg → 4 scene_kijishiro_1_note.jpg → 5 listing_kijishiro_postcard.jpg → 6 scene_kijishiro_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
