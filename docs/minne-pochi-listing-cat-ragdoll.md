@@ -102,3 +102,18 @@ uchinoko-aruaru_ragdoll_pochi.zip
 4. shop/scene_ragdoll_1_note.jpg(場面写真。注記なしは scene_ragdoll_1.jpg)
    - Geminiの袋が本物より細長かった(幅:高さ=0.61)。絵は幅に合わせて袋の下にそろえ、上の余りは紙の白にした
 
+
+## 墨絵で作り直し+ポストカード・あけおめ動画(2026-12-10)
+- 前の絵は漫画っぽく、元絵も小さい(ぽち袋の中の300pxほど)しか残っていなかったので、墨絵で描き直した(2回目で「とろけた」姿になった)
+- 元絵 templates/originals/ragdoll.jpg(2000×2000、名前「Ragdoll」入り)、名前を消したもの ragdoll_noname.png
+- 横長なのでポストカードは横向き: postcard/postcard_ragdoll_full_yoko.pdf・letter_yoko.pdf(飾る用の絵は102×61mm)
+- ポストカードの商品画像 shop/listing_ragdoll_postcard.jpg、机の写真 shop/scene_ragdoll_postcard_note.jpg(174.jpg)
+- Geminiに渡す横長の画像 shop/video_base/ragdoll_gemini_16x9.png
+- SUZURIのステッカー(墨絵): BREEDS の "ragdoll": "ラグドール" → suzuri/ragdoll_sticker.png。インスタ用 suzuri/insta/16_ragdoll.jpg
+- まだ: ぽち袋のPDFを新しい絵で作り直し → make_from_pdf.py --overwrite、場面写真(前の scene_ragdoll_1 は前の絵の袋なので作り直す)、あけおめ動画
+- 動画のプロンプト(Geminiに ragdoll_gemini_16x9.png を渡す):
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+クッションの上でとろけるように寝そべったラグドールが、とろんとした目でゆっくりまばたきをします。ときどき気持ちよさそうに目を細めます。だらんと垂れた前足の先が、ぴくっと小さく動きます。ふさふさのしっぽの先が、ゆっくりぱたん、ぱたんとゆれます。呼吸で体がほんの少しふくらんだりしぼんだりします。寝そべったまま、体の向きや場所は変えません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays lying on the cushion in place, keep the whole cat, the tail and the cushion in frame.
+```
