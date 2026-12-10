@@ -112,3 +112,9 @@ Geminiに shop/video_base/kijishiro_gemini_16x9.png を渡す(新しいチャッ
 へそ天で寝ているキジ白の猫が、気持ちよさそうに目を細めています。ときどきゆっくりまばたきをして、宙に浮いた前足の先が、ぴくっ、ぴくっと小さく動きます。しっぽの先がゆっくりぱたん、ぱたんとゆれます。呼吸で白いおなかがほんの少しふくらんだりしぼんだりします。寝ころんだまま、体の向きや場所は変えません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays lying on its back in place, keep the whole cat in frame.
 ```
+
+## あけおめ動画(2026-12-10)
+- Geminiの動画(1280×720、240コマ)。文字なし、背景は白、猫は全身が入っていて場所も変わらない
+- 5〜124コマ目がほぼ同じ絵(差0.38、となりのコマどうしは0.33)なので、そのままループ(119コマ、5.0秒)
+- `python3 fix_gemini_video.py kijishiro 5 124 140,1230,130,590 "Brown Tabby & White" --nw 1000 --fade 4`
+- greeting/kijishiro_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_kijishiro_video.jpg
