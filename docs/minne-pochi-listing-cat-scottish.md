@@ -103,3 +103,14 @@ uchinoko-aruaru_scottishfold_pochi.zip
 3. shop/listing_shiba_4.jpg(作り方)
 4. shop/scene_scottish_1_note.jpg(場面写真。注記なしは scene_scottish_1.jpg。名前を直した無地のページ 81.jpg で作り直した)
 
+
+## ポストカードとあけおめ動画を足す(2026-12-10)
+- 元絵 templates/originals/scottish.png(1254px)のまま、ポストカードは縦向き: shop/postcard/postcard_scottish_full.pdf・letter.pdf(飾る用の絵は83×80mm)
+- ポストカードの商品画像 shop/listing_scottish_postcard.jpg、机の写真 shop/scene_scottish_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/scottish_gemini_16x9.png(名前は strip_name で消した → templates/originals/scottish_noname.png)
+- 動画のプロンプト:
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+スコ座りをしている折れ耳の猫が、まんまるの目でこちらを見て、「なあに?」というように首を小さくかしげます。ゆっくりまばたきを1回して、ふさふさのしっぽの先が床の上でゆっくりぱたん、ぱたんとゆれます。呼吸で白いおなかがほんの少しふくらんだりしぼんだりします。座ったまま、体の向きや場所は変えません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays sitting in place, keep the whole cat and the whole tail in frame.
+```
