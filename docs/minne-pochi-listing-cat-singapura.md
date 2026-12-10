@@ -82,7 +82,7 @@
 
 ## ZIPの名前
 uchinoko-aruaru_singapura_pochi.zip(中身: Singapura.pdf、postcard_singapura_full_yoko.pdf、postcard_singapura_letter_yoko.pdf、singapura_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
-- ぽち袋のPDFの名前は仮。ユーザーが作ったPDFの名前に合わせて直す(templates/pdf に保存)
+- ぽち袋のPDFの名前はユーザーが付けた Singapura.pdf(templates/pdf に保存)
 
 ## 商品画像
 - 元絵 templates/originals/singapura.jpg(2000×2000、名前「Singapura」入り)。名前を消したもの templates/originals/singapura_noname.png
@@ -90,7 +90,8 @@ uchinoko-aruaru_singapura_pochi.zip(中身: Singapura.pdf、postcard_singapura_f
 - ポストカードの商品画像 shop/listing_singapura_postcard.jpg、机の写真 shop/scene_singapura_postcard_note.jpg(174.jpg)
 - Geminiに渡す横長の画像 shop/video_base/singapura_gemini_16x9.png
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "singapura": "シンガプーラ" → suzuri/singapura_sticker.png。インスタ用 suzuri/insta/8_singapura.jpg
-- まだ: ぽち袋のPDF → make_from_pdf.py、場面写真、あけおめ動画
+- 2026-12-10 PDF(6ページとも64.1×95.1mm、名前はピンクの「Singapura」)から make_from_pdf.py で listing_singapura_1/3 と check/front_singapura_blank.png
+- まだ: 場面写真、あけおめ動画
 - 商品画像の並び(予定): 1 listing_singapura_1.jpg → 2 listing_singapura_video.jpg → 3 listing_singapura_3.jpg → 4 scene_singapura_1_note.jpg → 5 listing_singapura_postcard.jpg → 6 scene_singapura_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
