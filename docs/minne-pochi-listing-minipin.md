@@ -89,7 +89,7 @@ uchinoko-aruaru_minipin_pochi.zip(中身: Miniature_Pinscher.pdf、postcard_mini
 - 犬とボールで横に広いので、ポストカードは横向き: postcard/postcard_minipin_full_yoko.pdf・letter_yoko.pdf(飾る用の絵は86×61mm)
 - ポストカードの商品画像 shop/listing_minipin_postcard.jpg、机の写真 shop/scene_minipin_postcard_note.jpg(174.jpg)
 - Geminiに渡す横長の画像 shop/video_base/minipin_gemini_16x9.png
-- SUZURIのステッカー: make_suzuri_all.py の BREEDS に "minipin": "ミニピン" → suzuri/minipin_sticker.png
+- SUZURIのステッカー: ボールが大きすぎたので、ボールなしの正面の絵(templates/originals/minipinsolo.jpg、名前なし)で作り直した。BREEDS の "minipinsolo": "ミニピン" → suzuri/minipinsolo_sticker.png(2026-12-10 ユーザーの希望)
 - 商品画像の並び(予定): 1 listing_minipin_1.jpg → 2 listing_minipin_video.jpg → 3 listing_minipin_3.jpg → 4 scene_minipin_1_note.jpg → 5 listing_minipin_postcard.jpg → 6 scene_minipin_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
