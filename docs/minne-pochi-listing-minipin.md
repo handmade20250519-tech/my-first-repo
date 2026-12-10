@@ -112,3 +112,9 @@ Geminiに shop/video_base/minipin_gemini_16x9.png を渡す(新しいチャッ�
 大きなボールの前で、ミニチュア・ピンシャーが胸を張って立っています。上げた前足を、えらそうにちょんちょんと小さく上げ下げして、立った耳がぴくっと動きます。短いしっぽがぴょこぴょこゆれます。ボールの方を見たまま、得意げな顔でときどきまばたきします。犬もボールも場所は変えず、ボールは転がりません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the dog and the ball stay in place, keep the whole dog and the whole ball in frame.
 ```
+
+## あけおめ動画(2026-12-10)
+- Geminiの動画(1280×720、240コマ)。文字なし、背景は白、犬とボールは全体が入っていて場所も変わらない。前足を上げ下げし、しっぽがゆれる
+- 86〜219コマ目でループ(差0.42、となりのコマどうしは0.45。133コマ、5.5秒)
+- `python3 fix_gemini_video.py minipin 86 219 300,990,100,590 "Miniature Pinscher" --nw 900 --fade 4`
+- greeting/minipin_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_minipin_video.jpg
