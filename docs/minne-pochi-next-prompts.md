@@ -856,3 +856,23 @@ TEXT: Write only the breed name "Doberman" once, in small, simple, neat hand-let
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+## シンガプーラ(2026-12-10 新しく足す)
+あるある: 体は世界でいちばん小さいくらいなのに、好奇心は人一倍。大きな目と耳で、なんでものぞきこむ。開いた箱のふちに前足をかけて、背伸びして中をのぞく
+- 袋の名前は「Singapura」
+
+```
+Create an original, warm Japanese ink-and-wash painting of a single real cat for a Japanese gift envelope (pochi-bukuro).
+
+SUBJECT: A real adult Singapura cat standing up on its hind legs with both front paws resting on the rim of an open, plain cardboard box that is a little taller than the cat, stretching up on tiptoe to peek inside with intense curiosity. Its head is turned slightly toward the viewer, as if it just noticed us while snooping. Classic Singapura features: a very small, slender but muscular body; a rounded head; very large, wide-open, almond-shaped eyes in hazel-green with a dark outline; very large ears, wide at the base and slightly pointed; a short blunt muzzle. Coat: very short, fine, silky, "sepia agouti": warm ivory base with dark brown ticking on each hair, giving a soft, warm brown-beige look; a lighter cream muzzle, chin and chest; a dark tail tip; faint barring on the inner front legs. Realistic cat anatomy and proportions, exactly like a real adult cat (NOT a kitten, NOT a cartoon). The box is plain kraft cardboard with no printing.
+The charm comes only from the real-life moment (a tiny, very curious cat that must peek into everything), NOT from a cute or comic drawing style. Original design only: do NOT depict any existing character, mascot or brand, and do NOT imitate any specific artist's style.
+
+STYLE: A traditional Japanese sumi-e ink-and-light-color animal painting, as if painted from life by a skilled painter who studied real cats, on washi paper. Loose, confident brush strokes with variation in thickness; some edges left soft or open instead of fully outlined; soft, transparent watercolor washes with gentle bleeding edges; the ticked coat suggested with fine, delicate sumi brushwork over a warm beige wash. Muted, natural, traditional Japanese colors. Calm and gentle, with quiet warmth.
+NOT a cartoon, NOT manga, NOT anime, NOT a children's book illustration, NOT chibi, NOT kawaii: no oversized round head, no big shiny anime eyes, no smiling "ω" mouth line, no blush on the cheeks, no thick uniform outlines, no motion lines, no symbols of any kind. No people, no hands. Keep the painting readable when printed small (about 5 cm tall).
+
+COMPOSITION: The cat and the box only, seen from the front at a slight three-quarter angle, centered, filling about 60% of the canvas height and no more than 60% of the canvas width (a compact, upright shape), with generous empty space around it. Plain pure white background with no paper texture, no torn paper edge, no card border, no frame, no scenery; only a very faint pale ink wash shadow under the box.
+
+TEXT: Write only the breed name "Singapura" once, in small, simple, neat hand-lettered brush letters in soft dark sumi ink, centered just below the box, about 6% of the canvas height, on a single line. Spell it exactly: Singapura. No other text, letters, numbers, seals, signatures or watermarks anywhere.
+
+OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
+```
