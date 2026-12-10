@@ -112,10 +112,16 @@ uchinoko-aruaru_ragdoll_pochi.zip
 - SUZURIのステッカー(墨絵): BREEDS の "ragdoll": "ラグドール" → suzuri/ragdoll_sticker.png。インスタ用 suzuri/insta/16_ragdoll.jpg
 - 2026-12-10 PDF Ragdoll.pdf(6ページとも64.1×95.1mm、名前は緑の「Ragdoll」)から make_from_pdf.py --overwrite で listing_ragdoll_1/3 を作り直した
 - 場面写真: 前の写真(63.jpg)は残っていなかったので、前の scene_ragdoll_1.jpg を土台にし、袋の前の絵を inpaint で消して templates/scenes/63.jpg にした。そこに新しい check/front_ragdoll_pad.png(幅:高さ=0.61、上を白で足した)を貼った
-- まだ: あけおめ動画
+- 全部そろった。今の出品ページの中身を入れ替える
 - 動画のプロンプト(Geminiに ragdoll_gemini_16x9.png を渡す):
 ```
 この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
 クッションの上でとろけるように寝そべったラグドールが、とろんとした目でゆっくりまばたきをします。ときどき気持ちよさそうに目を細めます。だらんと垂れた前足の先が、ぴくっと小さく動きます。ふさふさのしっぽの先が、ゆっくりぱたん、ぱたんとゆれます。呼吸で体がほんの少しふくらんだりしぼんだりします。寝そべったまま、体の向きや場所は変えません。
 Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays lying on the cushion in place, keep the whole cat, the tail and the cushion in frame.
 ```
+
+## あけおめ動画(2026-12-10)
+- Geminiの動画(1280×720、240コマ)。絵が大きめ(しっぽが右はしの近くまで)。まばたき・目を細める・しっぽがゆれる
+- つなぎ目の合うループが取れなかった(いちばん合う3〜111でも差0.97、となりのコマどうしは0.46)。3〜65コマ目を行って戻る(--pingpong)にした(124コマ、5.2秒)
+- `python3 fix_gemini_video.py ragdoll 3 66 80,1280,60,720 "Ragdoll" --nw 1000 --pingpong`
+- greeting/ragdoll_akeome.mp4・_mihon.mp4・.gif、商品画像 shop/listing_ragdoll_video.jpg
