@@ -876,3 +876,7 @@ TEXT: Write only the breed name "Singapura" once, in small, simple, neat hand-le
 
 OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready artwork.
 ```
+
+### シンガプーラ（修正版：小ささが伝わるように）
+- 1回目は普通サイズの猫に見えたので修正。猫が背伸びしても箱のふちに届くのがやっと、という構図にした
+- 縞模様ではなくティックド（1本の毛に濃淡の帯）を明記。耳と目をより大きくして「小さい猫」らしさを出す
