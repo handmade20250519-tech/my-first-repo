@@ -91,7 +91,7 @@ uchinoko-aruaru_singapura_pochi.zip(中身: Singapura.pdf、postcard_singapura_f
 - Geminiに渡す横長の画像 shop/video_base/singapura_gemini_16x9.png
 - SUZURIのステッカー: make_suzuri_all.py の BREEDS に "singapura": "シンガプーラ" → suzuri/singapura_sticker.png。インスタ用 suzuri/insta/8_singapura.jpg
 - 2026-12-10 PDF(6ページとも64.1×95.1mm、名前はピンクの「Singapura」)から make_from_pdf.py で listing_singapura_1/3 と check/front_singapura_blank.png
-- まだ: 場面写真
+- 2026-12-10 場面写真: templates/scenes/363.jpg(1254px、ユーザーが作った)に check/front_singapura_pad.png(幅:高さ=0.625に合わせて上を白で足した)を貼った → shop/scene_singapura_1_note.jpg
 - 商品画像の並び(予定): 1 listing_singapura_1.jpg → 2 listing_singapura_video.jpg → 3 listing_singapura_3.jpg → 4 scene_singapura_1_note.jpg → 5 listing_singapura_postcard.jpg → 6 scene_singapura_postcard_note.jpg → 7 listing_shiba_4.jpg
 
 ## 場面写真(Geminiのプロンプト)
