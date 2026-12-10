@@ -32,7 +32,7 @@
 ━━━━━━━━━━
 ■ 中身(ZIPファイル1つ)
 ━━━━━━━━━━
-・MiniaturePinscher.pdf(ぽち袋・A4横・6ページ)
+・Miniature_Pinscher.pdf(ぽち袋・A4横・6ページ)
  1ページに同じ袋が2つ入っています。使いたいページだけを印刷してください。
  1:のしも文字もなし(手書き用) 2:のしのみ 3:おとしだま
  4:ありがとう 5:おめでとう 6:こころばかり
@@ -81,8 +81,8 @@
 ```
 
 ## ZIPの名前
-uchinoko-aruaru_minipin_pochi.zip(中身: MiniaturePinscher.pdf、postcard_minipin_full_yoko.pdf、postcard_minipin_letter_yoko.pdf、minipin_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
-- ぽち袋のPDFの名前は、ユーザーが付けた名前に合わせて直す
+uchinoko-aruaru_minipin_pochi.zip(中身: Miniature_Pinscher.pdf、postcard_minipin_full_yoko.pdf、postcard_minipin_letter_yoko.pdf、minipin_akeome.mp4、pochi_howto.pdf。どれも名前を変えずに入れる)
+- ぽち袋のPDFの名前はユーザーが付けた Miniature_Pinscher.pdf(templates/pdf に保存)。2026-12-10 make_from_pdf.py で listing_minipin_1/3 と check/front_minipin_blank.png を作った(6ページとも64.1×95.1mm、名前は茶色の「Miniature Pinscher」)
 
 ## 商品画像
 - 元絵 templates/originals/minipin.jpg(2000×2000、名前「Miniature Pinscher」が犬の左下に入っていた)。名前は strip_name で見つからなかったので、白で消した(y 1620〜1710、x 280〜780)→ templates/originals/minipin_noname.png
