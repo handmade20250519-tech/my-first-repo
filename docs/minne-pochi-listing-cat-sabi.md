@@ -103,3 +103,15 @@ uchinoko-aruaru_sabi_pochi.zip
 3. shop/listing_sabi_3.jpg(6種類)
 4. shop/listing_shiba_4.jpg(作り方)
 - 1と3は `python3 shop/make_from_pdf.py <PDF> sabi` で作った。袋の表は6ページとも64×95mm。PDFの中の名前は6ページとも「Tortoiseshell」
+
+## ポストカードとあけおめ動画を足す(2026-12-10)
+- ユーザーの希望。元絵 templates/originals/sabi.png(1254px)のまま、ポストカードは縦向き: postcard/postcard_sabi_full.pdf・letter.pdf(飾る用の絵は83×88mm)
+- ポストカードの商品画像 shop/listing_sabi_postcard.jpg、机の写真 shop/scene_sabi_postcard_note.jpg(172.jpg)
+- Geminiに渡す横長の画像 shop/video_base/sabi_gemini_16x9.png(名前は strip_name で消した)
+- 動画ができたら: 商品名・説明文・ZIPをほかの子と同じ形(ポストカード・あけおめ動画付き、pochi_howto.pdf)にそろえる
+- 動画のプロンプト(Geminiに sabi_gemini_16x9.png を渡す):
+```
+この絵を、絵のまま動かしてください。カメラは固定して、ズームや寄りはしないでください。
+サビ猫が、目を細めてクッションにほっぺをすりすりしています。顔をクッションにゆっくりこすりつけるように、頭を小さく上下に動かします。ぴんと立てたしっぽの先が、うれしそうにゆっくりくねくねとゆれます。立ったまま、体の向きや場所は変えません。
+Keep it as a hand-painted ink and watercolor illustration. Not photorealistic. Do not mirror the image. Static camera, no zoom, plain white background, the cat stays in place next to the cushion, keep the whole cat, the whole tail and the cushion in frame.
+```
