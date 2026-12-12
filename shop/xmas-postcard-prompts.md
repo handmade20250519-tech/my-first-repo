@@ -90,4 +90,19 @@ python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,
 - 文字は「Merry Christmas」、Great Vibes(筆記体・OFL)、えんじ色 (150,60,50)。
 
 ## できたもの
+- チャウチャウ(陽気な超大型犬:クリスマスの朝、開けたプレゼントの中で大あくび。縦 2:3)
 - シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)、コッカー(D)、シャム(活動的な猫:ごちそうのテーブルの横のいすで鳴く。縦 2:3。猫が大きくなりすぎたので「いすの背もたれくらい・頭がテーブルのふちから少し出る」と大きさを指定して直した)
+
+## F. 陽気な超大型犬(クリスマスの朝、プレゼントの中で大あくび)
+```
+Please paint a new picture of the same dog as in the attached painting, keeping its exact face, coat, tail and the same sitting pose with a big yawn, mouth wide open and eyes squeezed shut, in the same soft ink-and-watercolor style.
+
+Scene: a cozy living room on Christmas morning. Soft, warm morning sunlight comes in through a window. The [breed] sits on a rug in the lower middle of the picture, as the clear center of attention, giving a huge, sleepy yawn, as if it stayed up all night waiting for Santa. Around it are opened presents: torn wrapping paper in muted red, deep green and cream, loose curly ribbons, a few open gift boxes and tissue paper scattered on the floor. A red ribbon is draped playfully over one of its ears. The dog is a large, heavy dog, and the gift boxes are small next to it.
+
+Behind the dog, a decorated Christmas tree with red and gold baubles and fairy lights; the whole tree is visible from the base to its pointed tip, with a small golden star on top. Keep the background simple and soft so the dog stands out.
+
+The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 片隅タイプの切り取りのこつ
+`wide` のときは、ふち 6% がぼける。星や足先がぼけないよう、切り取り範囲は主役より上下に 50px ほど広めにとる。
