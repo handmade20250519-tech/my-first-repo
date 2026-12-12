@@ -14,7 +14,7 @@ ROOT = Path(__file__).parent
 DPI = 350
 MM = DPI / 25.4
 PW, PH = round(100 * MM), round(148 * MM)
-FONT = ROOT / "fonts" / "KleeOne-SemiBold-latin.woff"
+FONT = ROOT / "fonts" / "GreatVibes-Regular.ttf"  # 筆記体(OFL)
 RED = (150, 60, 50)  # 落ち着いたえんじ色
 
 
@@ -53,11 +53,11 @@ def main(src, name, box):
     if full_art.width < w * 0.9:
         print(f"注意: 元絵が小さい(幅 {full_art.width}px、{DPI}dpiでは {w}px ほしい)。少しやわらかい仕上がりになる")
     big = full_art.resize((w, h), Image.LANCZOS)
-    block = h + round(15 * MM)  # 絵と文字
+    block = h + round(17 * MM)  # 絵と文字
     y = (PH - block) // 2
     page.paste(big, ((PW - w) // 2, y))
     d = ImageDraw.Draw(page)
-    d.text((PW / 2, y + h + 5 * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(7 * MM)),
+    d.text((PW / 2, y + h + 2.5 * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(12 * MM)),
            fill=RED, anchor="ma")
     save(page, name, "full")
 
