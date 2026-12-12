@@ -52,8 +52,10 @@ def main(src, name, box, right=False, wide=False):
     t = np.clip((m - 222) / 16, 0, 1)  # 紙のうすい色・ざらつきを、なめらかに白へ
     a = np.clip(a + (255 - a) * t, 0, 255).astype(np.uint8)
     art = Image.fromarray(a)
-    ys, xs = np.nonzero(a.min(axis=2) < 230)
-    full_art = art.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))  # まわりの白を切る
+    dark = a.min(axis=2) < 220  # 紙のうすい模様は数に入れない
+    rows = np.nonzero(dark.sum(axis=1) > dark.shape[1] * 0.01)[0]
+    cols = np.nonzero(dark.sum(axis=0) > dark.shape[0] * 0.01)[0]
+    full_art = art.crop((cols.min(), rows.min(), cols.max() + 1, rows.max() + 1))  # まわりの白を切る
     # 四角いふちが見えないよう、まわりをふんわり白にとかす
     fw, fh = full_art.size
     f = round(min(fw, fh) * 0.04)

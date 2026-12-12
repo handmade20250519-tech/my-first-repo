@@ -3,6 +3,7 @@
 ## 型は2つ
 - **A. 小さい子(小型犬・小さい猫)**:プレゼントの箱にサンタ帽で入っている。縦 2:3。例:シンガプーラ、ミニピン
 - **B. 寝っころがっている猫**:ツリーのある部屋のラグでごろん。横 4:3、ツリーは星まで全部。例:キジ白
+- **D. 中型犬**:夜、プレゼントを届けに来たサンタさんと向かい合って見つめ合う。縦 2:3。例:コッカースパニエル
 - **C. 大型犬**:夜、暖炉のある部屋で、いつものポーズのままくつろぐ。赤いチェックのマフラー。横 4:3。例:ドーベルマン
 
 どちらも、その子のぽち袋かポストカードの絵を添付して Gemini に送る。
@@ -29,6 +30,24 @@ Scene: a warm, cozy living room at Christmas. The cat lies stretched out on a so
 Behind the cat, on the right, a tall and slender decorated Christmas tree, like a real indoor tree about as tall as a person, with red and gold baubles and warm fairy lights. The whole tree is visible from the base to its pointed tip, with a small golden star on the very top just below the top edge of the picture and a small white margin above it. A heap of wrapped presents in muted red, deep green and cream paper with simple ribbons hides the base of the tree completely. Warm, golden light; keep the background simple and soft.
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## D. 中型犬(サンタさんと見つめ合う)
+犬が手前・サンタが奥だと目線が合わない。左右に並べて向かい合わせにするのがこつ。新しいチャットで、ポストカードの絵を添付して送る。
+```
+Please paint a new picture of the same dog as in the attached painting, keeping its exact face, coat and sitting pose, in the same soft ink-and-watercolor style. Do not include any food bowl or props from the original.
+
+Scene: a quiet living room on Christmas Eve night, lit by the warm glow of the Christmas tree lights and soft moonlight from a window with gently falling snow.
+
+Santa Claus and the [breed] face each other side by side, at the same distance from the viewer, both seen from the side in a three-quarter profile view:
+- On the left, Santa kneels on one knee on the floor, facing right toward the dog. He leans forward a little, looking down into the dog's eyes with a warm, gentle smile, and holds out a small wrapped present low, close to the dog's nose. A sack of presents sits behind him.
+- On the right, the [breed] sits facing left toward Santa, with its head tilted up and its chin raised, looking up into Santa's eyes with bright, sparkling, happy eyes and a gently open, smiling mouth. Its tail is wagging. It wears a small red ribbon bow around its neck.
+
+They are close together and clearly looking into each other's eyes, sharing a happy moment. Realistic proportions: when Santa kneels, the dog's head reaches about the height of Santa's chest. The dog is in the front and slightly larger in the picture than Santa, so it stays the main subject.
+
+Behind them, a decorated Christmas tree with red and gold baubles and warm fairy lights; the whole tree is visible from the base to its pointed tip, with a small golden star on top. A few wrapped presents sit under the tree. Keep the colors warm and soft, not too dark, so the dog stands out in the light of the tree.
+
+The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
 
 ## C. 大型犬(夜の暖炉の部屋)
@@ -58,4 +77,4 @@ python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,
 - 文字は「Merry Christmas」、Great Vibes(筆記体・OFL)、えんじ色 (150,60,50)。
 
 ## できたもの
-- シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)、シャム(活動的な猫:ごちそうのテーブルの横のいすで鳴く。縦 2:3。猫が大きくなりすぎたので「いすの背もたれくらい・頭がテーブルのふちから少し出る」と大きさを指定して直した)
+- シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)、コッカー(D)、シャム(活動的な猫:ごちそうのテーブルの横のいすで鳴く。縦 2:3。猫が大きくなりすぎたので「いすの背もたれくらい・頭がテーブルのふちから少し出る」と大きさを指定して直した)
