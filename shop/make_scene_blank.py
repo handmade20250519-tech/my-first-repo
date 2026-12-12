@@ -310,57 +310,57 @@ SCENES = {
         (HERE / "check/postcard_japaneseshiro_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
         (HERE / "check/postcard_japaneseshiro_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
     ]),
-    "singapura_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_singapura_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_singapura_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "singapura_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_singapura_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_singapura_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "minipin_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_minipin_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_minipin_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "minipin_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_minipin_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_minipin_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "kijishiro_xmas_postcard": ("174.jpg", [
-        (HERE / "check/postcard_kijishiro_xmas_full_yoko.png", [(320, 295), (877, 294), (878, 660), (322, 663)]),
-        (HERE / "check/postcard_kijishiro_xmas_letter_yoko.png", [(440, 757), (1039, 812), (1002, 1069), (275, 983)]),
+    "kijishiro_xmas_postcard": ("xmas_frame_yoko.jpg", [
+        (HERE / "check/postcard_kijishiro_xmas_full_yoko.png", [(82, 300), (625, 300), (628, 650), (102, 693)]),
+        (HERE / "check/postcard_kijishiro_xmas_letter_yoko.png", [(467, 731), (1050, 733), (1079, 1029), (427, 1024)]),
     ]),
-    "doberman_xmas_postcard": ("174.jpg", [
-        (HERE / "check/postcard_doberman_xmas_full_yoko.png", [(320, 295), (877, 294), (878, 660), (322, 663)]),
-        (HERE / "check/postcard_doberman_xmas_letter_yoko.png", [(440, 757), (1039, 812), (1002, 1069), (275, 983)]),
+    "doberman_xmas_postcard": ("xmas_frame_yoko.jpg", [
+        (HERE / "check/postcard_doberman_xmas_full_yoko.png", [(82, 300), (625, 300), (628, 650), (102, 693)]),
+        (HERE / "check/postcard_doberman_xmas_letter_yoko.png", [(467, 731), (1050, 733), (1079, 1029), (427, 1024)]),
     ]),
-    "siamese_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_siamese_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_siamese_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "siamese_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_siamese_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_siamese_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "cocker_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_cocker_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_cocker_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "cocker_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_cocker_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_cocker_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "chowchow_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_chowchow_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_chowchow_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "chowchow_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_chowchow_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_chowchow_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "boston_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_boston_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_boston_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "boston_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_boston_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_boston_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "abyssinian_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_abyssinian_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_abyssinian_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "abyssinian_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_abyssinian_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_abyssinian_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "basset_xmas_postcard": ("174.jpg", [
-        (HERE / "check/postcard_basset_xmas_full_yoko.png", [(320, 295), (877, 294), (878, 660), (322, 663)]),
-        (HERE / "check/postcard_basset_xmas_letter_yoko.png", [(440, 757), (1039, 812), (1002, 1069), (275, 983)]),
+    "basset_xmas_postcard": ("xmas_frame_yoko.jpg", [
+        (HERE / "check/postcard_basset_xmas_full_yoko.png", [(82, 300), (625, 300), (628, 650), (102, 693)]),
+        (HERE / "check/postcard_basset_xmas_letter_yoko.png", [(467, 731), (1050, 733), (1079, 1029), (427, 1024)]),
     ]),
-    "spitz_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_spitz_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_spitz_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "spitz_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_spitz_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_spitz_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
-    "dachshundlong_xmas_postcard": ("174.jpg", [
-        (HERE / "check/postcard_dachshundlong_xmas_full_yoko.png", [(320, 295), (877, 294), (878, 660), (322, 663)]),
-        (HERE / "check/postcard_dachshundlong_xmas_letter_yoko.png", [(440, 757), (1039, 812), (1002, 1069), (275, 983)]),
+    "dachshundlong_xmas_postcard": ("xmas_frame_yoko.jpg", [
+        (HERE / "check/postcard_dachshundlong_xmas_full_yoko.png", [(82, 300), (625, 300), (628, 650), (102, 693)]),
+        (HERE / "check/postcard_dachshundlong_xmas_letter_yoko.png", [(467, 731), (1050, 733), (1079, 1029), (427, 1024)]),
     ]),
-    "bengal_xmas_postcard": ("172.jpg", [
-        (HERE / "check/postcard_bengal_xmas_full_visible.png", [(255, 232), (604, 232), (608, 707), (257, 707)]),
-        (HERE / "check/postcard_bengal_xmas_letter.png", [(724, 708), (1084, 752), (977, 1098), (502, 1002)]),
+    "bengal_xmas_postcard": ("xmas_frame_tate.jpg", [
+        (HERE / "check/postcard_bengal_xmas_full.png", [(111, 199), (513, 198), (526, 756), (140, 786)]),
+        (HERE / "check/postcard_bengal_xmas_letter.png", [(660, 599), (1055, 623), (1020, 1078), (552, 1040)]),
     ]),
     "jackrussell_postcard": ("172.jpg", [
         # 2026-12-03 元絵をGeminiで大きく出し直した(縦向き)
@@ -746,7 +746,6 @@ SCENES = {
 # 貼ったあと、もとの写真に戻す部分(カードの手前にある物)。多角形の頂点
 KEEP = {"wire_postcard": [[(381, 629), (819, 629), (819, 703), (381, 703)]]}
 KEEP["bordercollie_postcard"] = KEEP["borzoi_postcard"] = KEEP["cavalier_postcard"] = KEEP["sheltie_postcard"] = KEEP["hachiware_postcard"] = KEEP["italiangreyhound_postcard"] = KEEP["sphynx_postcard"] = KEEP["chashiro_postcard"] = KEEP["bichon_postcard"] = KEEP["stbernard_postcard"] = KEEP["frenchbulldog_postcard"] = KEEP["samoyed_postcard"] = KEEP["british_postcard"] = KEEP["corgi_postcard"] = KEEP["beagle_postcard"] = KEEP["dachshund_postcard"] = KEEP["americanshorthair_postcard"] = KEEP["wire_postcard"]
-KEEP["kijishiro_xmas_postcard"] = KEEP["doberman_xmas_postcard"] = KEEP["basset_xmas_postcard"] = KEEP["dachshundlong_xmas_postcard"] = KEEP["wire_postcard"]  # 横長のクリスマスカード(174.jpg)のスタンド
 # 切り取る範囲(左, 上, 右, 下)。下の角のボタンを外す
 CROP = {"greatdane_2": (52, 0, 907, 855)}
 # 白紙の袋に細い線(ふたの折り目など)が写っているとき、光をこの半径でならして線を消す
