@@ -202,3 +202,4 @@ Highest available resolution (4K), 1:1 aspect ratio.
 - 墨絵版: japaneseshiro(白いMIX)、blackwhitemix(黒白MIX、templates/originals/blackwhitemix.jpg)。インスタ用 17・20
 - taremimixphoto(たれ耳MIX、茶色・口元が黒いたぬき顔)実写版。インスタ用 21
 - taremimix(たれ耳MIX)墨絵版 templates/originals/taremimix.jpg。インスタ用 22
+- toramixphoto(トラ毛MIX)実写版。インスタ用 23
