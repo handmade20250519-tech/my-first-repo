@@ -66,7 +66,8 @@ def main(src, name, box, right=False, wide=False, short=False):
 
     yoko = full_art.width > full_art.height
     pw, ph = (PH, PW) if yoko else (PW, PH)
-    max_w, max_h, fs, gap = (124, 70, 10, 15) if yoko else (84, 118, 12, 17)
+    # 横は、縦と同じくらい豪華に見えるように絵を大きく(上下の余白を少なめに、文字は絵のすぐ下)
+    max_w, max_h, fs, gap, off = (136, 79, 10, 12, 0) if yoko else (84, 118, 12, 17, 2)
     if short and not yoko:  # 縦に長い絵は、カードスタンドに文字が隠れないように絵を少し小さくする
         max_h = 104
 
@@ -84,7 +85,7 @@ def main(src, name, box, right=False, wide=False, short=False):
     y = (ph - block) // 2
     page.paste(big, ((pw - w) // 2, y))
     d = ImageDraw.Draw(page)
-    d.text((pw / 2, y + h + 2 * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(fs * MM)),
+    d.text((pw / 2, y + h + off * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(fs * MM)),
            fill=RED, anchor="ma")
     save(page, name, "full")
 
