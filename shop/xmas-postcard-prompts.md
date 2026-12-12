@@ -3,6 +3,7 @@
 ## 型は2つ
 - **A. 小さい子(小型犬・小さい猫)**:プレゼントの箱にサンタ帽で入っている。縦 2:3。例:シンガプーラ、ミニピン
 - **B. 寝っころがっている猫**:ツリーのある部屋のラグでごろん。横 4:3、ツリーは星まで全部。例:キジ白
+- **C. 大型犬**:夜、暖炉のある部屋で、いつものポーズのままくつろぐ。赤いチェックのマフラー。横 4:3。例:ドーベルマン
 
 どちらも、その子のぽち袋かポストカードの絵を添付して Gemini に送る。
 
@@ -30,12 +31,24 @@ Behind the cat, on the right, a tall and slender decorated Christmas tree, like 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
 
+## C. 大型犬(夜の暖炉の部屋)
+ポーズ・ベッドの説明と犬種名は元の絵に合わせて書きかえる。
+```
+Please paint a new picture of the same dog as in the attached painting, keeping its exact face, black and tan coat, floppy ears and the same relaxed pose lying on its round gray cushion bed, in the same soft ink-and-watercolor style.
+
+Scene: a cozy living room on a quiet Christmas night. The Doberman lies on its round gray cushion bed on a warm rug in the lower middle of the picture, as the clear center of attention, calm and content, gently looking at the viewer. It wears a soft red tartan scarf loosely around its neck.
+
+Behind the dog, a classic fireplace with a softly glowing fire. On the mantel there is a pine garland with small warm lights, and two red Christmas stockings hang from it. To one side stands a slender decorated Christmas tree with red and gold baubles and fairy lights; the whole tree is visible from the base to its pointed tip, with a small golden star on top and a small white margin above it. A few wrapped presents in muted red, deep green and cream paper sit at the base of the tree. Through a small window, a dark blue night sky with gently falling snow.
+
+The room is lit by the warm golden glow of the fire. Keep the colors warm and soft, not too dark, so the dog still stands out clearly. The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below the dog. Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
 ## カードにする(shop/ で)
 ```
 cp <絵> ../templates/xmas/<key>_xmas.jpg
 # A(縦): 片隅は箱のまわりを丸く切り取り、左下に置く
 python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,x1,y1
-# B(横): 片隅はツリーまで四角くぼかして切り取り、右下に置く
+# B・C(横): 片隅はツリーまで四角くぼかして切り取り、右下に置く
 python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,x1,y1 right wide
 ```
 - 縦のときは、机の写真用に `check/postcard_<key>_xmas_full_visible.png`(full を高さ w*1069/788 で上から切ったもの)を作る。
@@ -45,4 +58,4 @@ python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,
 - 文字は「Merry Christmas」、Great Vibes(筆記体・OFL)、えんじ色 (150,60,50)。
 
 ## できたもの
-- シンガプーラ(A)、ミニピン(A)、キジ白(B)
+- シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)
