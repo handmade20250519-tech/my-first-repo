@@ -199,3 +199,4 @@ Highest available resolution (4K), 1:1 aspect ratio.
 - ユーザーの方針: SUZURIでMIX犬シリーズのステッカーを出していく(まず実写版)
 - 背景ありの写真を rembg(birefnet-general-lite)で切り抜き、一番大きいかたまりだけ残して templates/originals/<名前>_cut.png
 - japaneseshirophoto(白いMIX)、blackwhitemixphoto(黒白MIX)。インスタ用 suzuri/insta/18・19
+- 墨絵版: japaneseshiro(白いMIX)、blackwhitemix(黒白MIX、templates/originals/blackwhitemix.jpg)。インスタ用 17・20
