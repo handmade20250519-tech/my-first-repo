@@ -889,3 +889,9 @@ OUTPUT: Highest available resolution (4K), 1:1 aspect ratio. Crisp, print-ready 
 - ユーザーの希望: 日本のMIXにありがちなタイプを5つ増やす。あるあるのポーズではなく、ステッカー向けのかわいい・かっこいい姿(名前の文字なし)
 - 1 白い中型(紀州っぽい) 2 黒白(垂れ耳) 3 茶色の垂れ耳(たぬき顔) 4 トラ毛(虎毛) 5 黒×茶のまろ眉(四つ目)
 - プロンプトは会話で出したもの(下の共通部分+タイプごとの SUBJECT)
+
+### 白いMIX「Japanese Shiro」(2026-12-12)
+- ユーザーがGeminiで作った写真(templates/originals/japaneseshirophoto.jpg、実写版ステッカー用)を、墨絵にしてもらった(templates/originals/japaneseshiro.jpg、文字なし)
+- 名前はユーザーが決めた「Japanese Shiro」。SUZURIのステッカーの文字は「白いMIX」
+- できたもの: ポストカード(縦向き)postcard_japaneseshiro_full/letter.pdf、listing_japaneseshiro_postcard.jpg、scene_japaneseshiro_postcard_note.jpg、video_base/japaneseshiro_gemini_16x9.png、suzuri/japaneseshiro_sticker.png、suzuri/insta/17_japaneseshiro.jpg
+- 次: ユーザーがCanvaでぽち袋のPDFを作る → make_from_pdf.py、場面写真、動画
