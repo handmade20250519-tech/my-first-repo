@@ -194,3 +194,8 @@ Highest available resolution (4K), 1:1 aspect ratio.
   rembg(birefnet-general-lite)で切り抜いて templates/originals/<名前>photo_cut.png(RGBA)に保存。
   `_cut.png` があると make_suzuri_png.main_cut を使う(白を白に飛ばす処理をしないので、ラグドールの白い毛がテカらない)。
   ふちの白っぽい色は取りのぞいてある(灰色のふちが出ないように)。
+
+### MIX犬シリーズ(実写版)2026-12-12
+- ユーザーの方針: SUZURIでMIX犬シリーズのステッカーを出していく(まず実写版)
+- 背景ありの写真を rembg(birefnet-general-lite)で切り抜き、一番大きいかたまりだけ残して templates/originals/<名前>_cut.png
+- japaneseshirophoto(白いMIX)、blackwhitemixphoto(黒白MIX)。インスタ用 suzuri/insta/18・19
