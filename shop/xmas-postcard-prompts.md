@@ -5,6 +5,7 @@
 - **B. 寝っころがっている猫**:ツリーのある部屋のラグでごろん。横 4:3、ツリーは星まで全部。例:キジ白
 - **D. 中型犬**:夜、プレゼントを届けに来たサンタさんと向かい合って見つめ合う。縦 2:3。例:コッカースパニエル
 - **E. 雪に強い犬**:夜の雪の庭で、降ってくる雪を口でキャッチ。縦 2:3。(チャウチャウで試作した絵は採用せず、この型にとっておく)
+- **G. すまし屋の活発な猫**:ツリーの横の棚でツンとすます。床に落ちた赤い玉(「わたしじゃないわよ」)。縦 2:3。例:アビシニアン
 - **C. 大型犬**:夜、暖炉のある部屋で、いつものポーズのままくつろぐ。赤いチェックのマフラー。横 4:3。例:ドーベルマン
 
 どちらも、その子のぽち袋かポストカードの絵を添付して Gemini に送る。
@@ -91,7 +92,7 @@ python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,
 
 ## できたもの
 - チャウチャウ(陽気な超大型犬:クリスマスの朝、開けたプレゼントの中で大あくび。縦 2:3)
-- シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)、コッカー(D)、ボストンテリア(D・頭はサンタのベルトくらい、首かしげ)、シャム(活動的な猫:ごちそうのテーブルの横のいすで鳴く。縦 2:3。猫が大きくなりすぎたので「いすの背もたれくらい・頭がテーブルのふちから少し出る」と大きさを指定して直した)
+- シンガプーラ(A)、ミニピン(A)、キジ白(B)、ドーベルマン(C)、コッカー(D)、ボストンテリア(D・頭はサンタのベルトくらい、首かしげ)、アビシニアン(G)、シャム(活動的な猫:ごちそうのテーブルの横のいすで鳴く。縦 2:3。猫が大きくなりすぎたので「いすの背もたれくらい・頭がテーブルのふちから少し出る」と大きさを指定して直した)
 
 ## F. 陽気な超大型犬(クリスマスの朝、プレゼントの中で大あくび)
 ```
@@ -106,3 +107,16 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 
 ## 片隅タイプの切り取りのこつ
 `wide` のときは、ふち 6% がぼける。星や足先がぼけないよう、切り取り範囲は主役より上下に 50px ほど広めにとる。
+
+## G. すまし屋の活発な猫(棚の上で「わたしじゃないわよ」)
+```
+Please paint a new picture of the same cat as in the attached painting, keeping its exact face, body, coat, eyes and the same elegant upright sitting pose with its long tail hanging down, in the same soft ink-and-watercolor style.
+
+Scene: a cozy living room at Christmas. The [breed] sits proudly on a simple wooden wall shelf next to a decorated Christmas tree, at about the height of the upper part of the tree. It looks straight at the viewer with a cool, aloof, slightly smug expression, as if to say "It wasn't me." It wears a thin red ribbon with a tiny gold bell around its neck. The cat is the clear center of attention.
+
+On the floor below the shelf, one shiny red Christmas bauble has fallen and rolled away from the tree, with a bit of loose tinsel next to it, hinting that the cat knocked it off.
+
+The Christmas tree has red and gold baubles and warm fairy lights; the whole tree is visible from the base to its pointed tip, with a small golden star on top. A few wrapped presents in muted red, deep green and cream paper sit under the tree. Realistic proportions: the cat is a normal-sized cat, small compared with the tree. Warm, golden light; keep the background simple and soft so the cat stands out.
+
+The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
