@@ -4,6 +4,7 @@
 - **A. 小さい子(小型犬・小さい猫)**:プレゼントの箱にサンタ帽で入っている。縦 2:3。例:シンガプーラ、ミニピン
 - **B. 寝っころがっている猫**:ツリーのある部屋のラグでごろん。横 4:3、ツリーは星まで全部。例:キジ白
 - **D. 中型犬**:夜、プレゼントを届けに来たサンタさんと向かい合って見つめ合う。縦 2:3。例:コッカースパニエル
+- **E. 雪に強い犬**:夜の雪の庭で、降ってくる雪を口でキャッチ。縦 2:3。(チャウチャウで試作した絵は採用せず、この型にとっておく)
 - **C. 大型犬**:夜、暖炉のある部屋で、いつものポーズのままくつろぐ。赤いチェックのマフラー。横 4:3。例:ドーベルマン
 
 どちらも、その子のぽち袋かポストカードの絵を添付して Gemini に送る。
@@ -46,6 +47,18 @@ Santa Claus and the [breed] face each other side by side, at the same distance f
 They are close together and clearly looking into each other's eyes, sharing a happy moment. Realistic proportions: when Santa kneels, the dog's head reaches about the height of Santa's chest. The dog is in the front and slightly larger in the picture than Santa, so it stays the main subject.
 
 Behind them, a decorated Christmas tree with red and gold baubles and warm fairy lights; the whole tree is visible from the base to its pointed tip, with a small golden star on top. A few wrapped presents sit under the tree. Keep the colors warm and soft, not too dark, so the dog stands out in the light of the tree.
+
+The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## E. 雪に強い犬(雪の庭で雪をパクッ)
+毛色・しっぽ・ポーズの説明は元の絵に合わせて書きかえる。
+```
+Please paint a new picture of the same dog as in the attached painting, keeping its exact face, coat and the same sitting pose, in the same soft ink-and-watercolor style.
+
+Scene: a snowy garden on a quiet Christmas Eve night. The [breed] sits in fresh soft snow in the lower middle of the picture, as the clear center of attention, with its head tilted slightly up and its mouth open, happily trying to catch the falling snowflakes on its tongue. A few snowflakes rest gently on its fur and on top of its head. It wears a soft red tartan scarf loosely around its neck.
+
+Behind the dog, a small outdoor fir tree decorated with warm fairy lights and a few red baubles; the whole tree is visible from the base to its pointed tip, with a small golden star on top. In the softly blurred background, the warm glowing window of a cozy house. Large, gentle snowflakes fall all around. Deep blue night sky, but keep the colors soft and not too dark, so the dog's fur glows warmly against the snow.
 
 The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
