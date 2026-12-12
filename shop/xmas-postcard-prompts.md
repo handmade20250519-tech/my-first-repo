@@ -1,0 +1,48 @@
+# クリスマスカード(ダウンロード版)の作り方
+
+## 型は2つ
+- **A. 小さい子(小型犬・小さい猫)**:プレゼントの箱にサンタ帽で入っている。縦 2:3。例:シンガプーラ、ミニピン
+- **B. 寝っころがっている猫**:ツリーのある部屋のラグでごろん。横 4:3、ツリーは星まで全部。例:キジ白
+
+どちらも、その子のぽち袋かポストカードの絵を添付して Gemini に送る。
+
+## A. 小さい子(箱に入っている)
+`[ ]` の2か所を英語の犬種・猫種名にする(例:Miniature Pinscher dog)。
+```
+Please paint a new picture of the same dog/cat as in the attached painting, keeping its exact face, coat colors and markings, in the same soft ink-and-watercolor style.
+
+Scene: a cozy indoor Christmas scene. A clearly recognizable decorated Christmas tree stands in the upper half, with red and gold baubles and warm fairy lights. The base of the tree is completely hidden by a generous heap of many wrapped presents in several layers and different sizes, wrapped in muted red, deep green, cream and soft gold paper with simple ribbons. No flower pot or tree stand is visible at all.
+
+In the lower middle of the picture, a tiny [breed] wearing a small red Santa hat sits inside an open red gift box wrapped with a cream ribbon, with its front paws resting on the edge of the box. The lid with a bow leans against the box. The box is nestled among the other presents, surrounded on both sides and slightly behind, so the [breed] looks like one of the presents. It is the center of attention, looking at the viewer with a gentle expression.
+
+Warm wooden floor with a few scattered pine needles. The picture fades softly into plain white paper toward all four edges (vignette). Portrait 2:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## B. 寝っころがっている猫
+キジ白で何度か直した点(ツリーを星まで・背を高く・4:3)を最初から入れた形。毛の説明は元の絵どおりに書きかえる。
+```
+Please paint a new picture of the same cat as in the attached painting, keeping its exact face, coat pattern and the same relaxed pose lying on its back with its belly up and its paws loosely curled, in the same soft ink-and-watercolor style.
+
+Scene: a warm, cozy living room at Christmas. The cat lies stretched out on a soft, thick cream-colored rug with tassels, across the lower part of the picture, as the clear center of attention. It wears a small red Santa hat that sits loosely and slightly tilted on its head, and it looks relaxed and content.
+
+Behind the cat, on the right, a tall and slender decorated Christmas tree, like a real indoor tree about as tall as a person, with red and gold baubles and warm fairy lights. The whole tree is visible from the base to its pointed tip, with a small golden star on the very top just below the top edge of the picture and a small white margin above it. A heap of wrapped presents in muted red, deep green and cream paper with simple ribbons hides the base of the tree completely. Warm, golden light; keep the background simple and soft.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## カードにする(shop/ で)
+```
+cp <絵> ../templates/xmas/<key>_xmas.jpg
+# A(縦): 片隅は箱のまわりを丸く切り取り、左下に置く
+python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,x1,y1
+# B(横): 片隅はツリーまで四角くぼかして切り取り、右下に置く
+python3 make_xmas_postcard.py ../templates/xmas/<key>_xmas.jpg <key>_xmas x0,y0,x1,y1 right wide
+```
+- 縦のときは、机の写真用に `check/postcard_<key>_xmas_full_visible.png`(full を高さ w*1069/788 で上から切ったもの)を作る。
+- make_scene_blank.py の SCENES に `<key>_xmas_postcard` を足す(縦は 172.jpg、横は 174.jpg の座標をまねる)。SMOOTH にも 6 で足す。
+- `IMG_DIR=../templates/scenes python3 make_scene_blank.py <key>_xmas_postcard` → `python3 add_ai_note.py scene_<key>_xmas_postcard.jpg --card`
+- 商品画像: `python3 make_xmas_listing.py <key>_xmas`(横は最後に `yoko`)
+- 文字は「Merry Christmas」、Great Vibes(筆記体・OFL)、えんじ色 (150,60,50)。
+
+## できたもの
+- シンガプーラ(A)、ミニピン(A)、キジ白(B)
