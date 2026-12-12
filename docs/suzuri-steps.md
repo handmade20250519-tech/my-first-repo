@@ -200,3 +200,4 @@ Highest available resolution (4K), 1:1 aspect ratio.
 - 背景ありの写真を rembg(birefnet-general-lite)で切り抜き、一番大きいかたまりだけ残して templates/originals/<名前>_cut.png
 - japaneseshirophoto(白いMIX)、blackwhitemixphoto(黒白MIX)。インスタ用 suzuri/insta/18・19
 - 墨絵版: japaneseshiro(白いMIX)、blackwhitemix(黒白MIX、templates/originals/blackwhitemix.jpg)。インスタ用 17・20
+- taremimixphoto(たれ耳MIX、茶色・口元が黒いたぬき顔)実写版。インスタ用 21
