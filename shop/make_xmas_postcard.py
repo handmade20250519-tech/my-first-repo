@@ -1,7 +1,8 @@
 """クリスマスのポストカード(100×148mm、350dpi)を2種類作る。元絵が横長なら横向き(_yoko)にする。
   full  : 絵を大きく(ふちから5mm以上あける)+ 下に「Merry Christmas」
   letter: 絵の主役のところだけを丸くふんわり切り取り、左下のすみに小さく置く(手紙用)
-使い方: python3 make_xmas_postcard.py <元絵> <名前> <切り取る範囲 x0,y0,x1,y1(元絵の座標)>
+使い方: python3 make_xmas_postcard.py <元絵> <名前> <切り取る範囲 x0,y0,x1,y1(元絵の座標)> [right] [wide]
+  right: 手紙用の絵を右下に置く / wide: 丸ではなく四角をふんわりぼかして切り取る(ツリーまで入れたいとき)
 出力: postcard/postcard_<名前>_full.pdf / _letter.pdf と check/postcard_<名前>_full.png / _letter.png
 """
 import sys
@@ -37,7 +38,14 @@ def save(page, name, kind):
     print(f"done: postcard_{name}_{kind}.pdf")
 
 
-def main(src, name, box):
+def soft_rect(size, feather):
+    w, h = size
+    m = Image.new("L", size, 0)
+    ImageDraw.Draw(m).rectangle((feather, feather, w - feather, h - feather), fill=255)
+    return m.filter(ImageFilter.GaussianBlur(feather / 1.5))
+
+
+def main(src, name, box, right=False, wide=False):
     art = Image.open(src).convert("RGB")
     a = np.asarray(art).astype(int)
     m = a.min(axis=2, keepdims=True)
@@ -78,15 +86,18 @@ def main(src, name, box):
 
     # letter
     crop = art.crop(box)
-    cw = round((62 if yoko else 46) * MM)
+    cw = round(((68 if wide else 62) if yoko else 46) * MM)
     ch = round(crop.height * cw / crop.width)
     crop = crop.resize((cw, ch), Image.LANCZOS)
-    mask = soft_oval(crop.size, round(min(cw, ch) * 0.12))
+    mask = (soft_rect if wide else soft_oval)(crop.size, round(min(cw, ch) * (0.06 if wide else 0.12)))
     page = Image.new("RGB", (pw, ph), "white")
     x, y = round(6 * MM), ph - ch - round((7 if yoko else 10) * MM)
+    if right:
+        x = pw - cw - round(6 * MM)
     page.paste(crop, (x, y), mask)
     save(page, name, "letter")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], tuple(int(v) for v in sys.argv[3].split(",")))
+    main(sys.argv[1], sys.argv[2], tuple(int(v) for v in sys.argv[3].split(",")),
+         "right" in sys.argv[4:], "wide" in sys.argv[4:])
