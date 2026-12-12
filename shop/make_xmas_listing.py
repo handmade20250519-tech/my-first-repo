@@ -1,7 +1,7 @@
-"""商品画像: ポストカード2種(絵いっぱい・手紙用)の見本。2000x2000。
-make_postcard.py が作った postcard/postcard_<名前>_<タイプ>.pdf から作る。
-使い方: python3 make_postcard_listing.py shiba        → listing_shiba_postcard.jpg
-        python3 make_postcard_listing.py dachshund yoko (横向きのとき)"""
+"""商品画像: クリスマスカード2種(絵いっぱい・手紙用)の見本。2000x2000。
+make_xmas_postcard.py が作った postcard/postcard_<名前>_<タイプ>.pdf から作る。
+使い方: python3 make_xmas_listing.py singapura_xmas  → listing_singapura_xmas_postcard.jpg
+        python3 make_xmas_listing.py kijishiro_xmas yoko (横向きのとき)"""
 import subprocess
 import sys
 import tempfile

@@ -1,4 +1,4 @@
-"""クリスマスのポストカード(縦 100×148mm、350dpi)を2種類作る。
+"""クリスマスのポストカード(100×148mm、350dpi)を2種類作る。元絵が横長なら横向き(_yoko)にする。
   full  : 絵を大きく(ふちから5mm以上あける)+ 下に「Merry Christmas」
   letter: 絵の主役のところだけを丸くふんわり切り取り、左下のすみに小さく置く(手紙用)
 使い方: python3 make_xmas_postcard.py <元絵> <名前> <切り取る範囲 x0,y0,x1,y1(元絵の座標)>
@@ -26,6 +26,8 @@ def soft_oval(size, feather):
 
 
 def save(page, name, kind):
+    if page.width > page.height:
+        kind += "_yoko"
     out = ROOT / "postcard"
     out.mkdir(exist_ok=True)
     page.save(out / f"postcard_{name}_{kind}.pdf", resolution=DPI, quality=92)
@@ -38,37 +40,50 @@ def save(page, name, kind):
 def main(src, name, box):
     art = Image.open(src).convert("RGB")
     a = np.asarray(art).astype(int)
-    a = np.where(a.min(axis=2, keepdims=True) > 238, 255, a).astype(np.uint8)  # 紙のうすい色を白に
+    m = a.min(axis=2, keepdims=True)
+    t = np.clip((m - 222) / 16, 0, 1)  # 紙のうすい色・ざらつきを、なめらかに白へ
+    a = np.clip(a + (255 - a) * t, 0, 255).astype(np.uint8)
     art = Image.fromarray(a)
     ys, xs = np.nonzero(a.min(axis=2) < 230)
     full_art = art.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))  # まわりの白を切る
+    # 四角いふちが見えないよう、まわりをふんわり白にとかす
+    fw, fh = full_art.size
+    f = round(min(fw, fh) * 0.04)
+    edge = Image.new("L", (fw, fh), 0)
+    ImageDraw.Draw(edge).rectangle((f, f, fw - f, fh - f), fill=255)
+    edge = edge.filter(ImageFilter.GaussianBlur(f / 1.5))
+    full_art = Image.composite(full_art, Image.new("RGB", (fw, fh), "white"), edge)
+
+    yoko = full_art.width > full_art.height
+    pw, ph = (PH, PW) if yoko else (PW, PH)
+    max_w, max_h, fs, gap = (124, 70, 10, 15) if yoko else (84, 118, 12, 17)
 
     # full
-    page = Image.new("RGB", (PW, PH), "white")
-    w = round(84 * MM)
+    page = Image.new("RGB", (pw, ph), "white")
+    w = round(max_w * MM)
     h = round(full_art.height * w / full_art.width)
-    if h > 118 * MM:
-        h = round(118 * MM)
+    if h > max_h * MM:
+        h = round(max_h * MM)
         w = round(full_art.width * h / full_art.height)
     if full_art.width < w * 0.9:
         print(f"注意: 元絵が小さい(幅 {full_art.width}px、{DPI}dpiでは {w}px ほしい)。少しやわらかい仕上がりになる")
     big = full_art.resize((w, h), Image.LANCZOS)
-    block = h + round(17 * MM)  # 絵と文字
-    y = (PH - block) // 2
-    page.paste(big, ((PW - w) // 2, y))
+    block = h + round(gap * MM)  # 絵と文字
+    y = (ph - block) // 2
+    page.paste(big, ((pw - w) // 2, y))
     d = ImageDraw.Draw(page)
-    d.text((PW / 2, y + h + 2.5 * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(12 * MM)),
+    d.text((pw / 2, y + h + 2 * MM), "Merry Christmas", font=ImageFont.truetype(str(FONT), round(fs * MM)),
            fill=RED, anchor="ma")
     save(page, name, "full")
 
     # letter
     crop = art.crop(box)
-    cw = round(46 * MM)
+    cw = round((62 if yoko else 46) * MM)
     ch = round(crop.height * cw / crop.width)
     crop = crop.resize((cw, ch), Image.LANCZOS)
     mask = soft_oval(crop.size, round(min(cw, ch) * 0.12))
-    page = Image.new("RGB", (PW, PH), "white")
-    x, y = round(6 * MM), PH - ch - round(10 * MM)
+    page = Image.new("RGB", (pw, ph), "white")
+    x, y = round(6 * MM), ph - ch - round((7 if yoko else 10) * MM)
     page.paste(crop, (x, y), mask)
     save(page, name, "letter")
 
