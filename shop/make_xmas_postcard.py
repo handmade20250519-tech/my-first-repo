@@ -45,7 +45,7 @@ def soft_rect(size, feather):
     return m.filter(ImageFilter.GaussianBlur(feather / 1.5))
 
 
-def main(src, name, box, right=False, wide=False):
+def main(src, name, box, right=False, wide=False, short=False):
     art = Image.open(src).convert("RGB")
     a = np.asarray(art).astype(int)
     m = a.min(axis=2, keepdims=True)
@@ -67,6 +67,8 @@ def main(src, name, box, right=False, wide=False):
     yoko = full_art.width > full_art.height
     pw, ph = (PH, PW) if yoko else (PW, PH)
     max_w, max_h, fs, gap = (124, 70, 10, 15) if yoko else (84, 118, 12, 17)
+    if short and not yoko:  # 縦に長い絵は、カードスタンドに文字が隠れないように絵を少し小さくする
+        max_h = 104
 
     # full
     page = Image.new("RGB", (pw, ph), "white")
@@ -102,4 +104,4 @@ def main(src, name, box, right=False, wide=False):
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2], tuple(int(v) for v in sys.argv[3].split(",")),
-         "right" in sys.argv[4:], "wide" in sys.argv[4:])
+         "right" in sys.argv[4:], "wide" in sys.argv[4:], "short" in sys.argv[4:])
