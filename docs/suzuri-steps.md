@@ -206,3 +206,4 @@ Highest available resolution (4K), 1:1 aspect ratio.
 - toramix(トラ毛MIX)墨絵版(ほかより細かく写実的)templates/originals/toramix.jpg(1500px)。インスタ用 24
 - maromixphoto(まろ眉MIX、黒×茶の四つ目)実写版。インスタ用 25
 - maromix(まろ眉MIX)墨絵版 templates/originals/maromix.jpg。インスタ用 26。これで5タイプそろった
+- japanesemixphoto(茶色のMIX、リードをくわえた場面写真 364.jpg から切り抜き)実写版。インスタ用 27。これで実写版6匹

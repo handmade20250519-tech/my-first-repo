@@ -32,7 +32,7 @@ BREEDS = {  # 名前: 文字に入れる犬種・猫種名
     "munchkin": "マンチカン", "kuroneko": "黒猫",
     # 2026-12-07 かっこいい・かわいい姿(あるあるではない)。毛のタイプ・毛色違い
     "jacksmooth": "スムースジャック", "jackrough": "ラフジャック", "jackbroken": "ブロークンジャック",
-    "labblack": "ブラックラブ", "labchoco": "チョコラブ", "labyellow": "イエローラブ", "doberman": "ドーベルマン", "bassetphoto": "バセットハウンド", "kijishiro": "キジ白", "minipin": "ミニピン", "minipinsolo": "ミニピン", "singapura": "シンガプーラ", "japanesemix": "MIX", "ragdoll": "ラグドール", "japaneseshiro": "白いMIX", "japaneseshirophoto": "白いMIX", "blackwhitemixphoto": "黒白MIX", "blackwhitemix": "黒白MIX", "taremimixphoto": "たれ耳MIX", "taremimix": "たれ耳MIX", "toramixphoto": "トラ毛MIX", "toramix": "トラ毛MIX", "maromixphoto": "まろ眉MIX", "maromix": "まろ眉MIX",  # ステッカーはボールなしの正面の絵(2026-12-10 ユーザーの希望)
+    "labblack": "ブラックラブ", "labchoco": "チョコラブ", "labyellow": "イエローラブ", "doberman": "ドーベルマン", "bassetphoto": "バセットハウンド", "kijishiro": "キジ白", "minipin": "ミニピン", "minipinsolo": "ミニピン", "singapura": "シンガプーラ", "japanesemix": "MIX", "ragdoll": "ラグドール", "japaneseshiro": "白いMIX", "japaneseshirophoto": "白いMIX", "blackwhitemixphoto": "黒白MIX", "blackwhitemix": "黒白MIX", "taremimixphoto": "たれ耳MIX", "taremimix": "たれ耳MIX", "toramixphoto": "トラ毛MIX", "toramix": "トラ毛MIX", "maromixphoto": "まろ眉MIX", "maromix": "まろ眉MIX", "japanesemixphoto": "MIX",  # ステッカーはボールなしの正面の絵(2026-12-10 ユーザーの希望)
     "britishphoto": "ブリティッシュショートヘア", "scottishphoto": "スコティッシュフォールド", "pekingesephoto": "ペキニーズ", "bulldogphoto": "ブルドッグ", "ragdollphoto": "ラグドール", "golden": "ゴールデンレトリバー", "greatdane": "グレートデーン", "jackrussell": "ジャックラッセル",  # 元絵はポストカードのPDFの中の画像(ライブラリには小さい画像しか残っていなかった)
 }
 
