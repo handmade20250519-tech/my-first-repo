@@ -145,3 +145,10 @@ Below them, far down, a small snowy village with warm glowing windows and a deco
 
 The picture fades softly into plain white paper toward all four edges (vignette), with a little more white space below. Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
+
+## 画風がアニメっぽくなるとき
+「毛を光らせて」「輪郭をはっきり」を入れすぎると、線が太く均一になり、アニメっぽくなる。指示文の最初に次を入れる(秋田犬で気づいた)。
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+```
+「この絵の画風だけ直して」は、Gemini がほぼ同じ絵を返すので効きにくい。
