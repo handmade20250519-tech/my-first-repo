@@ -220,6 +220,77 @@ def listing_samples(kind, picks):
     print("done:", out.name)
 
 
+def listing_sets(kind, label, items):
+    """4枚目から: 50音順に3枚ずつ、名前付きで大きく見せる(縦横の組み合わせで並べ方を変える)"""
+    groups = [items[i:i + 3] for i in range(0, len(items), 3)]
+    for gi, g in enumerate(groups, 1):
+        c, d = base()
+        d.text((S / 2, 105), f"{label}のクリスマスカード  {gi} / {len(groups)}", font=ex.f(88), fill=ex.INK, anchor="mm")
+        d.text((S / 2, 195), "50音順・はがき用紙にそのまま印刷できます(100×148mm)", font=ex.f(46), fill=ex.INK, anchor="mm")
+        cards = []
+        for k, nm, _ in g:
+            im = Image.open(files(k)[1]).convert("RGB")
+            cards.append((im, nm, im.width > im.height))
+        T = [x for x in cards if not x[2]]
+        Y = [x for x in cards if x[2]]
+
+        def place(card, x, y, w=None, h=None):
+            im, nm, _ = card
+            if w:
+                h = round(im.height * w / im.width)
+            else:
+                w = round(im.width * h / im.height)
+            put(c, im.resize((w, h), Image.LANCZOS), round(x), round(y), blur=14, off=7)
+            fz = 50
+            while ex.f(fz).getlength(nm) > max(w + 100, 660):
+                fz -= 2
+            d.text((x + w / 2, y + h + 48), nm, font=ex.f(fz), fill=ex.INK, anchor="mm")
+            return w, h
+
+        nt, ny = len(T), len(Y)
+        if (nt, ny) == (2, 1):
+            h = 820
+            w = round(T[0][0].width * h / T[0][0].height)
+            gap = 160
+            x = (S - 2 * w - gap) / 2
+            place(T[0], x, 260, h=h)
+            place(T[1], x + w + gap, 260, h=h)
+            w2 = 1000
+            place(Y[0], (S - w2) / 2, 1170, w=w2)
+        elif (nt, ny) == (1, 2):
+            place(T[0], 110, 300, h=1300)
+            for i, yc in enumerate(Y):
+                place(yc, 1060, 300 + i * 700, w=830)
+        elif (nt, ny) == (0, 3):
+            for i in range(2):
+                place(Y[i], 70 + i * 960, 280, w=900)
+            place(Y[2], (S - 1000) / 2, 1000, w=1000)
+        elif (nt, ny) == (3, 0):
+            h = 880
+            w = round(T[0][0].width * h / T[0][0].height)
+            gap = (S - 3 * w) / 4
+            for i in range(3):
+                place(T[i], gap + i * (w + gap), 560, h=h)
+        elif (nt, ny) == (2, 0):
+            h = 1300
+            w = round(T[0][0].width * h / T[0][0].height)
+            gap = (S - 2 * w) / 3
+            for i in range(2):
+                place(T[i], gap + i * (w + gap), 320, h=h)
+        elif (nt, ny) == (1, 1):
+            place(T[0], 110, 360, h=1250)
+            place(Y[0], 1060, 700, w=830)
+        elif (nt, ny) == (0, 2):
+            for i in range(2):
+                place(Y[i], (S - 1080) / 2, 280 + i * 830, w=1080)
+        else:  # 1枚だけ
+            im, _, yk = cards[0]
+            place(cards[0], (S - 1300) / 2 if yk else (S - 1000) / 2, 400, **({"w": 1300} if yk else {"h": 1350}))
+        out = ROOT / f"listing_xmas_bundle_{kind}_set{gi:02d}.jpg"
+        c.convert("RGB").save(out, quality=90)
+    print("done:", kind, len(groups), "sets")
+
+
 if __name__ == "__main__":
     for kind, label, items, picks in (("dogs", "犬", DOGS, ("italiangreyhound", "maltipoo", "shiba")),
                                       ("cats", "猫", CATS, ("hachiware", "kuroneko", "british"))):
@@ -227,3 +298,4 @@ if __name__ == "__main__":
         listing_grid(kind, label, items)
         listing_list(kind, label, items)
         listing_samples(kind, picks)
+        listing_sets(kind, label, items)

@@ -81,6 +81,7 @@ shop/bundle/xmas_cards_cats.pdf(約13MB。もくじ1ページ+カード23ペー�
 1. shop/listing_xmas_bundle_cats_1.jpg(全部のカードの一覧。マークは左上、右下はハートボタン用に空けた)
 2. shop/listing_xmas_bundle_cats_2.jpg(収録リスト)
 3. shop/listing_xmas_bundle_cats_3.jpg(見本3枚: ハチワレ・黒猫(縦)、ブリティッシュショートヘア(横))
+4〜11. shop/listing_xmas_bundle_cats_set01.jpg 〜 set08.jpg(50音順に3枚ずつ、名前付きで大きく見せる。全8枚)
 
 ## 12/25がすぎたら
 公開をやめる(または来年まで下書きに戻す)。

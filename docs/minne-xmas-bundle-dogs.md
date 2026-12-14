@@ -81,6 +81,7 @@ shop/bundle/xmas_cards_dogs.pdf(約30MB。もくじ1ページ+カード51ペー�
 1. shop/listing_xmas_bundle_dogs_1.jpg(全部のカードの一覧。マークは左上、右下はハートボタン用に空けた)
 2. shop/listing_xmas_bundle_dogs_2.jpg(収録リスト)
 3. shop/listing_xmas_bundle_dogs_3.jpg(見本3枚: イタグレ・マルプー(縦)、柴犬(横))
+4〜20. shop/listing_xmas_bundle_dogs_set01.jpg 〜 set17.jpg(50音順に3枚ずつ、名前付きで大きく見せる。全17枚)
 
 ## 12/25がすぎたら
 公開をやめる(または来年まで下書きに戻す)。
