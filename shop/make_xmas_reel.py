@@ -7,7 +7,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = Path(__file__).parent
 W, H, FPS = 1080, 1920, 30
 FONT = str(HERE / "fonts/KleeOne-SemiBold.ttf")
-OUT = sys.argv[1] if len(sys.argv) > 1 else str(HERE / "video_base/xmas_reel.mp4")
+# python3 make_xmas_reel.py new  → 最初のリールに入っていない子だけのリール(全種そろったお知らせ)
+NEW = "new" in sys.argv[1:]
+args = [a for a in sys.argv[1:] if a != "new"]
+OUT = args[0] if args else str(HERE / ("video_base/xmas_reel_new.mp4" if NEW else "video_base/xmas_reel.mp4"))
 
 JA = {"singapura": "シンガプーラ", "minipin": "ミニチュアピンシャー", "kijishiro": "キジ白", "doberman": "ドーベルマン",
       "siamese": "シャム", "cocker": "コッカースパニエル", "chowchow": "チャウチャウ", "boston": "ボストンテリア",
@@ -21,6 +24,12 @@ JA = {"singapura": "シンガプーラ", "minipin": "ミニチュアピンシャ
       "bedlington": "ベドリントンテリア", "russianblue": "ロシアンブルー", "akita": "秋田犬", "pug": "パグ",
       "norwegian": "ノルウェージャン"}
 
+if NEW:
+    import make_xmas_bundle as bundle
+    ALL = {k: n for k, n, _ in bundle.DOGS + bundle.CATS}
+    TOTAL = (len(bundle.DOGS), len(bundle.CATS))
+    JA = {k: n for k, n in ALL.items() if k not in JA}
+
 cards = []
 for k in JA:
     p = HERE / f"check/postcard_{k}_xmas_full.png"
@@ -31,7 +40,7 @@ random.seed(7)
 random.shuffle(cards)
 
 BG = (246, 240, 230)
-INTRO, STEP, OUTRO = 2.6, 0.40, 3.6
+INTRO, STEP, OUTRO = 2.6, 0.40, (4.0 if NEW else 3.6)
 FALL = 0.32
 T = INTRO + STEP * len(cards) + OUTRO
 CX, CY = W // 2, 1000
@@ -96,27 +105,47 @@ bgimg = Image.new("RGBA", (W, H), BG + (255,))
 # 上の見出し(カードが出ている間ずっと)
 head = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 hd = ImageDraw.Draw(head)
-ctext(hd, 200, "うちの子あるある ぽち袋に", 58)
-ctext(hd, 280, "クリスマスカードが", 84, fill=(160, 45, 40))
-ctext(hd, 380, "付きました", 84, fill=(160, 45, 40))
+if NEW:
+    ctext(hd, 200, "うちの子あるある ぽち袋", 58)
+    ctext(hd, 280, "クリスマスカード", 84, fill=(160, 45, 40))
+    ctext(hd, 380, "新しい子たち", 84, fill=(160, 45, 40))
+else:
+    ctext(hd, 200, "うちの子あるある ぽち袋に", 58)
+    ctext(hd, 280, "クリスマスカードが", 84, fill=(160, 45, 40))
+    ctext(hd, 380, "付きました", 84, fill=(160, 45, 40))
 
 intro = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 idr = ImageDraw.Draw(intro)
-ctext(idr, 640, "うちの子あるある", 70)
-ctext(idr, 760, "印刷して作る ぽち袋に", 70)
-ctext(idr, 930, "クリスマスカードが", 104, fill=(160, 45, 40))
-ctext(idr, 1060, "付きました", 104, fill=(160, 45, 40))
-ctext(idr, 1260, "追加料金なし・同じ 600円", 64)
+if NEW:
+    ctext(idr, 640, "うちの子あるある", 70)
+    ctext(idr, 760, "印刷して作る ぽち袋の", 70)
+    ctext(idr, 930, "クリスマスカード", 104, fill=(160, 45, 40))
+    ctext(idr, 1060, f"{len(cards)}種類 追加", 104, fill=(160, 45, 40))
+    ctext(idr, 1260, "追加料金なし・同じ 600円", 64)
+else:
+    ctext(idr, 640, "うちの子あるある", 70)
+    ctext(idr, 760, "印刷して作る ぽち袋に", 70)
+    ctext(idr, 930, "クリスマスカードが", 104, fill=(160, 45, 40))
+    ctext(idr, 1060, "付きました", 104, fill=(160, 45, 40))
+    ctext(idr, 1260, "追加料金なし・同じ 600円", 64)
 
 outro = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 od = ImageDraw.Draw(outro)
 od.rounded_rectangle((90, 560, W - 90, 1420), radius=40, fill=(255, 252, 247, 255))
-ctext(od, 640, "飾れるカード + お手紙用カード", 58)
-ctext(od, 740, "2種類が ぽち袋のセットに", 58)
-ctext(od, 880, f"いま {len(cards)} 種類", 96, fill=(160, 45, 40))
-ctext(od, 1010, "ほかの子も 続々追加中", 64)
-ctext(od, 1180, "minne「うちの子あるある」", 62)
-ctext(od, 1270, "で販売中", 62)
+if NEW:
+    ctext(od, 630, "犬・猫 ぜんぶで", 64)
+    ctext(od, 730, f"{sum(TOTAL)} 種類 そろいました", 96, fill=(160, 45, 40))
+    ctext(od, 880, "カードだけのまとめも", 58)
+    ctext(od, 970, f"犬{TOTAL[0]}種・猫{TOTAL[1]}種(12/25まで)", 58)
+    ctext(od, 1180, "minne「うちの子あるある」", 62)
+    ctext(od, 1270, "で販売中", 62)
+else:
+    ctext(od, 640, "飾れるカード + お手紙用カード", 58)
+    ctext(od, 740, "2種類が ぽち袋のセットに", 58)
+    ctext(od, 880, f"いま {len(cards)} 種類", 96, fill=(160, 45, 40))
+    ctext(od, 1010, "ほかの子も 続々追加中", 64)
+    ctext(od, 1180, "minne「うちの子あるある」", 62)
+    ctext(od, 1270, "で販売中", 62)
 
 GREAT = ImageFont.truetype(str(HERE / "fonts/GreatVibes-Regular.ttf"), 150)
 
@@ -170,7 +199,10 @@ for n in range(N):
         fr.alpha_composite(head)
         if name:
             d = ImageDraw.Draw(fr)
-            f = font(70)
+            fs = 70
+            while d.textlength(name, font=font(fs)) > W - 200:
+                fs -= 2
+            f = font(fs)
             b = d.textbbox((0, 0), name, font=f)
             w = b[2] - b[0]
             d.rounded_rectangle(((W - w) / 2 - 45, 1480, (W + w) / 2 + 45, 1585), radius=52, fill=(160, 45, 40))
