@@ -8,6 +8,10 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 from pypdf import PdfReader, PdfWriter
+from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
 
 import make_listing_extra as ex
 
@@ -51,6 +55,29 @@ CATS = [
 ]
 
 
+CREDIT = "illust: うちの子あるある  minne.com/@manasora193"
+pdfmetrics.registerFont(TTFont("IPAG", ex.FONT))
+
+
+def credit(page):
+    """カードの右下(端から内側)に、作者名とお店のURLを薄く小さく入れる"""
+    w, h = float(page.mediabox.width), float(page.mediabox.height)
+    buf = io.BytesIO()
+    cv = canvas.Canvas(buf, pagesize=(w, h))
+    cv.setFont("IPAG", 5)
+    cv.setFillColorRGB(0.55, 0.51, 0.49)
+    if w > h:  # 横向きは「Merry Christmas」のすぐ右に来るので、2行にして右へ寄せる
+        a, b = CREDIT.split("  ")
+        cv.drawRightString(w - 6 * mm, 6.2 * mm, a)
+        cv.drawRightString(w - 6 * mm, 4 * mm, b)
+    else:
+        cv.drawRightString(w - 6 * mm, 4 * mm, CREDIT)
+    cv.save()
+    buf.seek(0)
+    page.merge_page(PdfReader(buf).pages[0])
+    return page
+
+
 def files(name):
     yoko = (ROOT / f"postcard/postcard_{name}_xmas_full_yoko.pdf").exists()
     s = "_yoko" if yoko else ""
@@ -87,7 +114,7 @@ def make_pdf(kind, label, items):
                          [(i + 2, n) for i, (_, n, _) in enumerate(items)]))
     wr.add_outline_item("もくじ", 0)
     for i, (k, n, _) in enumerate(items):
-        wr.add_page(PdfReader(files(k)[0]).pages[0])
+        wr.add_page(credit(PdfReader(files(k)[0]).pages[0]))
         wr.add_outline_item(n, i + 1)
     wr.add_metadata({"/Title": f"クリスマスカード {label} {len(items)}種"})
     wr.compress_identical_objects()
