@@ -1,0 +1,202 @@
+"""クリスマスカード(飾る用)まとめ商品: 犬・猫それぞれ1つのPDFと商品画像を作る。
+postcard/postcard_<名前>_xmas_full[_yoko].pdf と check/postcard_<名前>_xmas_full[_yoko].png を使う。
+出力: bundle/xmas_cards_dogs.pdf, bundle/xmas_cards_cats.pdf(1ページ目はもくじ。しおり付き)
+      listing_xmas_bundle_<dogs|cats>_1.jpg(全部の一覧), _2.jpg(収録リスト), _3.jpg(見本3枚)
+使い方: python3 make_xmas_bundle.py"""
+import io
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter
+from pypdf import PdfReader, PdfWriter
+
+import make_listing_extra as ex
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "bundle"
+S = ex.S
+RED = (160, 50, 40)
+
+# (名前, 表示名, 50音順に並べるための読み)
+DOGS = [
+    ("afghan", "アフガンハウンド", "あふがん"), ("akita", "秋田犬", "あきた"), ("basset", "バセットハウンド", "ばせっと"),
+    ("beagle", "ビーグル", "びーぐる"), ("bedlington", "ベドリントンテリア", "べどりんとん"),
+    ("bernese", "バーニーズ・マウンテン・ドッグ", "ばーにーず"), ("bichon", "ビション・フリーゼ", "びしょん"),
+    ("bordercollie", "ボーダーコリー", "ぼーだー"), ("borzoi", "ボルゾイ", "ぼるぞい"), ("boston", "ボストンテリア", "ぼすとん"),
+    ("bulldog", "ブルドッグ", "ぶるどっぐ"), ("cavalier", "キャバリア", "きゃばりあ"), ("chihuahua", "チワワ", "ちわわ"),
+    ("chin", "狆", "ちん"), ("chipoo", "チワプー", "ちわぷー"), ("chowchow", "チャウチャウ", "ちゃうちゃう"),
+    ("cocker", "コッカースパニエル", "こっかー"), ("corgi", "コーギー", "こーぎー"),
+    ("dachshund", "ミニチュアダックス(スムース)", "だっくす1"), ("dachshundlong", "ミニチュアダックス(ロング)", "だっくす2"),
+    ("wire", "ワイヤーダックス", "だっくす3"), ("dalmatian", "ダルメシアン", "だるめしあん"), ("doberman", "ドーベルマン", "どーべるまん"),
+    ("frenchbulldog", "フレンチ・ブルドッグ", "ふれんち"), ("germanshepherd", "ジャーマン・シェパード", "じゃーまん"),
+    ("golden", "ゴールデン・レトリーバー", "ごーるでん"), ("greatdane", "グレート・デーン", "ぐれーと"),
+    ("husky", "シベリアン・ハスキー", "しべりあん"), ("italiangreyhound", "イタリアン・グレーハウンド", "いたりあん"),
+    ("jackrussell", "ジャックラッセルテリア", "じゃっく"), ("japanesemix", "日本の雑種", "にほん"),
+    ("labrador", "ラブラドール", "らぶらどーる"), ("maltese", "マルチーズ", "まるちーず"), ("maltipoo", "マルプー", "まるぷー"),
+    ("mameshiba", "豆柴", "まめしば"), ("minipin", "ミニチュア・ピンシャー", "みにちゅあぴ"),
+    ("newfoundland", "ニューファンドランド", "にゅー"), ("papillon", "パピヨン", "ぱぴよん"), ("pekingese", "ペキニーズ", "ぺきにーず"),
+    ("pomeranian", "ポメラニアン", "ぽめらにあん"), ("pug", "パグ", "ぱぐ"), ("samoyed", "サモエド", "さもえど"),
+    ("schnauzer", "ミニチュア・シュナウザー", "みにちゅあしゅ"), ("sheltie", "シェルティ", "しぇるてぃ"), ("shiba", "柴犬", "しば"),
+    ("shihtzu", "シーズー", "しーずー"), ("spitz", "スピッツ", "すぴっつ"), ("stbernard", "セント・バーナード", "せんと"),
+    ("toypoodle", "トイプードル", "といぷーどる"), ("westie", "ウエスティ", "うえすてぃ"), ("yorkie", "ヨークシャー・テリア", "よーくしゃー"),
+]
+CATS = [
+    ("abyssinian", "アビシニアン", "あびしにあん"), ("americanshorthair", "アメリカンショートヘア", "あめりかん"),
+    ("bengal", "ベンガル", "べんがる"), ("british", "ブリティッシュショートヘア", "ぶりてぃっしゅ"), ("chashiro", "茶白", "ちゃしろ"),
+    ("chatora", "茶トラ", "ちゃとら"), ("hachiware", "ハチワレ", "はちわれ"), ("kijishiro", "キジ白", "きじしろ"),
+    ("kijitora", "キジトラ", "きじとら"), ("kuroneko", "黒猫", "くろねこ"), ("mainecoon", "メインクーン", "めいんくーん"),
+    ("mike", "三毛猫", "みけねこ"), ("munchkin", "マンチカン", "まんちかん"), ("norwegian", "ノルウェージャンフォレストキャット", "のるうぇー"),
+    ("ragdoll", "ラグドール", "らぐどーる"), ("russianblue", "ロシアンブルー", "ろしあん"), ("sabatora", "サバトラ", "さばとら"),
+    ("sabi", "サビ猫", "さびねこ"), ("scottish", "スコティッシュフォールド", "すこてぃっしゅ"), ("siamese", "シャム猫", "しゃむ"),
+    ("singapura", "シンガプーラ", "しんがぷーら"), ("sphynx", "スフィンクス", "すふぃんくす"), ("whitecat", "白猫", "しろねこ"),
+]
+
+
+def files(name):
+    yoko = (ROOT / f"postcard/postcard_{name}_xmas_full_yoko.pdf").exists()
+    s = "_yoko" if yoko else ""
+    return ROOT / f"postcard/postcard_{name}_xmas_full{s}.pdf", ROOT / f"check/postcard_{name}_xmas_full{s}.png"
+
+
+def toc_page(title, items):
+    """もくじ(はがきサイズ縦・300dpi)。items は (ページ, 表示名)"""
+    w, h = 1181, 1748
+    im = Image.new("RGB", (w, h), "white")
+    d = ImageDraw.Draw(im)
+    d.text((w / 2, 110), title, font=ex.f(58), fill=RED, anchor="mm")
+    d.text((w / 2, 185), "数字はPDFのページ番号です。印刷したいページを選んでください", font=ex.f(28), fill=ex.INK, anchor="mm")
+    cols = 2 if len(items) > 26 else 1
+    rows = -(-len(items) // cols)
+    lh = min(56, (h - 300) // rows)
+    fs = 30 if cols == 2 else min(40, lh - 10)
+    for i, (p, n) in enumerate(items):
+        c, r = i // rows, i % rows
+        x = 20 + c * 570 if cols == 2 else 260
+        y = 260 + r * lh
+        d.text((x + 60, y), str(p), font=ex.f(fs), fill=RED, anchor="ra")
+        d.text((x + 85, y), n, font=ex.f(fs), fill=ex.INK, anchor="la")
+    buf = io.BytesIO()
+    im.save(buf, "PDF", resolution=300)
+    buf.seek(0)
+    return PdfReader(buf).pages[0]
+
+
+def make_pdf(kind, label, items):
+    items = sorted(items, key=lambda t: t[2])
+    wr = PdfWriter()
+    wr.add_page(toc_page(f"クリスマスカード {label} {len(items)}種 もくじ",
+                         [(i + 2, n) for i, (_, n, _) in enumerate(items)]))
+    wr.add_outline_item("もくじ", 0)
+    for i, (k, n, _) in enumerate(items):
+        wr.add_page(PdfReader(files(k)[0]).pages[0])
+        wr.add_outline_item(n, i + 1)
+    wr.add_metadata({"/Title": f"クリスマスカード {label} {len(items)}種"})
+    wr.compress_identical_objects()
+    OUT.mkdir(exist_ok=True)
+    out = OUT / f"xmas_cards_{kind}.pdf"
+    with open(out, "wb") as fp:
+        wr.write(fp)
+    print("done:", out.name, f"{out.stat().st_size / 1e6:.1f}MB")
+    return items
+
+
+def put(c, im, x, y, blur=10, off=6):
+    im = im.convert("RGBA")
+    sh = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    sh.paste((60, 45, 30, 80), (x + off, y + off * 2), im.getchannel("A"))
+    c.alpha_composite(sh.filter(ImageFilter.GaussianBlur(blur)))
+    c.alpha_composite(im, (x, y))
+
+
+def base():
+    c = Image.new("RGBA", (S, S), ex.BG + (255,))
+    return c, ImageDraw.Draw(c)
+
+
+def badge():
+    """左上の「ダウンロード商品」マーク(カードだけの商品なので下の行を変える)"""
+    w, h = 560, 200
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((4, 4, w - 4, h - 4), radius=40, fill=(255, 255, 255, 235), outline=(178, 60, 50), width=8)
+    d.text((w / 2, 72), "ダウンロード商品", font=ex.f(64), fill=(178, 60, 50), anchor="mm")
+    d.text((w / 2, 145), "紙のカードはお届けしません", font=ex.f(36), fill=ex.INK, anchor="mm")
+    return im
+
+
+def listing_grid(kind, label, items):
+    """1枚目: 全部のカードをずらっと並べる。左上にマーク、右下はハートボタン用に空ける"""
+    c, d = base()
+    n = len(items)
+    cols = 9 if n > 30 else 6
+    rows = -(-n // cols)
+    gx, gy = 1880 / cols, 1440 / rows
+    top = 270
+    for i, (k, _, _) in enumerate(items):
+        im = Image.open(files(k)[1]).convert("RGB")
+        r = min((gx - 18) / im.width, (gy - 22) / im.height)
+        im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+        cx = 60 + (i % cols + 0.5) * gx
+        cy = top + (i // cols + 0.5) * gy
+        put(c, im, round(cx - im.width / 2), round(cy - im.height / 2), blur=6, off=3)
+    c.alpha_composite(badge(), (60, 22))
+    d.text((S - 60, 50), "デザイン見本", font=ex.f(44), fill=ex.INK, anchor="ra")
+    d.text((S - 60, 140), f"{label} {n}種", font=ex.f(110), fill=RED, anchor="ra")
+    d.text((110, S - 215), "クリスマスカード まとめ", font=ex.f(84), fill=ex.INK)
+    d.text((110, S - 115), "はがきサイズ・飾る用の印刷データ", font=ex.f(60), fill=RED)
+    out = ROOT / f"listing_xmas_bundle_{kind}_1.jpg"
+    c.convert("RGB").save(out, quality=90)
+    print("done:", out.name)
+
+
+def listing_list(kind, label, items):
+    """2枚目: 収録している種類の一覧"""
+    c, d = base()
+    d.text((S / 2, 120), f"収録している{label} {len(items)}種", font=ex.f(96), fill=ex.INK, anchor="mm")
+    d.text((S / 2, 230), "50音順・PDFのしおりともくじから選べます", font=ex.f(50), fill=ex.INK, anchor="mm")
+    cols = 3 if len(items) > 26 else 2
+    rows = -(-len(items) // cols)
+    lh = min(90, 1560 // rows)
+    fs = min(56, lh - 14)
+    cw = 1800 / cols
+    for i, (_, nm, _) in enumerate(items):
+        x = 100 + (i // rows) * cw
+        y = 340 + (i % rows) * lh
+        d.ellipse((x, y + fs / 2 - 9, x + 18, y + fs / 2 + 9), fill=RED)
+        fz = fs
+        while ex.f(fz).getlength(nm) > cw - 60:
+            fz -= 2
+        d.text((x + 34, y + (fs - fz) / 2), nm, font=ex.f(fz), fill=ex.INK)
+    out = ROOT / f"listing_xmas_bundle_{kind}_2.jpg"
+    c.convert("RGB").save(out, quality=90)
+    print("done:", out.name)
+
+
+def listing_samples(kind, picks):
+    """3枚目: 見本を大きく3枚(縦2枚と横1枚)"""
+    c, d = base()
+    d.text((S / 2, 120), "1枚ずつ、その子のための場面", font=ex.f(92), fill=ex.INK, anchor="mm")
+    d.text((S / 2, 230), "はがき用紙にそのまま印刷できます(100×148mm)", font=ex.f(50), fill=ex.INK, anchor="mm")
+    t1, t2, y1 = picks
+    a = Image.open(files(t1)[1]).convert("RGB")
+    b = Image.open(files(t2)[1]).convert("RGB")
+    e = Image.open(files(y1)[1]).convert("RGB")
+    h = 860
+    a = a.resize((round(a.width * h / a.height), h), Image.LANCZOS)
+    b = b.resize((round(b.width * h / b.height), h), Image.LANCZOS)
+    put(c, a, 300, 320, blur=16, off=8)
+    put(c, b, S - 300 - b.width, 320, blur=16, off=8)
+    w = 980
+    e = e.resize((w, round(e.height * w / e.width)), Image.LANCZOS)
+    put(c, e, (S - w) // 2, 1260, blur=16, off=8)
+    out = ROOT / f"listing_xmas_bundle_{kind}_3.jpg"
+    c.convert("RGB").save(out, quality=90)
+    print("done:", out.name)
+
+
+if __name__ == "__main__":
+    for kind, label, items, picks in (("dogs", "犬", DOGS, ("italiangreyhound", "maltipoo", "shiba")),
+                                      ("cats", "猫", CATS, ("hachiware", "kuroneko", "british"))):
+        items = make_pdf(kind, label, items)
+        listing_grid(kind, label, items)
+        listing_list(kind, label, items)
+        listing_samples(kind, picks)
