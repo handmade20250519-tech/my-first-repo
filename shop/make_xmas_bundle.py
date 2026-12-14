@@ -1,6 +1,6 @@
 """クリスマスカード(飾る用)まとめ商品: 犬・猫それぞれ1つのPDFと商品画像を作る。
 postcard/postcard_<名前>_xmas_full[_yoko].pdf と check/postcard_<名前>_xmas_full[_yoko].png を使う。
-出力: bundle/xmas_cards_dogs.pdf, bundle/xmas_cards_cats.pdf(1ページ目はもくじ。しおり付き)
+出力: bundle/xmas_cards_dogs.pdf, bundle/xmas_cards_cats.pdf(1ページ目は印刷のしかた、2ページ目はもくじ。しおり付き)
       listing_xmas_bundle_<dogs|cats>_1.jpg(全部の一覧), _2.jpg(収録リスト), _3.jpg(見本3枚)
 使い方: python3 make_xmas_bundle.py"""
 import io
@@ -106,16 +106,87 @@ def toc_page(title, items):
     buf.seek(0)
     return PdfReader(buf).pages[0]
 
+HOWTO = [  # (種類, 文字)。種類 h=見出し n=番号つき手順 t=本文 s=小さい注意
+    ("t", "このPDFは、1ページに1枚・はがきサイズ"),
+    ("t", "(100×148mm)で作ってあります。"),
+    ("n", "1|もくじ(2ページ目)で、印刷したい子の"),
+    ("t2", "ページ番号を見ます。"),
+    ("n", "2|プリンターに、はがき用紙をセットします。"),
+    ("n", "3|このPDFを開いて「印刷」を選び、"),
+    ("t2", "次のように設定します。"),
+    ("b", "ページ:印刷したい番号だけ(例:15)"),
+    ("b", "用紙サイズ:はがき"),
+    ("b", "倍率:100%(実際のサイズ)"),
+    ("s2", "「用紙に合わせる」「拡大・縮小」は選ばない"),
+    ("b", "向き:自動(横向きのカードもそのままでOK)"),
+    ("n", "4|印刷します。はじめに普通紙で1枚"),
+    ("t2", "ためし刷りをすると安心です。"),
+    ("h", "印刷画面の出し方"),
+    ("b", "パソコン:PDFを開いて Ctrl+P(Macは ⌘+P)"),
+    ("b", "iPhone:ファイルアプリでPDFを開く→"),
+    ("t3", "共有ボタン→「プリント」"),
+    ("b", "Android:PDFを開く→右上のメニュー→「印刷」"),
+    ("h", "ご注意"),
+    ("s", "※画面のスクリーンショットではなく、このPDFから"),
+    ("s", "　印刷してください。正しい大きさできれいに出ます。"),
+    ("s", "※色の見え方は、プリンターや用紙によって変わります。"),
+    ("s", "※カード右下の作者名・URLは消さずにお使いください。"),
+]
+
+
+def howto_page():
+    """印刷のしかた(はがきサイズ縦・300dpi)"""
+    w, h = 1181, 1748
+    im = Image.new("RGB", (w, h), "white")
+    d = ImageDraw.Draw(im)
+    d.text((w / 2, 110), "印刷のしかた", font=ex.f(64), fill=RED, anchor="mm")
+    y, L = 200, 90
+    for kind, t in HOWTO:
+        if kind == "h":
+            y += 26
+            d.text((L, y), "■ " + t, font=ex.f(38), fill=RED)
+            y += 58
+            continue
+        if kind == "n":
+            y += 14
+            num, t = t.split("|")
+            d.ellipse((L, y - 2, L + 46, y + 44), fill=RED)
+            d.text((L + 23, y + 21), num, font=ex.f(32), fill="white", anchor="mm")
+            x, fs = L + 62, 36
+        elif kind == "t2":
+            x, fs = L + 62, 36
+        elif kind == "b":
+            d.text((L + 72, y), "・", font=ex.f(34), fill=ex.INK)
+            x, fs = L + 106, 34
+        elif kind == "t3":
+            x, fs = L + 106, 34
+        elif kind == "s2":
+            x, fs = L + 136, 28
+        elif kind == "s":
+            x, fs = L, 30
+        else:
+            x, fs = L, 36
+        assert x + d.textlength(t, font=ex.f(fs)) <= w - 60, t
+        d.text((x, y), t, font=ex.f(fs), fill=ex.INK)
+        y += fs + 20
+    assert y < h - 60, y
+    buf = io.BytesIO()
+    im.save(buf, "PDF", resolution=300)
+    buf.seek(0)
+    return PdfReader(buf).pages[0]
+
 
 def make_pdf(kind, label, items):
     items = sorted(items, key=lambda t: t[2])
     wr = PdfWriter()
+    wr.add_page(howto_page())
+    wr.add_outline_item("印刷のしかた", 0)
     wr.add_page(toc_page(f"クリスマスカード {label} {len(items)}種 もくじ",
-                         [(i + 2, n) for i, (_, n, _) in enumerate(items)]))
-    wr.add_outline_item("もくじ", 0)
+                         [(i + 3, n) for i, (_, n, _) in enumerate(items)]))
+    wr.add_outline_item("もくじ", 1)
     for i, (k, n, _) in enumerate(items):
         wr.add_page(credit(PdfReader(files(k)[0]).pages[0]))
-        wr.add_outline_item(n, i + 1)
+        wr.add_outline_item(n, i + 2)
     wr.add_metadata({"/Title": f"クリスマスカード {label} {len(items)}種"})
     wr.compress_identical_objects()
     OUT.mkdir(exist_ok=True)
