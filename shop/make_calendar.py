@@ -8,7 +8,7 @@ import datetime
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = Path(__file__).parent
 OUT = HERE / "calendar"
@@ -58,7 +58,12 @@ def page(month, art, caption, breed, box=None):
     aw, ah = W - M * 2, 1480
     s = min(aw / a.width, ah / a.height)
     a = a.resize((round(a.width * s), round(a.height * s)), Image.LANCZOS)
-    im.paste(a, ((W - a.width) // 2, 110 + (ah - a.height) // 2))
+    # 絵の端を、紙の白へふんわりなじませる(絵の紙の色が四角く見えないように)
+    fe = 90
+    mask = Image.new("L", a.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((fe, fe, a.width - fe, a.height - fe), radius=fe, fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(fe / 2))
+    im.paste(a, ((W - a.width) // 2, 110 + (ah - a.height) // 2), mask)
 
     # 月の見出し
     y0 = 1640
