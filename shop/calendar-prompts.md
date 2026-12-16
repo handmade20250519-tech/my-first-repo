@@ -19,3 +19,8 @@ Behind them, a little to the side: a kagami mochi (two round white rice cakes wi
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere, and no calligraphy scroll.
 ```
+
+1回目は顔がドゥードルっぽくなった(段差のあるおでこ・もじゃもじゃの口まわり)。絵と元の絵の両方を添付して、次の文で顔だけ直した(2026-12-16 採用: templates/calendar/bedlington_01.jpg)。
+```
+Please keep this picture exactly as it is (the room, the red cushion, the lamb, the New Year decorations, the pose and the drawing style), and only change the dog's head so that it looks like a real Bedlington Terrier, exactly like the dog in the second attached painting: a narrow, pear-shaped head with no stop, so the forehead and the long muzzle form one smooth, straight line; a soft, rounded topknot of fluffy hair on top of the head; thin, low-set ears with a silky tassel of hair only at the tips; a clean, smooth muzzle without a shaggy beard or mustache; small, gentle almond-shaped eyes. Same soft ink-and-watercolor style. No text anywhere.
+```
