@@ -80,3 +80,19 @@ The moss Chihuahua stands bravely with its chest out and its mouth slightly open
 
 Soft morning sunlight filtering through new leaves, shallow depth of field, rich realistic detail of the moss and dewdrops, like a professional photograph. Landscape 4:3, high resolution. Keep the Chihuahua clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+- 苔のチワワは「苔に覆われた本物の犬」に見えてかわいそう、耳のもみじが別の植物に見えるおそれ→苔玉風も試したが、ちりめん細工に変更。
+- 採用 → templates/calendar_material/chihuahua_chirimen_05.jpg(ちりめんのかぶと・こいのぼり)
+- ひとこと(仮):「かぶと、にあってますか?」
+
+## 6月 あじさいのトイプードル
+添付: templates/originals/toypoodle_from_postcard.png
+新しいチャットで送る。
+```
+A photorealistic photograph, not an illustration. A flower art sculpture in the shape of a sitting Toy Poodle, life-size, made entirely of real fresh hydrangea florets, displayed on a flat stone on the edge of a wooden veranda of a Japanese house on a gentle rainy day in June. Use the attached painting only as a reference for the dog's shape: the round fluffy head with a topknot, the long curly drooping ears, the short muzzle, the small body and the round pompom tail.
+
+It is clearly a flower artwork, not a real dog: every curl of its coat is a small cluster of hydrangea florets, densely packed, in soft apricot pink and peach on the body, with a few pale lavender florets mixed in on the ears and the topknot. Each tiny four-petaled floret is clearly visible, with fresh raindrops resting on the petals. There is no fur, no hair and no skin anywhere. Its eyes are two round, shiny black beads, and its nose is a small dark seed. A small pink ribbon is tied on its topknot.
+
+The poodle sits under the eaves, looking out at the rain with a calm, slightly reluctant face, as if deciding that today's walk can wait. Beside it on the veranda: a pair of small yellow rain boots and a folded red umbrella. In the background, a garden full of blue and purple hydrangeas in the soft rain, out of focus.
+
+Soft, cool natural light of a rainy day, shallow depth of field, rich realistic detail of the florets and raindrops, like a professional photograph. Landscape 4:3, high resolution. Keep the poodle clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
