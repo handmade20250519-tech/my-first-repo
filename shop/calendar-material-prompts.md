@@ -111,3 +111,17 @@ Sunlight shines through the glass dog and casts beautiful golden and rainbow-col
 
 Bright, clear summer light, shallow depth of field, rich realistic detail of the glass, reflections and light patterns, like a professional photograph. Landscape 4:3, high resolution. Keep the glass Labrador clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+
+### 7月 変更: ガラス → 水のラブラドール(採用)
+ガラス版は溶けたように見え、ビールのような色になったため、川で水しぶきを上げてジャンプするラブに変更。
+全身を水にした版はこわく見えたので、「半分だけ水になった」1枚目(画像262)を採用。
+おなかの下のこぶと足のような形だけ、次の指示文で直した(画像264)。
+```
+Please keep this photograph exactly as it is, with no other changes at all: the dog's face, expression, open mouth, fur, colors, the water splashes, the leaping pose, the river, the bank, the trees and the sky must stay exactly the same.
+
+Fix only one small area: under the dog's belly, between the front legs and the hind legs. Remove the extra leg-like shape and the lump there, so the dog has exactly four legs (two front legs reaching forward, two hind legs pushing off from the bank) and the underside of the belly is a smooth, clean curve covered with water splashes, with the green grass of the bank visible behind it.
+
+No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/labrador_water_07.jpg(画像264)
+- ひとこと(仮):「水を見たら、とびこむしかない。」
