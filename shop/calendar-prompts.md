@@ -107,3 +107,89 @@ The dog is in the lower part of the picture and clearly the center of attention;
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, family crests, seals or signatures anywhere.
 ```
+
+2026-12-17 採用: templates/calendar/chihuahua_05.jpg。ひとこと「空に、でっかい魚がいる!」
+
+## 6月 トイプードル(雨の日。散歩は、また今度。)
+添付する絵: templates/originals/toypoodle_from_postcard.png(ポストカードから犬だけ切り出した)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Toy Poodle as in the attached painting, keeping its exact face, apricot curly coat and the little pink ribbon on its ear. Do not include any text from the original.
+
+Scene: a rainy day in June, at the genkan (entrance) of a Japanese house. The front door is open and outside it is raining softly, with blooming hydrangeas (blue and purple ajisai) by the door and raindrops falling. The Toy Poodle is wearing a little yellow raincoat with a hood, put on by its owner for a walk, and a leash is attached to its harness, stretching taut out of the frame toward the door. But the poodle firmly refuses: it sits planted on the genkan floor with its front legs stiff, leaning back, looking at the rain with a deeply unhappy, sulky face, ears drooping. A small pair of rain boots stands nearby.
+
+Keep the background simple and pale so the dog stands out; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 7月 ラブラドール(七夕。ねがいごと:おやつ。)
+添付する絵: templates/originals/labrador.jpg(銀のお皿をくわえて走ってくる)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same yellow Labrador Retriever as in the attached painting, keeping its exact face, coat color and friendly expression. Do not include the bowl or any text from the original.
+
+Scene: Tanabata, the Star Festival in early July, on the engawa (wooden veranda) of a Japanese house on a summer evening. A tall bamboo branch decorated for Tanabata stands beside the veranda, with colorful paper strips (tanzaku) in pink, yellow, blue and green, and paper chains and paper streamers hanging from it. The tanzaku are completely blank, with no writing at all. The Labrador sits happily under the bamboo and is gently chewing on the end of one blank yellow paper strip, as if it were a treat, with a satisfied, innocent face and its tail wagging. A string of the decorations hangs slightly pulled down by the dog. Soft summer twilight with a few stars and a hint of the Milky Way in a pale blue-violet sky.
+
+Keep the background simple and pale so the dog stands out; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 8月 フレンチ・ブルドッグ(ひんやりマットから、うごけません。)
+添付する絵: templates/originals/frenchbulldog.jpg(へそ天でごろん)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same French Bulldog as in the attached painting, keeping its exact face, dark brindle coat with the white patch on its chest, bat ears and the same relaxed pose lying on its back. Do not include any text from the original.
+
+Scene: a very hot summer afternoon in a Japanese living room. The French Bulldog lies completely melted, flat on its back with its legs loose and its tongue slightly out, on a light blue cool gel mat on the wooden floor, looking blissfully relaxed, as if it has melted into the mat. Around it: an electric fan blowing gently, a glass wind chime (furin) hanging by the open window with a sudare bamboo blind, a slice of watermelon on a plate, and a glass of iced barley tea with condensation. Bright summer light outside the window, soft shade inside.
+
+Keep the background simple and pale so the dog stands out; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 9月 ワイヤーダックス(お月見。おだんご、ひとつだけ……。)
+添付する絵: templates/originals/wire.png(ユーザーの家の子の絵)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Wire-haired Dachshund as in the attached painting, keeping its exact face, wiry brindle-gray coat, beard and eyebrows and long low body. Do not include the grass in its mouth or any text from the original.
+
+Scene: Tsukimi, moon viewing in mid-September, on the engawa (wooden veranda) of a Japanese house at night. A huge, bright full moon shines in the deep blue night sky, and pampas grass (susuki) sways in a vase. On a small wooden stand (sanbo) there is a neat pyramid of white round tsukimi dango. The Wire-haired Dachshund sits right next to the stand, not looking at the moon at all: it stares with great concentration at the dango pyramid, its nose stretched toward it, eyebrows raised, one front paw lifted, with a tiny drop of drool, as if thinking "just one...". Its silhouette is softly lit by the moonlight.
+
+Keep the colors soft and not too dark, so the dog stands out clearly; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 10月 ポメラニアン(ハロウィン。かぼちゃのまま、固まりました。)
+添付する絵: templates/originals/pomeranian.jpg(元気に走ってくる)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Pomeranian as in the attached painting, keeping its exact face and fluffy cream coat. Do not include any text from the original.
+
+Scene: Halloween at home in late October. The fluffy Pomeranian is wearing a round orange pumpkin costume with a little green stem hat, put on by its owner, so only its face and tiny paws stick out of the pumpkin. It stands frozen stiff in the middle of the room, completely motionless, eyes wide and blank, mouth shut, as if it does not know how to move in the costume. Around it: a few carved jack-o'-lanterns with soft warm candle light, a small basket of wrapped candies, autumn leaves and a little paper bat garland. The mood is cute and cozy, not scary.
+
+Keep the background simple and pale so the dog stands out; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
+
+## 11月 コーギー(落ち葉に、とびこみました。)
+添付する絵: templates/originals/corgi.jpg(おしりを向けてふせている)
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Pembroke Welsh Corgi as in the attached painting, keeping its exact red-and-white coat, short legs and fluffy round bottom. Do not include any text from the original.
+
+Scene: a park on a sunny late-autumn day, with maple and ginkgo trees in red, orange and golden yellow. On the ground is a big, soft pile of fallen leaves. The Corgi has just dived head-first into the leaf pile: its whole head and front half are buried in the leaves, and only its fluffy round bottom and short back legs stick out of the pile, wiggling happily. A few leaves are flying up in the air around it. A rake leans against a tree nearby.
+
+Keep the background simple and pale so the dog stands out; the dog is clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
