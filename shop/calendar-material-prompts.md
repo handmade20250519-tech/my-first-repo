@@ -125,3 +125,21 @@ No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
 - 採用: templates/calendar_material/labrador_water_07.jpg(画像264)
 - ひとこと(仮):「水を見たら、とびこむしかない。」
+
+## 8月 かき氷のフレンチ・ブルドッグ
+1回目: 氷の上に伏せた版は、顔が本物の犬のままで「しょんぼり」に見えた。さらにカップとのぼりに「氷」の字が入ったため、不採用。
+2回目(採用・新しいチャット・添付 templates/originals/frenchbulldog.jpg):
+- 犬はかき氷の山のてっぺんにおすわりさせ、顔まで全部かき氷にした
+- 笑顔で、いちごシロップの舌を出している
+- 看板・のぼり・カップの印刷はなしと指定した
+```
+A photorealistic food photograph, not an illustration. A small, cute shaved-ice dessert (Japanese kakigori) sculpture of a happy French Bulldog, sitting upright and proudly on top of a tall, fluffy mound of shaved ice in a clear glass dessert cup on a wooden table in summer. Use the attached painting only as a reference for the dog's shape: the big bat-like upright ears, the short flat muzzle, the round head and the stocky little body. Do not include any text from the original.
+
+The whole dog, including the face, is made entirely of fluffy, finely shaved white ice with sparkling ice crystals, like a skillful dessert artwork. There is no fur, no hair and no realistic skin anywhere. The inside of the ears is tinted with pink strawberry syrup, and there is a pale yellow lemon-syrup patch on its back. Its eyes are two shiny round black beans, its nose is a small piece of dark chocolate, and it has a big, cheerful, happy smile with a little pink strawberry-syrup tongue sticking out, looking very pleased and cool, full of joy. A few drops of syrup drip down the ice mound.
+
+Beside the cup: a small wooden spoon and a glass of cold barley tea with condensation drops. In the background, softly out of focus: a bright green summer garden, a few glowing plain paper lanterns with no writing, and a blue sky with white clouds.
+
+Bright, cheerful summer light, shallow depth of field, rich realistic detail of the ice texture, like a professional food photograph. Landscape 4:3, high resolution. Keep the shaved-ice French Bulldog clearly the center of attention. No signs, no banners, no flags, no labels and no printed cups. No text, letters, numbers, kanji, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/frenchbulldog_kakigori_08.jpg(画像266)
+- ひとこと(仮):「とけるまえに、なでてください。」
