@@ -35,6 +35,11 @@ HOLIDAYS = {
     (10, 11): "スポーツの日", (11, 3): "文化の日", (11, 23): "勤労感謝の日",
 }
 LNUM = ["lnum"]  # Cormorant の数字を、ふつうの形(1 が I に見えない)にする
+# 祝日ではない行事(日付の下に、うすい色で小さく)
+EVENTS = {
+    (2, 3): "節分", (2, 14): "バレンタイン", (3, 3): "ひなまつり", (5, 9): "母の日", (6, 20): "父の日",
+    (7, 7): "七夕", (9, 15): "十五夜", (10, 31): "ハロウィン", (12, 25): "クリスマス", (12, 31): "大みそか",
+}
 EN = ["January", "February", "March", "April", "May", "June", "July", "August",
       "September", "October", "November", "December"]
 
@@ -104,6 +109,8 @@ def page(month, art, caption, breed, box=None):
             d.text((x + 22, y + 14), str(day), font=df, fill=col, anchor="la", features=LNUM)
             if hol:
                 d.text((x + 24, y + 104), hol, font=tf, fill=RED, anchor="la")
+            elif (month, day) in EVENTS:
+                d.text((x + 24, y + 104), EVENTS[(month, day)], font=tf, fill=SUB, anchor="la")
     # 枠の線
     for r in range(len(cal) + 1):
         y = gtop + r * rh

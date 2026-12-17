@@ -56,3 +56,6 @@ In front of the dog, a small square wooden masu box full of roasted soybeans, wi
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
+
+2026-12-17 採用: templates/calendar/shiba_02.jpg(柊いわしも自然に入った)。ひとこと「鬼の役は、やりません。」
+行事(節分・ひなまつり・七夕・十五夜 9/15 など)は make_calendar.py の EVENTS に入れ、日付の下にうすい色で出す。
