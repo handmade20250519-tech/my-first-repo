@@ -174,3 +174,18 @@ Warm, cozy, cheerful Halloween light, shallow depth of field, rich realistic det
 ```
 - 採用: templates/calendar_material/pomeranian_pumpkin_10.jpg(画像270)
 - ひとこと(仮):「へたは、ぼうしです。」
+
+## 11月 紅葉のウェルシュ・コーギー
+新しいチャットで、templates/originals/corgi.jpg を添付して1回で採用。
+赤茶の毛はもみじの葉、白い毛は銀杏の葉で表した。
+```
+A photorealistic photograph, not an illustration. A beautiful leaf-art sculpture of a happy Pembroke Welsh Corgi, made entirely of real autumn leaves, standing on a stone path in a Japanese garden in November, under maple trees in full autumn color. Use the attached painting only as a reference for the dog's shape and face: the big upright pointed ears, the fox-like face, the long low body, the short legs and the fluffy bottom. Do not include any text from the original.
+
+It is clearly an artwork made of leaves, not a real dog: the whole body is covered with many small overlapping leaves, layered neatly like feathers or scales, and each leaf is clearly visible as a separate leaf. The red-brown parts of the coat are made of bright red and orange Japanese maple leaves (momiji), and the white parts (the muzzle, the chest, the legs and the white blaze on the face) are made of pale cream and light yellow ginkgo leaves. There is no fur, no hair and no skin anywhere. Its eyes are two shiny round black beads and its nose is a small round black bead. It has a big, cheerful, happy smile, looking very pleased. Exactly four short legs.
+
+Around it: fallen red and yellow leaves scattered on the moss and the stone path. In the background, softly out of focus: brilliant red maple trees, a small wooden bridge and warm autumn sunlight filtering through the leaves.
+
+Warm, bright, beautiful autumn light, shallow depth of field, rich realistic detail of each leaf, like a professional photograph. Landscape 4:3, high resolution. Keep the leaf Corgi clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/corgi_momiji_11.jpg(画像271)
+- ひとこと(仮):「落ち葉をあつめたら、こうなりました。」
