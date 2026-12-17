@@ -143,3 +143,19 @@ Bright, cheerful summer light, shallow depth of field, rich realistic detail of 
 ```
 - 採用: templates/calendar_material/frenchbulldog_kakigori_08.jpg(画像266)
 - ひとこと(仮):「スプーンは、もうちょっと待ってね。」
+
+## 9月 すすきのワイヤーヘアード・ダックスフンド
+- 1回目: すすきの束をひもで縛った版。足首と首のひもが「呪いのわら人形」に見えたので不採用。
+- 2回目: すすき野原でおすわりする版。ただの本物のワイヤーになったので不採用。ワイヤーの毛とすすきの穂は似ているため、本物の毛として描かれやすい。
+- 3回目(採用・新しいチャット・添付 templates/originals/wire.png): 縁側の黒い漆の台に飾った「いけばな作品」として描かせた。穂は銀白色、目は木の玉、ひもは使わない。お団子はなし。
+```
+A photorealistic photograph, not an illustration. A Japanese ikebana-style art arrangement shaped like a Wire-haired Dachshund, displayed on a low black lacquered wooden stand on the veranda of a Japanese house on a moonlit autumn night in September. The whole figure is made by arranging hundreds of whole Japanese pampas grass ears (susuki), like a flower-art sculpture. Use the attached painting only as a reference for the dog's shape: the long low body, the short legs, the bushy eyebrows, the beard and the floppy ears. Do not include any text from the original.
+
+It must be obviously a pampas-grass artwork, not a real dog: each feathery grass ear is clearly visible as a separate plume with its own thin stem, neatly arranged in layers like an ikebana sculpture. All plumes are silvery-white and glowing softly in the moonlight, not brown and not grey, so it does not look like dog fur at all. There is no fur, no hair, no skin, and no rope, string, twine or straw bundles anywhere. Its eyes are two simple, glossy, perfectly round black wooden beads with no eyelids, and its nose is a small round black wooden bead. It sits calmly, looking up at the moon, with a gentle, peaceful feeling.
+
+Beside it: a simple ceramic vase with a few pampas grass stems. In the background: a big, bright, golden full moon in a deep blue night sky, and a dark Japanese garden softly out of focus.
+
+Soft, silvery moonlight, calm and beautiful autumn atmosphere, shallow depth of field, rich realistic detail of the individual grass plumes, like a professional photograph of an art exhibit. Landscape 4:3, high resolution. Keep the pampas-grass Dachshund clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/wire_susuki_09.jpg(画像269)
+- ひとこと(仮):「お月さまに、毛なみを見せています。」
