@@ -19,3 +19,8 @@ Beside it on the veranda: a small kagami-mochi with a bitter orange on top, and 
 
 Shallow depth of field, soft natural light, high detail, like a professional photograph taken with a full-frame camera. Landscape 4:3, high resolution. Keep the dog clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+
+### 1月 修正(雪っぽさを出す)
+- 1回目は本物の白いベドリントンに見えたため、今の写真を添付して「雪の像」に変える修正を出した(つぶつぶの雪の質感・小石の目・つらら・溶けた水たまり・頭と背中に積もった雪)。
+- 採用 → templates/calendar_material/bedlington_snow_01.jpg
+- ひとこと(仮):「ひつじ年。とけるまえに、見てください。」
