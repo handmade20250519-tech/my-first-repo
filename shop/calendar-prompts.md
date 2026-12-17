@@ -200,3 +200,7 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 - 短冊をかじる案・骨クッキー案は「理由が伝わらない」ため不採用。
 - スイカ案（縁側でスイカを見つめる／スイカの絵の短冊）を採用 → templates/calendar/labrador_07.jpg
 - ひとこと:「ねがいごと、もうすぐかないそう。」
+
+### 8月 採用
+- templates/calendar/frenchbulldog_08.jpg(扇風機・ひんやりマットでへそ天)
+- ひとこと:「ひんやりマットから、うごけません。」
