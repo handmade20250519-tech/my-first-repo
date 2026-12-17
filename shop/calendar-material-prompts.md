@@ -65,3 +65,18 @@ A gentle spring breeze is blowing, and the petals on the tips of its tail and it
 
 The river sparkles softly in the background, with a few petals floating on the water. Soft natural light, shallow depth of field, rich realistic detail of the petals, like a professional photograph. Landscape 4:3, high resolution. Keep the dog clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+- 修正の指示では白い毛が残ったため、新しいチャットで「花びらで作ったフラワーアート(木の台の上)」として描き直し → 採用 templates/calendar_material/spitz_sakura_04.jpg(桜の首飾りつき)
+- ひとこと(仮):「風がふくと、ちょっと散ります。」
+- コツ: 本物の犬に見えるときは、修正よりも「作品・置物」として新しいチャットで描き直すほうがうまくいく。
+
+## 5月 苔のチワワ
+添付: templates/originals/chihuahua.png
+```
+A photorealistic close-up photograph, not an illustration. A small moss sculpture in the shape of a Chihuahua, about the size of a real Chihuahua, standing on a flat mossy stone in a quiet Japanese garden on a bright May morning. Use the attached painting only as a reference for the dog's shape: the very large upright ears, the round apple-shaped head, the big eyes, the short muzzle, the small slender body, the thin legs and the curled tail.
+
+It is clearly a living plant artwork, not a real dog: its whole body is covered with soft, dense, fresh green cushion moss, with tiny new sprouts and dewdrops sparkling on the surface. Its huge ears are two young, bright green maple leaves, slightly translucent in the sunlight so their veins show. Its eyes are two glossy black river pebbles and its nose is a small dark seed. There is no fur, no hair and no skin anywhere.
+
+The moss Chihuahua stands bravely with its chest out and its mouth slightly open as if barking, looking up at a tiny koinobori (a set of small carp streamers in black, red and blue) fluttering on a thin bamboo stick planted in the moss beside it, much bigger than the dog. Around it: fresh green maple leaves, a small stone lantern and a few irises, softly out of focus.
+
+Soft morning sunlight filtering through new leaves, shallow depth of field, rich realistic detail of the moss and dewdrops, like a professional photograph. Landscape 4:3, high resolution. Keep the Chihuahua clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
