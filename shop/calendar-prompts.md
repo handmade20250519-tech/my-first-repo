@@ -75,3 +75,5 @@ Keep the background simple and pale, with soft spring light from a shoji screen,
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
+
+2026-12-17 採用: templates/calendar/chin_03.jpg(狆がひな飾りの真ん中に、主役のようにすわった)。ひとこと「わたしも、おひなさま。」犬種名「狆(ちん)」
