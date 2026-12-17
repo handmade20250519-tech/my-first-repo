@@ -204,3 +204,7 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ### 8月 採用
 - templates/calendar/frenchbulldog_08.jpg(扇風機・ひんやりマットでへそ天)
 - ひとこと:「ひんやりマットから、うごけません。」
+
+### 9月 採用
+- 最初の絵は目線がお団子に合わず、落書きもあったため修正 → templates/calendar/wire_09.jpg
+- ひとこと:「おだんご、ひとつだけ……。」
