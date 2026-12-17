@@ -230,3 +230,7 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 - 桜吹雪の川べりで、日本スピッツが花びらを浴びている絵 → templates/calendar/spitz_04.jpg
 - ひとこと:「桜吹雪、あびてます。」
 - 表紙とまとめPDFも作り直し済み。
+
+## 出品画像
+- shop/make_calendar_listing.py → shop/listing_calendar2027_dogs_1〜4.jpg(2000×2000)
+  1:表紙+11月の重ね 2:12か月一覧 3:6月を大きく+ポイント 4:月と犬種・ひとこと一覧
