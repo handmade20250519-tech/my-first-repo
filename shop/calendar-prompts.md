@@ -193,3 +193,5 @@ Keep the background simple and pale so the dog stands out; the dog is clearly th
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
+
+2026-12-17 6月採用: templates/calendar/toypoodle_06.jpg。ひとこと「雨の日の散歩は、また今度。」
