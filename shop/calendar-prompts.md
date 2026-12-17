@@ -93,3 +93,17 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ```
 
 2026-12-17 採用: templates/calendar/akita_04.jpg(目線はお団子に合わないが、よだれをたらして我慢している顔)。ひとこと「花より、だんご。（がまん中）」
+
+## 5月 チワワ(こいのぼり。空に、でっかい魚がいる!)
+元の絵(templates/originals/chihuahua.png。吠えながらぷるぷるしている)を添付する。
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Chihuahua as in the attached painting, keeping its exact face, big ears, cream-and-white coat and the same brave barking pose with its legs braced and a few small trembling lines beside its legs. Do not include any text from the original.
+
+Scene: Children's Day in early May, a sunny garden with green grass under a clear blue sky. Above, a set of huge koinobori carp streamers (a big black carp, a red carp and a small blue carp, with a colorful windsock on top) swims proudly in the wind on a tall pole. The tiny Chihuahua stands bravely on the grass at the bottom, looking straight up at the enormous carp and barking at them with all its might, its mouth open and its big ears pricked up, trembling a little but not giving up. The koinobori look enormous compared with the tiny dog, which is funny.
+
+The dog is in the lower part of the picture and clearly the center of attention; the carp are big but softly painted. Keep the background simple and pale so the dog stands out.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, family crests, seals or signatures anywhere.
+```
