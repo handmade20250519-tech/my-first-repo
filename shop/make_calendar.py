@@ -51,7 +51,8 @@ def font(path, size, wght=None):
     return f
 
 
-def page(month, art, caption, breed, box=None):
+def page(month, art, caption, breed, box=None, photo=False, tag="", credit=CREDIT):
+    """photo=True: 写真のような絵用。にじませず、角の丸い四角におさめる。tag は出力名につける印。"""
     im = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(im)
     M = 140  # 左右の余白
@@ -63,11 +64,18 @@ def page(month, art, caption, breed, box=None):
     aw, ah = W - M * 2, 1480
     s = min(aw / a.width, ah / a.height)
     a = a.resize((round(a.width * s), round(a.height * s)), Image.LANCZOS)
-    # 絵の端を、紙の白へふんわりなじませる(絵の紙の色が四角く見えないように)
-    fe = 90
-    mask = Image.new("L", a.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((fe, fe, a.width - fe, a.height - fe), radius=fe, fill=255)
-    mask = mask.filter(ImageFilter.GaussianBlur(fe / 2))
+    if photo:
+        # 写真は、はっきりした角の丸い四角にする(四隅だけ少しなめらかに)
+        q = 4
+        big = Image.new("L", (a.width * q, a.height * q), 0)
+        ImageDraw.Draw(big).rounded_rectangle((0, 0, a.width * q - 1, a.height * q - 1), radius=44 * q, fill=255)
+        mask = big.resize(a.size, Image.LANCZOS)
+    else:
+        # 絵の端を、紙の白へふんわりなじませる(絵の紙の色が四角く見えないように)
+        fe = 90
+        mask = Image.new("L", a.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle((fe, fe, a.width - fe, a.height - fe), radius=fe, fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(fe / 2))
     im.paste(a, ((W - a.width) // 2, 110 + (ah - a.height) // 2), mask)
 
     # 月の見出し
@@ -124,9 +132,9 @@ def page(month, art, caption, breed, box=None):
         x = M + cw * i
         d.line([(x, gtop), (x, gtop + rh * len(cal))], fill=LINE, width=3 if i in (0, 7) else 2)
 
-    d.text((W - M, H - 110), CREDIT, font=font(KLEE, 32), fill=SUB, anchor="rs")
+    d.text((W - M, H - 110), credit, font=font(KLEE, 32), fill=SUB, anchor="rs")
     OUT.mkdir(exist_ok=True)
-    out = OUT / f"cal{YEAR}_{month:02d}.png"
+    out = OUT / f"cal{YEAR}{tag}_{month:02d}.png"
     im.save(out)
     im.save(out.with_suffix(".pdf"), resolution=300)
     print("done:", out.name)
