@@ -96,3 +96,18 @@ The poodle sits under the eaves, looking out at the rain with a calm, slightly r
 
 Soft, cool natural light of a rainy day, shallow depth of field, rich realistic detail of the florets and raindrops, like a professional photograph. Landscape 4:3, high resolution. Keep the poodle clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+- 採用 → templates/calendar_material/toypoodle_hydrangea_06.jpg(長ぐつの文字のようなタグだけ、こちらで消した)
+- ひとこと(仮):「お散歩は、雨がやんでから。」
+
+## 7月 ガラスのラブラドール
+添付: templates/originals/labrador.jpg
+新しいチャットで送る。
+```
+A photorealistic photograph, not an illustration. A hand-blown glass sculpture of a sitting Labrador Retriever, about 30 cm tall, made entirely of clear and pale amber-gold glass, placed on the wooden floor of a Japanese veranda on a bright summer afternoon in July. Use the attached painting only as a reference for the dog's shape and friendly face: the broad head, the kind eyes, the floppy ears, the strong body and the thick otter-like tail. Do not include the bowl or any text from the original.
+
+It is clearly a glass artwork, not a real dog: the whole body is smooth, glossy, transparent glass in soft honey-gold tones, with tiny air bubbles inside and gentle swirls of color, and the light passes through it. There is no fur, no hair and no skin anywhere. Its eyes are two small, dark brown glass beads and its nose is polished dark glass.
+
+Sunlight shines through the glass dog and casts beautiful golden and rainbow-colored light patterns (caustics) on the wooden floor around it. Above it, a traditional Japanese glass wind chime (furin) with a blank paper strip hangs from the eaves, swaying in the breeze. Beside the dog: a glass bowl of water with a few ice cubes. In the background, a bright green summer garden and a blue sky with white clouds, softly out of focus.
+
+Bright, clear summer light, shallow depth of field, rich realistic detail of the glass, reflections and light patterns, like a professional photograph. Landscape 4:3, high resolution. Keep the glass Labrador clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
