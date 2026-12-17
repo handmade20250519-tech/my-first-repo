@@ -208,3 +208,7 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ### 9月 採用
 - 最初の絵は目線がお団子に合わず、落書きもあったため修正 → templates/calendar/wire_09.jpg
 - ひとこと:「おだんご、ひとつだけ……。」
+
+### 10月 採用
+- templates/calendar/pomeranian_10.jpg(かぼちゃの着ぐるみ)
+- ひとこと:「かぼちゃのまま、固まりました。」
