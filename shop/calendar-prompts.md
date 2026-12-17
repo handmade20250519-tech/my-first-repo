@@ -77,3 +77,17 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ```
 
 2026-12-17 採用: templates/calendar/chin_03.jpg(狆がひな飾りの真ん中に、主役のようにすわった)。ひとこと「わたしも、おひなさま。」犬種名「狆(ちん)」
+
+## 4月 秋田犬(お花見。花より、だんご。)
+秋田は元の絵が残っていないので、ポストカードの絵から犬だけ切り出した templates/originals/akita_from_postcard.png を添付する。
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Akita dog as in the attached painting, keeping its exact face, red-and-white coat, curled tail and big, sturdy body. Remove the snow.
+
+Scene: hanami, cherry-blossom viewing in a park on a sunny spring day. Behind the dog, a beautiful cherry tree in full bloom with soft pink blossoms, and a few petals gently falling. The Akita sits big and dignified on a red felt picnic mat on the grass, with its back to the beautiful cherry blossoms, completely ignoring them. Instead it stares intently, with serious, focused eyes and a tiny drop of drool, at a plate of hanami dango (skewers of three small round rice dumplings: pink, white and green) placed on the mat right in front of its nose, next to a small lacquered bento box and a cup of green tea. A couple of cherry petals have landed on its head without it noticing.
+
+Keep the background soft and pale so the dog stands out. The dog is clearly the center of attention, large in the picture.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
