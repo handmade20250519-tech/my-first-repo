@@ -91,3 +91,5 @@ Keep the background soft and pale so the dog stands out. The dog is clearly the 
 
 The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
 ```
+
+2026-12-17 採用: templates/calendar/akita_04.jpg(目線はお団子に合わないが、よだれをたらして我慢している顔)。ひとこと「花より、だんご。（がまん中）」
