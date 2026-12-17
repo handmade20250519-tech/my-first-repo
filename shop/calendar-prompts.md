@@ -42,3 +42,17 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ```
 Please keep this picture exactly as it is (the room, the red cushion, the lamb, the New Year decorations, the pose and the drawing style), and only change the dog's head so that it looks like a real Bedlington Terrier, exactly like the dog in the second attached painting: a narrow, pear-shaped head with no stop, so the forehead and the long muzzle form one smooth, straight line; a soft, rounded topknot of fluffy hair on top of the head; thin, low-set ears with a silky tassel of hair only at the tips; a clean, smooth muzzle without a shaggy beard or mustache; small, gentle almond-shaped eyes. Same soft ink-and-watercolor style. No text anywhere.
 ```
+
+## 2月 柴犬(節分。鬼の役は、やりません。)
+柴は元の絵が残っていないので、クリスマスカードの「拒否シバ」(templates/xmas/shiba_xmas.jpg)を添付する。同じ画風・同じ拒否のポーズを引きつげる。
+```
+Paint this in exactly the same drawing style as the attached painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Shiba Inu as in the attached painting, keeping its exact face, red-and-cream coat, curled tail and the same stubborn refusing pose. Remove everything about Christmas: no Santa, no reindeer, no sleigh, no antlers, no snow, no roof.
+
+Scene: Setsubun, the Japanese bean-throwing festival in early February, in a bright traditional tatami room with shoji screens. From the right edge, only a person's two hands and forearms in a soft knitted sweater gently hold out a small red oni (ogre) paper mask with two little yellow horns and a thin elastic band, trying to put it on the Shiba so it can play the oni. The Shiba firmly refuses: it sits planted on the tatami with its front legs stiff and pushed forward, leaning back, its head turned sharply away from the mask, eyes half closed, nose in the air, with a grumpy, unamused "absolutely not" expression.
+
+In front of the dog, a small square wooden masu box full of roasted soybeans, with a few beans scattered on the tatami. A small sprig of holly (hiiragi) in a vase in the background. The oni mask is cute and friendly, not scary. Keep the background simple and pale so the dog stands out.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
