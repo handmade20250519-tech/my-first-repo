@@ -212,3 +212,11 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ### 10月 採用
 - templates/calendar/pomeranian_10.jpg(かぼちゃの着ぐるみ)
 - ひとこと:「かぼちゃのまま、固まりました。」
+
+### 11月 採用
+- 最初の絵はおしりだけでコーギーと分からず、顔を出す絵に修正 → templates/calendar/corgi_11.jpg
+- ひとこと:「落ち葉のなかから、こんにちは。」
+
+### 12月 採用
+- 既存の templates/xmas/golden_xmas.jpg(1500x1125)を使用
+- ひとこと:「くつした、先にもらっておきました。」
