@@ -195,3 +195,8 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ```
 
 2026-12-17 6月採用: templates/calendar/toypoodle_06.jpg。ひとこと「雨の日の散歩は、また今度。」
+
+### 7月 採用（作り直し）
+- 短冊をかじる案・骨クッキー案は「理由が伝わらない」ため不採用。
+- スイカ案（縁側でスイカを見つめる／スイカの絵の短冊）を採用 → templates/calendar/labrador_07.jpg
+- ひとこと:「ねがいごと、もうすぐかないそう。」
