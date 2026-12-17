@@ -159,3 +159,18 @@ Soft, silvery moonlight, calm and beautiful autumn atmosphere, shallow depth of 
 ```
 - 採用: templates/calendar_material/wire_susuki_09.jpg(画像269)
 - ひとこと(仮):「お月さまに、毛なみを見せています。」
+
+## 10月 かぼちゃのポメラニアン
+新しいチャットで、templates/originals/pomeranian.jpg を添付して1回で採用。
+かぼちゃは固い素材なので、本物の毛にならなかった。後ろのジャック・オー・ランタンは「にっこり笑った顔」と指定した。
+```
+A photorealistic photograph, not an illustration. A skillfully hand-carved pumpkin sculpture of a happy Pomeranian, made from one big round orange pumpkin, displayed on a wooden porch on a cozy Halloween evening in October. Use the attached painting only as a reference for the dog's shape and face: the round fluffy body, the big fluffy mane around the face, the small pointed ears, the short muzzle and the curled fluffy tail on its back. Do not include any text from the original.
+
+It is clearly a carved pumpkin artwork, not a real dog: the whole dog is carved out of smooth, shiny orange pumpkin, and the fluffy fur and mane are shown by many fine, delicate carved grooves in the pumpkin skin, like a professional fruit-carving artwork. There is no real fur, no hair and no skin anywhere. Its eyes are two shiny round black beads and its nose is a small black bead. It has a big, cheerful, happy smile, looking very proud. The green pumpkin stem sits on top of its head like a little hat. Exactly four short legs.
+
+Around it: a few small orange and white pumpkins and some autumn leaves. Behind it, softly out of focus: a few glowing jack-o'-lanterns with friendly smiling faces, warm string lights and a dusky purple-blue evening sky.
+
+Warm, cozy, cheerful Halloween light, shallow depth of field, rich realistic detail of the carved pumpkin texture, like a professional photograph. Landscape 4:3, high resolution. Keep the pumpkin Pomeranian clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/pomeranian_pumpkin_10.jpg(画像270)
+- ひとこと(仮):「へたは、ぼうしです。」
