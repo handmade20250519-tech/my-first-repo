@@ -60,7 +60,7 @@ def cover():
         d.ellipse((x + 22, y + 22, x + 122, y + 122), fill=PAPER)
         d.text((x + 72, y + 94), str(i + 1), font=nf, fill=INK, anchor="ms", features=LNUM)
 
-    d.text((W - 140, H - 60), CREDIT, font=font(KLEE, 32), fill=SUB, anchor="rs")
+    d.text((W - 140, H - 110), CREDIT, font=font(KLEE, 32), fill=SUB, anchor="rs")
 
     OUT.mkdir(exist_ok=True)
     out = OUT / f"cal{YEAR}_00_cover.png"

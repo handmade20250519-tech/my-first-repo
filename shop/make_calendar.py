@@ -97,7 +97,7 @@ def page(month, art, caption, breed, box=None):
 
     # 日付の枠(予定を書きこめる)
     cal = calendar.Calendar(firstweekday=0).monthdayscalendar(YEAR, month)
-    rh = (H - 150 - gtop) / len(cal)
+    rh = (H - 200 - gtop) / len(cal)
     df = font(CORM, 76, 600)
     tf = font(KLEE, 34)
     for r, week in enumerate(cal):
@@ -124,7 +124,7 @@ def page(month, art, caption, breed, box=None):
         x = M + cw * i
         d.line([(x, gtop), (x, gtop + rh * len(cal))], fill=LINE, width=3 if i in (0, 7) else 2)
 
-    d.text((W - M, H - 60), CREDIT, font=font(KLEE, 32), fill=SUB, anchor="rs")
+    d.text((W - M, H - 110), CREDIT, font=font(KLEE, 32), fill=SUB, anchor="rs")
     OUT.mkdir(exist_ok=True)
     out = OUT / f"cal{YEAR}_{month:02d}.png"
     im.save(out)
