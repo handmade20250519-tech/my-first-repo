@@ -24,3 +24,15 @@ Shallow depth of field, soft natural light, high detail, like a professional pho
 - 1回目は本物の白いベドリントンに見えたため、今の写真を添付して「雪の像」に変える修正を出した(つぶつぶの雪の質感・小石の目・つらら・溶けた水たまり・頭と背中に積もった雪)。
 - 採用 → templates/calendar_material/bedlington_snow_01.jpg
 - ひとこと(仮):「ひつじ年。とけるまえに、見てください。」
+
+## 2月 練り切り(和菓子)の柴犬
+添付: templates/xmas/shiba_xmas.jpg(形と毛色の参考)
+```
+A photorealistic close-up photograph, not an illustration. A small Shiba Inu, about the size of a palm, made entirely of Japanese wagashi confectionery (nerikiri and kinton), sitting on a dark wooden plate on a low table in a quiet Japanese tearoom in February. Use the attached painting only as a reference for the dog's shape and colors: the red-and-cream coat, the white cheeks, chest and legs, the small upright triangular ears and the tightly curled tail.
+
+The whole dog is clearly a handmade sweet: its fur is made of countless fine, soft strands of sieved bean paste (kinton), in warm orange-brown on the back and creamy white on the cheeks and chest, with a soft matte, slightly moist sugary surface. The ears and the face are smooth nerikiri paste with delicate spatula marks, and the eyes and nose are tiny glossy dots of dark sweet bean paste. The tail is a smooth spiral of paste.
+
+The Shiba sits stiffly and has turned its head firmly away, with a proud, unimpressed face, because a wooden kuromoji pick held by a person's hand is coming toward it from the side of the frame. Next to it on the plate: two small plum-blossom shaped nerikiri sweets in pink and white. A bowl of frothy green matcha and a small branch of blooming red plum blossoms in the soft background.
+
+Soft natural window light from the side, shallow depth of field, rich realistic detail of the sweet textures, like a professional food photograph. Landscape 4:3, high resolution. Keep the Shiba clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
