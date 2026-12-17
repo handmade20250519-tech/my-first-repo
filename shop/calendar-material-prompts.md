@@ -142,4 +142,4 @@ Beside the cup: a small wooden spoon and a glass of cold barley tea with condens
 Bright, cheerful summer light, shallow depth of field, rich realistic detail of the ice texture, like a professional food photograph. Landscape 4:3, high resolution. Keep the shaved-ice French Bulldog clearly the center of attention. No signs, no banners, no flags, no labels and no printed cups. No text, letters, numbers, kanji, seals, signatures or watermarks anywhere.
 ```
 - 採用: templates/calendar_material/frenchbulldog_kakigori_08.jpg(画像266)
-- ひとこと(仮):「とけるまえに、なでてください。」
+- ひとこと(仮):「スプーンは、もうちょっと待ってね。」
