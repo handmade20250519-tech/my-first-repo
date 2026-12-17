@@ -36,3 +36,18 @@ The Shiba sits stiffly and has turned its head firmly away, with a proud, unimpr
 
 Soft natural window light from the side, shallow depth of field, rich realistic detail of the sweet textures, like a professional food photograph. Landscape 4:3, high resolution. Keep the Shiba clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+- 採用 → templates/calendar_material/shiba_wagashi_02.jpg(黒文字でおしりをつつかれ、そっぽを向く)
+- ひとこと(仮):「つつかないでください。」
+
+## 3月 絹糸(つるし雛・手まり)の狆
+- 予定の「桃の花」だと狆の黒い毛が表しにくいので、黒と白の絹糸を巻いた手まりのような狆に変更。
+添付: templates/originals/chin.jpg
+```
+A photorealistic close-up photograph, not an illustration. A small Japanese Chin, about the size of a temari ball, made entirely of fine silk thread, displayed on a red felt hina-matsuri stand in a bright Japanese room in early March. Use the attached painting only as a reference for the dog's shape and markings: the large round dark eyes, the short flat face, the black-and-white coat with black ears and black patches around the eyes, the white blaze down the middle of the face, the feathered ears and the plumed tail curled over its back.
+
+The whole dog is clearly a traditional handicraft: its body is wrapped with thousands of extremely fine silk threads in neat, shimmering layers, like a Japanese temari ball, in glossy white and deep black that follow the shape of its fur. The long feathered fur on its ears, chest and tail is made of loose, soft silk tassels. Its eyes are two polished black glass beads, and a small vermilion silk cord with a tiny bell is tied around its neck.
+
+It sits politely and elegantly, as if it were one of the hina dolls, in front of a small gold folding screen, with a pair of tiny hina dolls and little bonbori lamps behind it, a branch of pink peach blossoms in a vase, and a small dish of colorful hina-arare beside it.
+
+Soft natural light, shallow depth of field, rich realistic detail of the silk threads, like a professional photograph. Landscape 4:3, high resolution. Keep the Chin clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
