@@ -220,3 +220,7 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ### 12月 採用
 - 既存の templates/xmas/golden_xmas.jpg(1500x1125)を使用
 - ひとこと:「サンタさん、これにもプレゼントお願いします。」(長いので自動で少し小さく表示)
+
+## 表紙・まとめPDF
+- 表紙: shop/make_calendar_cover.py → calendar/cal2027_00_cover.png(12か月の絵を3×4に並べる)
+- まとめ: shop/make_calendar_book.py → calendar/uchinoko_calendar2027_dogs.pdf(13ページ・A4・しおりつき・約13MB)
