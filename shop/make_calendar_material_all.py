@@ -21,5 +21,15 @@ PAGES = [
 ]
 
 if __name__ == "__main__":
+    import subprocess, sys, zipfile
     for m, art, cap, breed in PAGES:
         mc.page(m, T + art, cap, breed, photo=True, tag="m", credit=CREDIT)
+    # 表紙 → まとめPDF → 出品画像 → ZIP
+    subprocess.run([sys.executable, "make_calendar_material_cover.py"], check=True)
+    subprocess.run([sys.executable, "make_calendar_book.py", "m", "material"], check=True)
+    subprocess.run([sys.executable, "make_calendar_material_listing.py"], check=True)
+    pdf = mc.OUT / f"uchinoko_calendar{mc.YEAR}_dogs_material.pdf"
+    zp = pdf.with_suffix(".zip")
+    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(pdf, pdf.name)
+    print("done:", zp.name, f"{zp.stat().st_size / 1e6:.1f}MB")
