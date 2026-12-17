@@ -51,3 +51,17 @@ It sits politely and elegantly, as if it were one of the hina dolls, in front of
 
 Soft natural light, shallow depth of field, rich realistic detail of the silk threads, like a professional photograph. Landscape 4:3, high resolution. Keep the Chin clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
 ```
+- 採用 → templates/calendar_material/chin_silk_03.jpg
+- ひとこと(仮):「おひなさまより、目立ってます。」
+
+## 4月 桜の花びらの日本スピッツ
+添付: templates/originals/spitz.jpg
+```
+A photorealistic photograph, not an illustration. A life-size Japanese Spitz made entirely of real cherry blossom petals, sitting on the fresh green grass of a riverbank lined with cherry trees in full bloom on a sunny spring afternoon. Use the attached painting only as a reference for the dog's shape: the pointed upright ears, the fox-like face, the thick fluffy ruff around the neck and the plumed tail curled over its back. Do not include the brush, the ball of fur or any text from the original.
+
+The whole dog is clearly made of thousands of soft, overlapping cherry blossom petals, very pale pink, almost white, arranged in layers that follow the direction of its fluffy fur, with slightly deeper pink petals inside the ears. There is no fur, hair or skin anywhere. Its eyes are two small, glossy black cherry pits and its nose is a dark cherry bud.
+
+A gentle spring breeze is blowing, and the petals on the tips of its tail and its ruff are just lifting off and drifting away into the air, joining the shower of falling cherry petals (sakura fubuki) all around, as if the dog is slowly turning into the spring wind. The Spitz sits calmly with its head slightly raised toward the falling petals, with a peaceful, content expression.
+
+The river sparkles softly in the background, with a few petals floating on the water. Soft natural light, shallow depth of field, rich realistic detail of the petals, like a professional photograph. Landscape 4:3, high resolution. Keep the dog clearly the center of attention. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
