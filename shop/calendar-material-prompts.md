@@ -189,3 +189,19 @@ Warm, bright, beautiful autumn light, shallow depth of field, rich realistic det
 ```
 - 採用: templates/calendar_material/corgi_momiji_11.jpg(画像271)
 - ひとこと(仮):「落ち葉をあつめたら、こうなりました。」
+
+## 12月 金色の灯りのゴールデン・レトリーバー
+- 1回目: 金色のオーナメントの玉で作った版。玉がぎっしり集まりすぎて少しぞわっとし、顔のつぶつぶで表情もわかりにくかったので不採用。
+- 2回目(採用・新しいチャット・添付 templates/originals/golden.jpg): 金色のワイヤーと小さな電球で作った、光るイルミネーション作品にした。場所は雪の降る夜の広場。
+```
+A photorealistic photograph, not an illustration. A beautiful glowing Christmas illumination sculpture of a Golden Retriever, sitting in a quiet snowy town square on Christmas Eve in December. The sculpture is made of fine, smooth golden wire shaped into the dog's form, wrapped with thousands of tiny warm-golden fairy lights, so the whole dog glows softly with golden light, like an elegant outdoor light art installation. Use the attached painting only as a reference for the dog's shape and friendly face: the broad head, the soft floppy ears, the kind gentle expression, the feathery chest and the long feathery tail. Do not include any text from the original.
+
+It is clearly a light sculpture, not a real dog: the body is a smooth, graceful shape outlined and filled with glowing golden wire and tiny lights; the feathery fur on the ears, chest and tail is shown by soft flowing lines of light. There is no fur, no hair and no skin anywhere. Its eyes are two small dark brown glass beads and its nose is a small black glass bead, with a gentle, happy smile. It wears a small red velvet ribbon bow around its neck. The shape is simple, clean and elegant. Exactly four legs, sitting neatly.
+
+Soft white snow is gently falling and lies on the ground around it. In the background, softly out of focus: a tall Christmas tree with warm lights, cozy shop windows glowing warmly, and a deep blue night sky. Warm golden bokeh everywhere.
+
+Magical, calm and warm Christmas atmosphere, shallow depth of field, rich realistic detail of the glowing lights and falling snow, like a professional night photograph. Landscape 4:3, high resolution. Keep the glowing Golden Retriever clearly the center of attention. No signs, no shop names, no posters. No text, letters, numbers, seals, signatures or watermarks anywhere.
+```
+- 採用: templates/calendar_material/golden_lights_12.jpg(画像273)
+  - 左の建物の看板に、文字のような形がぼんやり出ていた。PILで消した(box 585,552,700,600。左右の壁の色でうめて、ぼかしたマスクで合成)。
+- ひとこと(仮):「サンタさんに、見つけてもらえるように。」
