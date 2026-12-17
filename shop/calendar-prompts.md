@@ -59,3 +59,19 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 
 2026-12-17 採用: templates/calendar/shiba_02.jpg(柊いわしも自然に入った)。ひとこと「鬼の役は、やりません。」
 行事(節分・ひなまつり・七夕・十五夜 9/15 など)は make_calendar.py の EVENTS に入れ、日付の下にうすい色で出す。
+
+## 3月 狆(ひなまつり。わたしも、おひなさま。)
+元の絵(templates/originals/chin.jpg。白黒・片方の前足を上げている)を添付する。
+```
+Paint this in exactly the same drawing style as the attached original painting: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the dog's face natural and realistic, not cartoonish or anime-style.
+
+Please paint a new picture of the same Japanese Chin as in the attached painting, keeping its exact face, black-and-white long silky coat, plumed tail and the same cute pose with one front paw raised. Do not include any text from the original.
+
+Scene: Hinamatsuri, the Japanese Doll Festival in early March, in a bright, calm tatami room. A small, simple two-step hina doll display covered with a red felt cloth: on the top step, the emperor and empress dolls in elegant kimono with a small gold folding screen behind them; on the lower step, a pair of small paper lanterns (bonbori) and little vases of pink peach blossoms. The dolls are small and softly painted, with gentle, simple faces.
+
+The Japanese Chin sits right on the lower step of the red cloth between the lanterns, very prim and upright, as if it were one of the hina dolls, wearing a tiny red-and-gold kimono-patterned ribbon on its neck. But its eyes are glancing sideways at a small lacquered dish of colorful hina-arare rice crackers (pink, white, green and yellow) placed on the tatami just in front of the display, and it raises one front paw a little, hoping for a treat.
+
+Keep the background simple and pale, with soft spring light from a shoji screen, so the dog stands out. Balanced composition with the dog clearly the center of attention.
+
+The picture fades softly into plain white paper toward all four edges (vignette). Landscape 4:3, high resolution. No text, letters, numbers, seals or signatures anywhere.
+```
