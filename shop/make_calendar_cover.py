@@ -8,7 +8,7 @@ from make_calendar import (CORM, CREDIT, INK, KLEE, LINE, LNUM, OUT, PAPER, SUB,
 T = "../templates/"
 ARTS = [
     "calendar/bedlington_01.jpg", "calendar/shiba_02.jpg", "calendar/chin_03.jpg",
-    "calendar/akita_04.jpg", "calendar/chihuahua_05.jpg", "calendar/toypoodle_06.jpg",
+    "calendar/spitz_04.jpg", "calendar/chihuahua_05.jpg", "calendar/toypoodle_06.jpg",
     "calendar/labrador_07.jpg", "calendar/frenchbulldog_08.jpg", "calendar/wire_09.jpg",
     "calendar/pomeranian_10.jpg", "calendar/corgi_11.jpg", "xmas/golden_xmas.jpg",
 ]

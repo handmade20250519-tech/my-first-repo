@@ -224,3 +224,9 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 ## 表紙・まとめPDF
 - 表紙: shop/make_calendar_cover.py → calendar/cal2027_00_cover.png(12か月の絵を3×4に並べる)
 - まとめ: shop/make_calendar_book.py → calendar/uchinoko_calendar2027_dogs.pdf(13ページ・A4・しおりつき・約13MB)
+
+### 4月 差し替え(秋田犬 → 日本スピッツ)
+- 秋田犬(赤毛)が2月の柴犬とそっくりに見えるため変更。白い秋田犬も試したが、食べものの場面(4月だんご・7月スイカ・9月だんご)が多いので場面ごと変更。
+- 桜吹雪の川べりで、日本スピッツが花びらを浴びている絵 → templates/calendar/spitz_04.jpg
+- ひとこと:「桜吹雪、あびてます。」
+- 表紙とまとめPDFも作り直し済み。
