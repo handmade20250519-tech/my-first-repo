@@ -77,7 +77,12 @@ def page(month, art, caption, breed, box=None):
     nx = M + d.textlength(str(month), font=num, features=LNUM) + 36
     d.text((nx, y0 + 140), EN[month - 1], font=font(CORM, 96, 600), fill=INK, anchor="ls")
     d.text((nx, y0 + 232), str(YEAR), font=font(CORM, 72, 500), fill=SUB, anchor="ls", features=LNUM)
-    d.text((W - M, y0 + 136), caption, font=font(KLEE, 80), fill=INK, anchor="rs")
+    # ひとことが長いときは、英語の月名にかからないよう小さくする
+    ex = nx + d.textlength(EN[month - 1], font=font(CORM, 96, 600))
+    cs = 80
+    while cs > 50 and d.textlength(caption, font=font(KLEE, cs)) > W - M - ex - 70:
+        cs -= 2
+    d.text((W - M, y0 + 136), caption, font=font(KLEE, cs), fill=INK, anchor="rs")
     d.text((W - M, y0 + 230), breed, font=font(KLEE, 56), fill=SUB, anchor="rs")
 
     # 曜日(月曜はじまり)

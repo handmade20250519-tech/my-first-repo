@@ -219,4 +219,4 @@ The picture fades softly into plain white paper toward all four edges (vignette)
 
 ### 12月 採用
 - 既存の templates/xmas/golden_xmas.jpg(1500x1125)を使用
-- ひとこと:「くつした、先にもらっておきました。」
+- ひとこと:「サンタさん、これにもプレゼントお願いします。」(長いので自動で少し小さく表示)
