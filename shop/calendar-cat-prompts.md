@@ -6,7 +6,7 @@
 ## 1月 三毛猫(添付: mike_xmas.jpg)
 - ひとこと(仮):「鏡もちより、まるいです。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -18,7 +18,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 2月 黒猫(添付: kuroneko_xmas.jpg)
 - ひとこと(仮):「豆まきの豆は、ころがすものです。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -30,7 +30,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 3月 ラグドール(添付: ragdoll_xmas.jpg)
 - ひとこと(仮):「いちばんいい段、いただきました。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -42,7 +42,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 4月 茶トラ(添付: chatora_xmas.jpg)
 - ひとこと(仮):「花びら、つかまえた(つもり)。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -54,7 +54,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 5月 サバトラ(添付: sabatora_xmas.jpg)
 - ひとこと(仮):「かぶとより、箱がいい。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -66,7 +66,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 6月 ロシアンブルー(添付: russianblue_xmas.jpg)
 - ひとこと(仮):「雨つぶ、ぜんぶ見はってます。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -78,7 +78,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 7月 アメリカンショートヘア(添付: americanshorthair_xmas.jpg)
 - ひとこと(仮):「ねがいごと、ちょいちょい。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -90,7 +90,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 8月 白猫(添付: whitecat_xmas.jpg)
 - ひとこと(仮):「扇風機の前、ゆずりません。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -102,7 +102,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 9月 スコティッシュフォールド(添付: scottish_xmas.jpg)
 - ひとこと(仮):「お月見は、この座り方で。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -114,7 +114,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 10月 マンチカン(添付: munchkin_xmas.jpg)
 - ひとこと(仮):「おかしより、このバケツ。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -126,7 +126,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 11月 キジトラ(添付: kijitora_xmas.jpg)
 - ひとこと(仮):「こたつ、出してくれてありがとう。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
@@ -138,7 +138,7 @@ Keep the background simple and pale so the cat stands out. The picture fades sof
 ## 12月 ハチワレ(添付: hachiware_xmas.jpg)
 - ひとこと(仮):「プレゼントは、わたしです。」
 ```
-Paint this in exactly the same drawing style as the dog calendar: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
+Paint this in the following drawing style: fine, hand-drawn sumi ink lines made with a brush pen, thin and slightly uneven, with a little dry-brush texture; no thick, uniform black outlines; light, transparent watercolor washes with soft bleeding edges; the cat's face natural and realistic, not cartoonish or anime-style.
 
 Please paint a new picture of the same cat as in the attached painting, keeping its exact face, eye color, coat colors and markings. Remove everything about Christmas from the original.
 
