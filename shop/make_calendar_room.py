@@ -15,6 +15,7 @@ S = 2000
 ROOMS = [
     ("../templates/rooms/room_01_winter.jpg", 1, (610, 170, 893, 571)),
     ("../templates/rooms/room_04_spring.jpg", 4, (597, 153, 900, 580)),
+    ("../templates/rooms/room_08_summer.jpg", 8, (599, 154, 897, 574)),
 ]
 KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 
@@ -37,7 +38,7 @@ def build(room, month, box, kind, name):
     pa = np.asarray(paper).astype(float)
     # 紙の明るさのむら(光と影)をページにうつす
     lum = pa.mean(2)
-    keep = (pa[:, :, 2] - pa[:, :, 0]) > -20   # 紙の部分(クリップなどは False)
+    keep = ((pa[:, :, 2] - pa[:, :, 0]) > -20) & (lum > np.median(lum) * 0.75)   # 紙の部分(クリップなどは False)
     ref = np.percentile(lum[keep], 95)
     shade = Image.fromarray(np.clip(lum / ref * 255, 0, 255).astype("uint8")).filter(ImageFilter.GaussianBlur(6))
     sh = np.asarray(shade).astype(float)[:, :, None] / 255
