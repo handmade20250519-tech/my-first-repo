@@ -15,18 +15,20 @@ S = 2000
 ROOMS = [
     ("../templates/rooms/room_01_winter.jpg", 1, (610, 170, 893, 571)),
     ("../templates/rooms/room_04_spring.jpg", 4, (597, 153, 900, 580)),
-    ("../templates/rooms/room_08_summer.jpg", 8, (599, 154, 897, 574)),
+    ("../templates/rooms/room_08_summer.jpg", 8, (599, 153, 898, 574)),
 ]
 KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 
 
-def build(room, month, box, kind, name):
+def build(room, month, box, kind, name, left=None):
     src = Image.open(room).convert("RGB")
     # 紙が真ん中にくるように正方形で切る
     side = min(src.width, src.height)
     cx = (box[0] + box[2]) / 2
     x0 = int(min(max(cx - side / 2, 0), src.width - side))
     y0 = (src.height - side) // 2
+    if left is not None:  # 切りはじめの位置を決めたいとき(風鈴を入れるなど)
+        x0 = left
     sq = src.crop((x0, y0, x0 + side, y0 + side))
     k = S / side
     bg = sq.resize((S, S), Image.LANCZOS)
@@ -70,6 +72,6 @@ def build(room, month, box, kind, name):
 
 
 if __name__ == "__main__":
-    for room, month, box in ROOMS:
+    for room, month, box, *xs in ROOMS:
         for kind, name in KINDS:
-            build(room, month, box, kind, name)
+            build(room, month, box, kind, name, *xs)
