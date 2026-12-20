@@ -15,7 +15,7 @@ S = 2000
 ROOMS = [
     ("../templates/rooms/room_01_winter.jpg", 1, (610, 170, 893, 571)),
     ("../templates/rooms/room_04_spring.jpg", 4, (597, 153, 900, 580)),
-    ("../templates/rooms/room_08_summer.jpg", 8, (599, 153, 898, 574)),
+    ("../templates/rooms/room_08_summer.jpg", 8, (599, 153, 898, 574), 30),
 ]
 KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 
