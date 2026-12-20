@@ -24,6 +24,7 @@ MROOMS = [
     ("../templates/rooms/room_m01_winter.jpg", 1, (441, 155, 814, 691)),
     ("../templates/rooms/room_m04_spring.jpg", 4, (442, 153, 815, 694), None, (580, 153, 677, 171)),
     ("../templates/rooms/room_m08_summer.jpg", 8, (441, 153, 815, 695), None, (603, 153, 662, 172)),
+    ("../templates/rooms/room_m10_autumn.jpg", 10, (441, 152, 814, 695)),
 ]
 
 
@@ -61,6 +62,8 @@ def build(room, month, box, kind, name, left=None, tape=None):
     # 紙のあたたかい色みも少しのせる
     tint = pa[keep].mean(0) / max(pa[keep].mean(0))
     pg = pg * (0.85 + 0.15 * tint)
+    if np.asarray(bg).mean() < 120:  # 夜の部屋: 白すぎて浮かないよう、少し暗く・あたたかい色に
+        pg = pg * np.array([0.93, 0.89, 0.82])
     out = Image.fromarray(np.clip(pg, 0, 255).astype("uint8"))
     # クリップなど紙の上にあるものは、元の絵をそのまま残す
     # 紙の上の方にあるクリップだけを残す(縁のにじみは拾わない)
