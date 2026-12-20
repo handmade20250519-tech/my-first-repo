@@ -14,6 +14,7 @@ S = 2000
 # 部屋の絵, 月, 白い紙の位置(左,上,右,下・元画像の座標)
 ROOMS = [
     ("../templates/rooms/room_01_winter.jpg", 1, (610, 170, 893, 571)),
+    ("../templates/rooms/room_04_spring.jpg", 4, (597, 153, 900, 580)),
 ]
 KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 
