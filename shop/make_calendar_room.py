@@ -19,6 +19,10 @@ ROOMS = [
     ("../templates/rooms/room_10_autumn.jpg", 10, (460, 155, 844, 696)),
 ]
 KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
+# AI素材版(若い人のお部屋)
+MROOMS = [
+    ("../templates/rooms/room_m01_winter.jpg", 1, (441, 155, 814, 691)),
+]
 
 
 def build(room, month, box, kind, name, left=None):
@@ -76,3 +80,5 @@ if __name__ == "__main__":
     for room, month, box, *xs in ROOMS:
         for kind, name in KINDS:
             build(room, month, box, kind, name, *xs)
+    for room, month, box, *xs in MROOMS:
+        build(room, month, box, "material", "cal2027m_{:02d}.png", *xs)
