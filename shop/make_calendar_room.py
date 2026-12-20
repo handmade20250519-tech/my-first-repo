@@ -23,6 +23,7 @@ KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 MROOMS = [
     ("../templates/rooms/room_m01_winter.jpg", 1, (441, 155, 814, 691)),
     ("../templates/rooms/room_m04_spring.jpg", 4, (442, 153, 815, 694), None, (580, 153, 677, 171)),
+    ("../templates/rooms/room_m08_summer.jpg", 8, (441, 153, 815, 695), None, (603, 153, 662, 172)),
 ]
 
 
@@ -41,7 +42,13 @@ def build(room, month, box, kind, name, left=None, tape=None):
     l, t, r, b = [round(v * k) for v in (box[0] - x0, box[1] - y0, box[2] - x0, box[3] - y0)]
     w, h = r - l, b - t
 
-    page = Image.open(CAL / name.format(month)).convert("RGB").resize((w, h), Image.LANCZOS)
+    src_page = Image.open(CAL / name.format(month)).convert("RGB")
+    ph = round(w * src_page.height / src_page.width)
+    if h > ph * 1.01:  # 紙がA4より縦長のとき: ページの形は変えず、下を白い紙のまま残す
+        page = Image.new("RGB", (w, h), "white")
+        page.paste(src_page.resize((w, ph), Image.LANCZOS), (0, 0))
+    else:
+        page = src_page.resize((w, h), Image.LANCZOS)
     paper = bg.crop((l, t, r, b))
     pa = np.asarray(paper).astype(float)
     # 紙の明るさのむら(光と影)をページにうつす
