@@ -22,10 +22,11 @@ KINDS = [("dogs", "cal2027_{:02d}.png"), ("cats", "cal2027c_{:02d}.png")]
 # AI素材版(若い人のお部屋)
 MROOMS = [
     ("../templates/rooms/room_m01_winter.jpg", 1, (441, 155, 814, 691)),
+    ("../templates/rooms/room_m04_spring.jpg", 4, (442, 153, 815, 694), None, (580, 153, 677, 171)),
 ]
 
 
-def build(room, month, box, kind, name, left=None):
+def build(room, month, box, kind, name, left=None, tape=None):
     src = Image.open(room).convert("RGB")
     # 紙が真ん中にくるように正方形で切る
     side = min(src.width, src.height)
@@ -62,7 +63,11 @@ def build(room, month, box, kind, name, left=None):
     clip[:, : round(w * 0.1)] = False
     clip[:, round(w * 0.9):] = False
     m = Image.fromarray(((~clip) * 255).astype("uint8")).filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(1.5))
+    orig = bg.copy()
     bg.paste(out, (l, t), m)
+    if tape:  # すけるテープ: 元のテープの部分を半分すかしてのせる
+        tb = [round(v * k) for v in (tape[0] - x0, tape[1] - y0, tape[2] - x0, tape[3] - y0)]
+        bg.paste(Image.blend(bg.crop(tb), orig.crop(tb), 0.7), tb[:2])
 
     c = bg.convert("RGBA")
     d = ImageDraw.Draw(c)
