@@ -13,3 +13,6 @@ Keep the exact watercolor illustration style, colors and composition of this ima
 
 メモ: Geminiが「Santa」を有名人とみなして断ることがある。③⑤は「the kind old man with a white beard in a red coat」と言い換える。
 フレブルは 5〜10秒あたりを使う(3.5〜4.5秒はプレゼントが体にめりこむ)。
+サンタが入った絵はGeminiが止まるので、③柴→ゴールデン、⑤三毛→茶トラ(人がいない絵)に差し替え。
+3 golden: The Golden Retriever lifts its head, looks at the viewer with gentle eyes and wags its fluffy tail on the rug. Then it noses the red stocking closer with its paw, as if showing it off. The fire flickers warmly, the tree lights twinkle, snow falls outside the window.
+5 chatora: The orange tabby cat on the chair stares at the roast chicken on the table, licks its lips, and slowly stretches one front paw toward the plate. Its ears perk up and its tail swishes happily behind the chair. The fire flickers and the tree lights twinkle.
