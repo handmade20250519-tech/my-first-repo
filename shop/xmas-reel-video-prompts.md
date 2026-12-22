@@ -10,3 +10,6 @@ Keep the exact watercolor illustration style, colors and composition of this ima
 3 shiba: The Shiba Inu wearing reindeer antlers proudly stands up, wags its curled tail and looks up at Santa. Santa smiles and gently pats the Shiba on the head. The reindeer move their heads, snow falls, the moon glows and chimney smoke drifts.
 4 kijishiro: The cat wearing the Santa hat rolls lazily on the fluffy rug, stretches its front paws, then turns its face toward the viewer and slowly blinks with a content look. The tree lights twinkle softly.
 5 mike: The sleigh flies smoothly across the night sky over the snowy town. The calico cat in the sleigh leans forward and looks down at the town with sparkling eyes, its ears twitching. Santa laughs, the reindeer gallop through the air, stars twinkle, snow falls.
+
+メモ: Geminiが「Santa」を有名人とみなして断ることがある。③⑤は「the kind old man with a white beard in a red coat」と言い換える。
+フレブルは 5〜10秒あたりを使う(3.5〜4.5秒はプレゼントが体にめりこむ)。
