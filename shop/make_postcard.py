@@ -7,6 +7,8 @@ Canvaでダウンロードすると絵が小さく(粗く)なるので、こち�
         python3 make_postcard.py <絵の画像> <名前> letter_yoko (横・手紙用)
         最後に --label "Shiba Inu" を付けると、AIが絵に描いた名前を消し、絵いっぱい(full)には
         この名前を Klee One で入れ直す(手紙用は名前なし)。書体はユーザーが決めた(2026-10-30)
+        --up 8 で絵と名前を8mm上へ、--block 104 で絵と名前の高さを104mmまでに小さくする。
+        (ユーザーのTS7630では、絵が下にずれて名前が切れた。2026-12-24。自分で刷るオーダー品は --up 8 --block 104)
 
 作るもの: postcard/postcard_<名前>_<タイプ>.pdf と、確認用の postcard/postcard_<名前>_<タイプ>.jpg
 
@@ -108,8 +110,10 @@ def strip_name(im):
     return Image.fromarray(out)
 
 
-def main(src, name, kind, label=None):
-    lay = LAYOUT[kind]
+def main(src, name, kind, label=None, up=0, block_mm=None):
+    lay = dict(LAYOUT[kind])
+    if block_mm:
+        lay["max_block"] = block_mm
     im = whiten(Image.open(src).convert("RGB"), clean="_clean" not in Path(src).name)
     if label and "_noname" not in Path(src).name and "_clean" not in Path(src).name:  # 名前を消してある元絵(〇〇_noname.png)は消さない
         im = strip_name(im)
@@ -132,6 +136,7 @@ def main(src, name, kind, label=None):
     block = h + extra  # 絵と名前を合わせた高さ
     x = (page.width - w) // 2 if lay["left"] is None else round(lay["left"] * MM)
     y = (page.height - block) // 2 if lay["bottom"] is None else page.height - block - round(lay["bottom"] * MM)
+    y -= round(up * MM)
     page.paste(art, (x, y))
     if show_label:
         d.text((page.width / 2, y + h + round(LABEL_GAP * MM)), label, font=font, fill=INK, anchor="ma")
@@ -154,6 +159,12 @@ if __name__ == "__main__":
         i = args.index("--label")
         label = args[i + 1]
         del args[i:i + 2]
+    opts = {}
+    for key, name in (("--up", "up"), ("--block", "block_mm")):
+        if key in args:
+            i = args.index(key)
+            opts[name] = float(args[i + 1])
+            del args[i:i + 2]
     if len(args) != 3 or args[2] not in LAYOUT:
         raise SystemExit(__doc__)
-    main(*args, label=label)
+    main(*args, label=label, **opts)
