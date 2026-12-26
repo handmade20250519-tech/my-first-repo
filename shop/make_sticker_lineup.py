@@ -64,7 +64,9 @@ def cover(kind, total):
         col, row = k % 3, k // 3
         shadowed(c, sticker(n, 540), 380 + col * 620, 690 + row * 640)
     d = ImageDraw.Draw(c)
-    ctext(d, 1830, "SUZURIで販売中(1枚622円)・墨絵風の絵はAIを使って仕上げています", 46)
+    d.rounded_rectangle((140, 1745, S - 140, 1865), 30, fill=RED)
+    ctext(d, 1768, "SUZURIで販売中・このページでは購入できません", 60, BG)
+    ctext(d, 1900, "1枚622円・墨絵風の絵はAIを使って仕上げています", 44)
     return c
 
 
